@@ -1,0 +1,1389 @@
+{
+ "categories": [
+  {
+   "n": "حيوانات",
+   "e": "🦁",
+   "items": [
+    {
+     "img": "img/animals-00.jpg",
+     "a": [
+      "قرد",
+      "قردة",
+      "قرد ماكاك"
+     ],
+     "credit": "Photo by Aleksey Kuprikov on Pexels",
+     "source": "pexels-aleksey-kuprikov-1883853-3493731.jpg"
+    },
+    {
+     "img": "img/animals-01.jpg",
+     "a": [
+      "دلفين",
+      "دولفين"
+     ],
+     "credit": "Photo by Alohaphotostudio on Pexels",
+     "source": "pexels-alohaphotostudio-4886378.jpg"
+    },
+    {
+     "img": "img/animals-02.jpg",
+     "a": [
+      "قرد",
+      "قردة"
+     ],
+     "credit": "Photo by Arindam on Pexels",
+     "source": "pexels-arindam-2213575.jpg"
+    },
+    {
+     "img": "img/animals-03.jpg",
+     "a": [
+      "كابيبارا",
+      "كابيبرا",
+      "خنزير الماء"
+     ],
+     "credit": "Photo by Ayyeee Ayyeee on Pexels",
+     "source": "pexels-ayyeee-ayyeee-434363205-19868795.jpg"
+    },
+    {
+     "img": "img/animals-04.jpg",
+     "a": [
+      "جمل",
+      "ناقة",
+      "بعير"
+     ],
+     "credit": "Photo by Basheer Alshammari on Pexels",
+     "source": "pexels-basheer-alshammari-35454597-7115884.jpg"
+    },
+    {
+     "img": "img/animals-05.jpg",
+     "a": [
+      "سحلية",
+      "عظاية",
+      "زاحف"
+     ],
+     "credit": "Photo by Berkan I Yili on Pexels",
+     "source": "pexels-berkan-i-yili-2154679279-34690962.jpg"
+    },
+    {
+     "img": "img/animals-06.jpg",
+     "a": [
+      "راكون",
+      "حيوان الراكون"
+     ],
+     "credit": "Photo by Chris F on Pexels",
+     "source": "pexels-chris-f-38966-31955723.jpg"
+    },
+    {
+     "img": "img/animals-07.jpg",
+     "a": [
+      "ارنب",
+      "أرنب",
+      "أرنب بري"
+     ],
+     "credit": "Photo by Daciana Cristina Visan on Pexels",
+     "source": "pexels-daciana-cristina-visan-2149801141-32563122.jpg"
+    },
+    {
+     "img": "img/animals-08.jpg",
+     "a": [
+      "طاووس",
+      "طاوس"
+     ],
+     "credit": "Photo by Devansh Rajput on Pexels",
+     "source": "pexels-devansh-rajput-2160987549-37142880.jpg"
+    },
+    {
+     "img": "img/animals-09.jpg",
+     "a": [
+      "حمار"
+     ],
+     "credit": "Photo by Di Lewis on Pexels",
+     "source": "pexels-di-lewis-1380537-11272584.jpg"
+    },
+    {
+     "img": "img/animals-10.jpg",
+     "a": [
+      "سمك",
+      "اسماك",
+      "سمكة",
+      "أسماك"
+     ],
+     "credit": "Photo by Diego Sandoval on Pexels",
+     "source": "pexels-diego-sandoval-3158170-4766972.jpg"
+    },
+    {
+     "img": "img/animals-11.jpg",
+     "a": [
+      "بطة",
+      "بطه",
+      "بط الماء"
+     ],
+     "credit": "Photo by Dogan Simsek on Pexels",
+     "source": "pexels-dogan-simsek-2160139073-37632663.jpg"
+    },
+    {
+     "img": "img/animals-12.jpg",
+     "a": [
+      "نمر",
+      "فهد",
+      "ليوبارد",
+      "نمر مرقط"
+     ],
+     "credit": "Photo by Dream on Pexels",
+     "source": "pexels-dream-3501653.jpg"
+    },
+    {
+     "img": "img/animals-13.jpg",
+     "a": [
+      "بطريق",
+      "بطاريق"
+     ],
+     "credit": "Photo by Dsd on Pexels",
+     "source": "pexels-dsd-143941-689784.jpg"
+    },
+    {
+     "img": "img/animals-14.jpg",
+     "a": [
+      "بجع",
+      "بجعة",
+      "بيليكان"
+     ],
+     "credit": "Photo by Enes Erdemli on Pexels",
+     "source": "pexels-enes-erdemli-649062305-35609485.jpg"
+    },
+    {
+     "img": "img/animals-16.jpg",
+     "a": [
+      "دب قطبي",
+      "دب ابيض",
+      "دب",
+      "دب الثلج"
+     ],
+     "credit": "Photo by Geraldine Geraldine on Pexels",
+     "source": "pexels-geraldine-geraldine-2154056267-33867566.jpg"
+    },
+    {
+     "img": "img/animals-17.jpg",
+     "a": [
+      "نسر",
+      "عقاب",
+      "نسر ابيض الرأس"
+     ],
+     "credit": "Photo by Gordy on Pexels",
+     "source": "pexels-gordy-7099328.jpg"
+    },
+    {
+     "img": "img/animals-18.jpg",
+     "a": [
+      "بقرة",
+      "بقره",
+      "بقر",
+      "ابقار"
+     ],
+     "credit": "Photo by Griffinw on Pexels",
+     "source": "pexels-griffinw-19977235.jpg"
+    },
+    {
+     "img": "img/animals-19.jpg",
+     "a": [
+      "وبر",
+      "هيراكس"
+     ],
+     "credit": "Photo by Guerrero De La Luz on Pexels",
+     "source": "pexels-guerrero-de-la-luz-346901328-32692931.jpg"
+    },
+    {
+     "img": "img/animals-20.jpg",
+     "a": [
+      "اسد",
+      "أسد",
+      "ليث"
+     ],
+     "credit": "Photo by Haim Charbit on Pexels",
+     "source": "pexels-haim-charbit-46102840-27742024.jpg"
+    },
+    {
+     "img": "img/animals-21.jpg",
+     "a": [
+      "قنفذ",
+      "قنفد"
+     ],
+     "credit": "Photo by Hartonosbg on Pexels",
+     "source": "pexels-hartonosbg-34826748.jpg"
+    },
+    {
+     "img": "img/animals-23.jpg",
+     "a": [
+      "ببغاء",
+      "ببغا",
+      "ماكاو",
+      "مكاو",
+      "ببغاوات"
+     ],
+     "credit": "Photo by Jamshed on Pexels",
+     "source": "pexels-jamshed-1316294.jpg"
+    },
+    {
+     "img": "img/animals-24.jpg",
+     "a": [
+      "غزال",
+      "ايل",
+      "أيل",
+      "وعل"
+     ],
+     "credit": "Photo by Jimmyflowers10 on Pexels",
+     "source": "pexels-jimmyflowers10-32803039.jpg"
+    },
+    {
+     "img": "img/animals-25.jpg",
+     "a": [
+      "كسلان",
+      "دب كسلان"
+     ],
+     "credit": "Photo by Jose Galarza on Pexels",
+     "source": "pexels-jose-galarza-677920650-19760427.jpg"
+    },
+    {
+     "img": "img/animals-26.jpg",
+     "a": [
+      "فلامنغو",
+      "فلامينغو",
+      "نحام",
+      "طائر الفلامنغو"
+     ],
+     "credit": "Photo by Kerber on Pexels",
+     "source": "pexels-kerber-1327405.jpg"
+    },
+    {
+     "img": "img/animals-27.jpg",
+     "a": [
+      "نمر",
+      "تايغر",
+      "نمر مخطط",
+      "نمر بنغالي"
+     ],
+     "credit": "Photo by Kevin Bruhn on Pexels",
+     "source": "pexels-kevin-bruhn-2160372194-36674621.jpg"
+    },
+    {
+     "img": "img/animals-28.jpg",
+     "a": [
+      "قطة",
+      "قط",
+      "هر",
+      "بسة",
+      "قطه"
+     ],
+     "credit": "Photo by Konrads Photo on Pexels",
+     "source": "pexels-konrads-photo-40726788.jpg"
+    },
+    {
+     "img": "img/animals-29.jpg",
+     "a": [
+      "بومة",
+      "بوم"
+     ],
+     "credit": "Photo by Laubeaujac on Pexels",
+     "source": "pexels-laubeaujac-36658539.jpg"
+    },
+    {
+     "img": "img/animals-30.jpg",
+     "a": [
+      "ليمور",
+      "ليمر"
+     ],
+     "credit": "Photo by Lorenzo Manera on Pexels",
+     "source": "pexels-lorenzo-manera-686693293-35449030.jpg"
+    },
+    {
+     "img": "img/animals-31.jpg",
+     "a": [
+      "عجل",
+      "عجلة",
+      "عجل صغير",
+      "عجول",
+      "بقرة"
+     ],
+     "credit": "Photo by Manda Walker on Pexels",
+     "source": "pexels-manda-walker-3506863-35243823.jpg"
+    },
+    {
+     "img": "img/animals-32.jpg",
+     "a": [
+      "كلب",
+      "جرو",
+      "كلب صغير"
+     ],
+     "credit": "Photo by Manish Sharma on Pexels",
+     "source": "pexels-manish-sharma-1900698-29932030.jpg"
+    },
+    {
+     "img": "img/animals-34.jpg",
+     "a": [
+      "باندا حمراء",
+      "باندا",
+      "باندا صغيرة"
+     ],
+     "credit": "Photo by Molnartamasphotography on Pexels",
+     "source": "pexels-molnartamasphotography-27269360.jpg"
+    },
+    {
+     "img": "img/animals-35.jpg",
+     "a": [
+      "فيل",
+      "فيله"
+     ],
+     "credit": "Photo by Rachel Claire on Pexels",
+     "source": "pexels-rachel-claire-4577791.jpg"
+    },
+    {
+     "img": "img/animals-36.jpg",
+     "a": [
+      "زرافة",
+      "زرافه",
+      "زرافات"
+     ],
+     "credit": "Photo by Rachel Claire on Pexels",
+     "source": "pexels-rachel-claire-4577792.jpg"
+    },
+    {
+     "img": "img/animals-37.jpg",
+     "a": [
+      "نعامة",
+      "نعامه",
+      "نعام"
+     ],
+     "credit": "Photo by Simeon Maryska on Pexels",
+     "source": "pexels-simeon-maryska-2003803697-34778770.jpg"
+    },
+    {
+     "img": "img/animals-39.jpg",
+     "a": [
+      "كتكوت",
+      "فرخ",
+      "صوص",
+      "كتاكيت",
+      "فروج"
+     ],
+     "credit": "Photo by Umar S on Pexels",
+     "source": "pexels-umar-s-812619232-37150857.jpg"
+    },
+    {
+     "img": "img/animals-40.jpg",
+     "a": [
+      "بيسون",
+      "ثور",
+      "جاموس",
+      "ثور وحشي",
+      "بقر وحشي"
+     ],
+     "credit": "Photo by Valdemaras D on Pexels",
+     "source": "pexels-valdemaras-d-784301-7244258.jpg"
+    },
+    {
+     "img": "img/animals-41.jpg",
+     "a": [
+      "حصان",
+      "فرس",
+      "خيل",
+      "جواد"
+     ],
+     "credit": "Photo by Vedran Miletic on Pexels",
+     "source": "pexels-vedran-miletic-1215404-2313396.jpg"
+    },
+    {
+     "img": "img/animals-42.jpg",
+     "a": [
+      "دب",
+      "دب بني"
+     ],
+     "credit": "Photo by Vincent Ma Janssen on Pexels",
+     "source": "pexels-vincent-ma-janssen-3048722.jpg"
+    },
+    {
+     "img": "img/animals-43.jpg",
+     "a": [
+      "ميركات",
+      "ميركت",
+      "سرقاط",
+      "نمس"
+     ],
+     "credit": "Photo by Vovaflame on Pexels",
+     "source": "pexels-vovaflame-2713133.jpg"
+    },
+    {
+     "img": "img/animals-44.jpg",
+     "a": [
+      "قطة",
+      "قط",
+      "هر",
+      "بسة",
+      "قطه"
+     ],
+     "credit": "Photo by Ykv1suals on Pexels",
+     "source": "pexels-ykv1suals-2162020305-37979761.jpg"
+    }
+   ]
+  },
+  {
+   "n": "أعلام",
+   "e": "🚩",
+   "items": [
+    {
+     "img": "img/flags-01.jpg",
+     "a": [
+      "استراليا",
+      "أستراليا"
+     ],
+     "credit": "Photo by Aboodi on Pexels",
+     "source": "pexels-aboodi-13899132 (1).jpg"
+    },
+    {
+     "img": "img/flags-03.jpg",
+     "a": [
+      "كوريا الجنوبية",
+      "كوريا",
+      "كوريا الجنوبيه"
+     ],
+     "credit": "Photo by Aboodi on Pexels",
+     "source": "pexels-aboodi-13966943.jpg"
+    },
+    {
+     "img": "img/flags-04.jpg",
+     "a": [
+      "ايران",
+      "إيران"
+     ],
+     "credit": "Photo by Aboodi on Pexels",
+     "source": "pexels-aboodi-13992106.jpg"
+    },
+    {
+     "img": "img/flags-05.jpg",
+     "a": [
+      "الامارات",
+      "الإمارات",
+      "الامارات العربية المتحدة",
+      "الإمارات العربية"
+     ],
+     "credit": "Photo by Aboodi on Pexels",
+     "source": "pexels-aboodi-18294707.jpg"
+    },
+    {
+     "img": "img/flags-06.jpg",
+     "a": [
+      "فلسطين"
+     ],
+     "credit": "Photo by Afitab on Pexels",
+     "source": "pexels-afitab-152665775-34178723.jpg"
+    },
+    {
+     "img": "img/flags-07.jpg",
+     "a": [
+      "باكستان"
+     ],
+     "credit": "Photo by Azhaan Bashmil on Pexels",
+     "source": "pexels-azhaan-bashmil-728761857-30497672.jpg"
+    },
+    {
+     "img": "img/flags-08.jpg",
+     "a": [
+      "البرتغال",
+      "برتغال"
+     ],
+     "credit": "Photo by Cruz In Portugal on Pexels",
+     "source": "pexels-cruz-in-portugal-26448162.jpg"
+    },
+    {
+     "img": "img/flags-09.jpg",
+     "a": [
+      "الصين",
+      "صين"
+     ],
+     "credit": "Photo by Da Na on Pexels",
+     "source": "pexels-da-na-461418424-28635331.jpg"
+    },
+    {
+     "img": "img/flags-10.jpg",
+     "a": [
+      "السعودية",
+      "المملكة العربية السعودية",
+      "سعودية"
+     ],
+     "credit": "Photo by Du_ Black on Pexels",
+     "source": "pexels-du_-black-2150658020-36405563.jpg"
+    },
+    {
+     "img": "img/flags-11.jpg",
+     "a": [
+      "تركيا"
+     ],
+     "credit": "Photo by Feyza Ebrar on Pexels",
+     "source": "pexels-feyza-ebrar-930560379-27166613.jpg"
+    },
+    {
+     "img": "img/flags-12.jpg",
+     "a": [
+      "اسبانيا",
+      "إسبانيا"
+     ],
+     "credit": "Photo by Fotografia Creativa on Pexels",
+     "source": "pexels-fotografia-creativa-2163020948-38731567.jpg"
+    },
+    {
+     "img": "img/flags-14.jpg",
+     "a": [
+      "ماليزيا"
+     ],
+     "credit": "Photo by Hyqall1803 on Pexels",
+     "source": "pexels-hyqall1803-19555394.jpg"
+    },
+    {
+     "img": "img/flags-15.jpg",
+     "a": [
+      "ايطاليا",
+      "إيطاليا"
+     ],
+     "credit": "Photo by Jan Van Der Wolf on Pexels",
+     "source": "pexels-jan-van-der-wolf-11680885-17881598 (1).jpg"
+    },
+    {
+     "img": "img/flags-17.jpg",
+     "a": [
+      "كندا"
+     ],
+     "credit": "Photo by Jaredvandermeer on Pexels",
+     "source": "pexels-jaredvandermeer-3744699.jpg"
+    },
+    {
+     "img": "img/flags-18.jpg",
+     "a": [
+      "البرازيل"
+     ],
+     "credit": "Photo by Jonathanborba on Pexels",
+     "source": "pexels-jonathanborba-15831911.jpg"
+    },
+    {
+     "img": "img/flags-19.jpg",
+     "a": [
+      "نيجيريا"
+     ],
+     "credit": "Photo by Lekepov on Pexels",
+     "source": "pexels-lekepov-2044219506-38960393.jpg"
+    },
+    {
+     "img": "img/flags-21.jpg",
+     "a": [
+      "فرنسا"
+     ],
+     "credit": "Photo by Matreding on Pexels",
+     "source": "pexels-matreding-18111222.jpg"
+    },
+    {
+     "img": "img/flags-22.jpg",
+     "a": [
+      "الاردن",
+      "الأردن"
+     ],
+     "credit": "Photo by Mihaela Claudia Puscas on Pexels",
+     "source": "pexels-mihaela-claudia-puscas-836545137-23124608.jpg"
+    },
+    {
+     "img": "img/flags-23.jpg",
+     "a": [
+      "بريطانيا",
+      "المملكة المتحدة",
+      "انجلترا",
+      "إنجلترا"
+     ],
+     "credit": "Photo by Mikebird on Pexels",
+     "source": "pexels-mikebird-12592538.jpg"
+    },
+    {
+     "img": "img/flags-24.jpg",
+     "a": [
+      "الهند"
+     ],
+     "credit": "Photo by Ohmyshahs on Pexels",
+     "source": "pexels-ohmyshahs-32441588.jpg"
+    },
+    {
+     "img": "img/flags-25.jpg",
+     "a": [
+      "جنوب افريقيا",
+      "جنوب أفريقيا",
+      "جنوب إفريقيا"
+     ],
+     "credit": "Photo by Ubuntu Images on Pexels",
+     "source": "pexels-ubuntu-images-140938303-11514758.jpg"
+    },
+    {
+     "img": "img/flags-26.jpg",
+     "a": [
+      "روسيا"
+     ],
+     "credit": "Photo by Welov on Pexels",
+     "source": "pexels-welov-11875346.jpg"
+    },
+    {
+     "img": "img/flags-27.jpg",
+     "a": [
+      "المانيا",
+      "ألمانيا"
+     ],
+     "credit": "Photo by Wolfgang Weiser on Pexels",
+     "source": "pexels-wolfgang-weiser-467045605-37336305.jpg"
+    },
+    {
+     "img": "img/flags-28.jpg",
+     "a": [
+      "اذربيجان",
+      "أذربيجان",
+      "ازربيجان"
+     ],
+     "credit": "Photo by Zulfugarkarimov on Pexels",
+     "source": "pexels-zulfugarkarimov-33237519.jpg"
+    }
+   ]
+  },
+  {
+   "n": "أكلات",
+   "e": "🍲",
+   "items": [
+    {
+     "img": "img/food-00.jpg",
+     "a": [
+      "برجر",
+      "همبرغر",
+      "هامبرغر",
+      "برغر"
+     ],
+     "credit": "Photo by Ali Dashti on Pexels",
+     "source": "pexels-ali-dashti-506667798-17398037.jpg"
+    },
+    {
+     "img": "img/food-02.jpg",
+     "a": [
+      "مندي",
+      "كبسة",
+      "مجبوس",
+      "مضغوط",
+      "لحم مندي"
+     ],
+     "credit": "Photo by Ali Dashti on Pexels",
+     "source": "pexels-ali-dashti-506667798-17650197.jpg"
+    },
+    {
+     "img": "img/food-04.jpg",
+     "a": [
+      "ملوخية",
+      "ملوخيه",
+      "ملوخيا"
+     ],
+     "credit": "Photo by Ali Dashti on Pexels",
+     "source": "pexels-ali-dashti-506667798-17696680.jpg"
+    },
+    {
+     "img": "img/food-05.jpg",
+     "a": [
+      "كوسا محشي",
+      "محشي كوسا",
+      "كوسا",
+      "كوسة",
+      "محشي"
+     ],
+     "credit": "Photo by Anthony Rahayel on Pexels",
+     "source": "pexels-anthony-rahayel-125801377-38706545.jpg"
+    },
+    {
+     "img": "img/food-06.jpg",
+     "a": [
+      "كبة",
+      "كبه",
+      "كبة مقلية"
+     ],
+     "credit": "Photo by Anthony Rahayel on Pexels",
+     "source": "pexels-anthony-rahayel-125801377-39548937.jpg"
+    },
+    {
+     "img": "img/food-07.jpg",
+     "a": [
+      "ورق عنب",
+      "ورق دوالي",
+      "دوالي",
+      "محشي ورق عنب",
+      "دولمة",
+      "يلنجي"
+     ],
+     "credit": "Photo by Esraa Abuhashem on Pexels",
+     "source": "pexels-esraa-abuhashem-259736-10106917.jpg"
+    },
+    {
+     "img": "img/food-08.jpg",
+     "a": [
+      "دجاج مقلي",
+      "فراخ مقلية",
+      "دجاج مقرمش",
+      "بروستد",
+      "دجاج",
+      "فراخ"
+     ],
+     "credit": "Photo by Foturecreative on Pexels",
+     "source": "pexels-foturecreative-33101863.jpg"
+    },
+    {
+     "img": "img/food-10.jpg",
+     "a": [
+      "كشري",
+      "كشرى",
+      "كوشري"
+     ],
+     "credit": "Photo by Madeinegypt Ca on Pexels",
+     "source": "pexels-madeinegypt-ca-121489142-10445962.jpg"
+    },
+    {
+     "img": "img/food-12.jpg",
+     "a": [
+      "ملفوف",
+      "محشي ملفوف",
+      "كرنب",
+      "لفائف الملفوف",
+      "محشي كرنب"
+     ],
+     "credit": "Photo by Nour Alhoda on Pexels",
+     "source": "pexels-nour-alhoda-2151678059-32802073.jpg"
+    },
+    {
+     "img": "img/food-14.jpg",
+     "a": [
+      "معكرونة",
+      "مكرونة",
+      "سباغيتي",
+      "اسباغيتي",
+      "باستا",
+      "سباجتي"
+     ],
+     "credit": "Photo by Shameel Mukkath on Pexels",
+     "source": "pexels-shameel-mukkath-3421394-5175528.jpg"
+    },
+    {
+     "img": "img/food-15.jpg",
+     "a": [
+      "لحم بعجين",
+      "لحمة بعجين",
+      "صفيحة",
+      "معجنات"
+     ],
+     "credit": "Photo by Shameel Mukkath on Pexels",
+     "source": "pexels-shameel-mukkath-3421394-6089825.jpg"
+    }
+   ]
+  },
+  {
+   "n": "فواكه",
+   "e": "🍎",
+   "items": [
+    {
+     "img": "img/fruit-01.jpg",
+     "a": [
+      "توت",
+      "توت العليق",
+      "توت احمر",
+      "توت أحمر",
+      "راسبيري",
+      "عليق"
+     ],
+     "credit": "Photo by Amar on Pexels",
+     "source": "pexels-amar-41303885.jpg"
+    },
+    {
+     "img": "img/fruit-02.jpg",
+     "a": [
+      "دوريان",
+      "دوريون"
+     ],
+     "credit": "Photo by Andromeda99 on Pexels",
+     "source": "pexels-andromeda99-18068868.jpg"
+    },
+    {
+     "img": "img/fruit-03.jpg",
+     "a": [
+      "برتقال",
+      "برتقالة",
+      "برتقاله"
+     ],
+     "credit": "Photo by Anna Nekrashevich on Pexels",
+     "source": "pexels-anna-nekrashevich-7214901.jpg"
+    },
+    {
+     "img": "img/fruit-04.jpg",
+     "a": [
+      "باشن فروت",
+      "فاكهة العاطفة",
+      "باشن",
+      "ماراكوجا",
+      "فاكهة الباشن"
+     ],
+     "credit": "Photo by Any Lane on Pexels",
+     "source": "pexels-any-lane-5945945.jpg"
+    },
+    {
+     "img": "img/fruit-05.jpg",
+     "a": [
+      "كيوي"
+     ],
+     "credit": "Photo by Any Lane on Pexels",
+     "source": "pexels-any-lane-5946070.jpg"
+    },
+    {
+     "img": "img/fruit-06.jpg",
+     "a": [
+      "بطيخ",
+      "بطيخة",
+      "جبس"
+     ],
+     "credit": "Photo by Any Lane on Pexels",
+     "source": "pexels-any-lane-5946081.jpg"
+    },
+    {
+     "img": "img/fruit-07.jpg",
+     "a": [
+      "عنب",
+      "عناقيد"
+     ],
+     "credit": "Photo by Any Lane on Pexels",
+     "source": "pexels-any-lane-5946082.jpg"
+    },
+    {
+     "img": "img/fruit-08.jpg",
+     "a": [
+      "فاكهة التنين",
+      "تنين",
+      "دراغون فروت",
+      "بيتايا",
+      "دراجون فروت"
+     ],
+     "credit": "Photo by Baarast Project on Pexels",
+     "source": "pexels-baarast-project-243124132-12337545.jpg"
+    },
+    {
+     "img": "img/fruit-09.jpg",
+     "a": [
+      "رمان",
+      "رمانة"
+     ],
+     "credit": "Photo by Badulescu Badulescu on Pexels",
+     "source": "pexels-badulescu-badulescu-1138694-2171078.jpg"
+    },
+    {
+     "img": "img/fruit-10.jpg",
+     "a": [
+      "يوسفي",
+      "برتقال",
+      "مندرين",
+      "ماندرين",
+      "كلمنتين",
+      "كليمنتين"
+     ],
+     "credit": "Photo by Chiko Sinkala on Pexels",
+     "source": "pexels-chiko-sinkala-70201719-8373706.jpg"
+    },
+    {
+     "img": "img/fruit-11.jpg",
+     "a": [
+      "بطيخ",
+      "بطيخة"
+     ],
+     "credit": "Photo by Enginakyurt on Pexels",
+     "source": "pexels-enginakyurt-2894205.jpg"
+    },
+    {
+     "img": "img/fruit-12.jpg",
+     "a": [
+      "شمام",
+      "قاوون",
+      "كنتالوب",
+      "بطيخ اصفر"
+     ],
+     "credit": "Photo by Enginakyurt on Pexels",
+     "source": "pexels-enginakyurt-2894285.jpg"
+    },
+    {
+     "img": "img/fruit-13.jpg",
+     "a": [
+      "كاكا",
+      "كاكي",
+      "خرما",
+      "لوتس",
+      "فاكهة الكاكي"
+     ],
+     "credit": "Photo by F on Pexels",
+     "source": "pexels-f-2154796291-34485884.jpg"
+    },
+    {
+     "img": "img/fruit-14.jpg",
+     "a": [
+      "تين شوكي",
+      "صبر",
+      "صبار",
+      "تين هندي"
+     ],
+     "credit": "Photo by Giovanni Bongarzone on Pexels",
+     "source": "pexels-giovanni-bongarzone-239175140-39141726.jpg"
+    },
+    {
+     "img": "img/fruit-15.jpg",
+     "a": [
+      "مانجو",
+      "مانغا",
+      "منجا",
+      "مانجا",
+      "انبه",
+      "مانغو"
+     ],
+     "credit": "Photo by Gustavo Fring on Pexels",
+     "source": "pexels-gustavo-fring-7156058.jpg"
+    },
+    {
+     "img": "img/fruit-17.jpg",
+     "a": [
+      "يوسفي",
+      "برتقال",
+      "مندرين",
+      "ماندرين",
+      "كلمنتين",
+      "كليمنتين"
+     ],
+     "credit": "Photo by Jayce Q on Pexels",
+     "source": "pexels-jayce-q-132128526-36590032.jpg"
+    },
+    {
+     "img": "img/fruit-18.jpg",
+     "a": [
+      "مانجو",
+      "مانغا",
+      "منجا",
+      "مانجا",
+      "مانغو",
+      "انبه"
+     ],
+     "credit": "Photo by Julieaagaard on Pexels",
+     "source": "pexels-julieaagaard-2294471.jpg"
+    },
+    {
+     "img": "img/fruit-19.jpg",
+     "a": [
+      "كمثرى",
+      "اجاص",
+      "إجاص",
+      "كمثري",
+      "بير",
+      "كمثره"
+     ],
+     "credit": "Photo by Kate L on Pexels",
+     "source": "pexels-kate-l-2149358429-31024470.jpg"
+    },
+    {
+     "img": "img/fruit-20.jpg",
+     "a": [
+      "تفاح",
+      "تفاحة",
+      "تفاحه",
+      "تفاح اخضر"
+     ],
+     "credit": "Photo by Laura Lumimaa on Pexels",
+     "source": "pexels-laura-lumimaa-1119727985-27289084.jpg"
+    },
+    {
+     "img": "img/fruit-21.jpg",
+     "a": [
+      "تين",
+      "تينة"
+     ],
+     "credit": "Photo by Lidya Kohen on Pexels",
+     "source": "pexels-lidya-kohen-250321-12488382.jpg"
+    },
+    {
+     "img": "img/fruit-22.jpg",
+     "a": [
+      "توت ازرق",
+      "توت أزرق",
+      "بلوبيري",
+      "عنب الدب",
+      "توت"
+     ],
+     "credit": "Photo by Monstera on Pexels",
+     "source": "pexels-monstera-12716481.jpg"
+    },
+    {
+     "img": "img/fruit-23.jpg",
+     "a": [
+      "فراولة",
+      "فراوله",
+      "فريز",
+      "فراولا"
+     ],
+     "credit": "Photo by Nietjuhart on Pexels",
+     "source": "pexels-nietjuhart-934066.jpg"
+    },
+    {
+     "img": "img/fruit-24.jpg",
+     "a": [
+      "ليتشي",
+      "ليشي",
+      "لتشي"
+     ],
+     "credit": "Photo by Pauline Raw on Pexels",
+     "source": "pexels-pauline-raw-131148428-41133182.jpg"
+    },
+    {
+     "img": "img/fruit-25.jpg",
+     "a": [
+      "رامبوتان",
+      "رامبوتن",
+      "رمبوتان"
+     ],
+     "credit": "Photo by Ryshy S on Pexels",
+     "source": "pexels-ryshy-s-2149956588-35539330.jpg"
+    },
+    {
+     "img": "img/fruit-26.jpg",
+     "a": [
+      "تين",
+      "تينة"
+     ],
+     "credit": "Photo by Solodsha on Pexels",
+     "source": "pexels-solodsha-7664087.jpg"
+    },
+    {
+     "img": "img/fruit-27.jpg",
+     "a": [
+      "كيفانو",
+      "خيار قرني",
+      "كيوانو",
+      "قثاء قرنية",
+      "ثمرة قرنية"
+     ],
+     "credit": "Photo by Tijana Drndarski on Pexels",
+     "source": "pexels-tijana-drndarski-449691-5490122.jpg"
+    },
+    {
+     "img": "img/fruit-28.jpg",
+     "a": [
+      "اناناس",
+      "أناناس",
+      "اناناسة"
+     ],
+     "credit": "Photo by Tonywuphotography on Pexels",
+     "source": "pexels-tonywuphotography-16814703.jpg"
+    },
+    {
+     "img": "img/fruit-29.jpg",
+     "a": [
+      "خوخ",
+      "خوخة",
+      "دراق",
+      "دراقن",
+      "دراقة"
+     ],
+     "credit": "Photo by Valentin Ivantsov on Pexels",
+     "source": "pexels-valentin-ivantsov-2154772556-34414484.jpg"
+    },
+    {
+     "img": "img/fruit-30.jpg",
+     "a": [
+      "موز",
+      "موزة",
+      "موزه"
+     ],
+     "credit": "Photo by Yelenaodintsova on Pexels",
+     "source": "pexels-yelenaodintsova-13211456.jpg"
+    }
+   ]
+  },
+  {
+   "n": "مركبات",
+   "e": "🚗",
+   "items": [
+    {
+     "img": "img/vehicle-00.jpg",
+     "a": [
+      "رافعة شوكية",
+      "رافعه شوكيه",
+      "فورك ليفت",
+      "رافعة",
+      "فوركلفت"
+     ],
+     "credit": "Photo by Acecranesindia on Pexels",
+     "source": "pexels-acecranesindia-29491416.jpg"
+    },
+    {
+     "img": "img/vehicle-01.jpg",
+     "a": [
+      "جرافة",
+      "جرافه",
+      "حفارة",
+      "لودر",
+      "شيول",
+      "جي سي بي",
+      "تركس",
+      "بوكلين"
+     ],
+     "credit": "Photo by Ahmed Al Hilali on Pexels",
+     "source": "pexels-ahmed-al-hilali-84876-15495394.jpg"
+    },
+    {
+     "img": "img/vehicle-02.jpg",
+     "a": [
+      "ترام",
+      "ترامواي",
+      "قطار كهربائي",
+      "ترام كهربائي"
+     ],
+     "credit": "Photo by Alek on Pexels",
+     "source": "pexels-alek-7065563.jpg"
+    },
+    {
+     "img": "img/vehicle-04.jpg",
+     "a": [
+      "فان",
+      "شاحنة صغيرة",
+      "ميني باص",
+      "فان نقل",
+      "سيارة نقل",
+      "فانات"
+     ],
+     "credit": "Photo by Bernard Foss on Pexels",
+     "source": "pexels-bernard-foss-3049419-4620555.jpg"
+    },
+    {
+     "img": "img/vehicle-05.jpg",
+     "a": [
+      "باص لندن",
+      "باص بطابقين",
+      "باص",
+      "حافلة",
+      "اوتوبيس",
+      "باص احمر",
+      "حافلة بطابقين"
+     ],
+     "credit": "Photo by Bertellifotografia on Pexels",
+     "source": "pexels-bertellifotografia-28809206.jpg"
+    },
+    {
+     "img": "img/vehicle-06.jpg",
+     "a": [
+      "شاحنة",
+      "قلاب",
+      "شاحنة قلابة",
+      "تريلا",
+      "لوري",
+      "سيارة قلاب"
+     ],
+     "credit": "Photo by Celalkeser on Pexels",
+     "source": "pexels-celalkeser-36506004.jpg"
+    },
+    {
+     "img": "img/vehicle-07.jpg",
+     "a": [
+      "تاكسي",
+      "سيارة اجرة",
+      "سيارة أجرة",
+      "اجرة",
+      "تكسي"
+     ],
+     "credit": "Photo by Daka on Pexels",
+     "source": "pexels-daka-12471747.jpg"
+    },
+    {
+     "img": "img/vehicle-08.jpg",
+     "a": [
+      "بلدوزر",
+      "جرافة",
+      "تركس",
+      "جرارة"
+     ],
+     "credit": "Photo by Dapur Melodi on Pexels",
+     "source": "pexels-dapur-melodi-192125-1009926 (1).jpg"
+    },
+    {
+     "img": "img/vehicle-10.jpg",
+     "a": [
+      "سكوتر",
+      "دراجة نارية",
+      "دراجة",
+      "موتور",
+      "دباب",
+      "فيسبا",
+      "موتوسيكل"
+     ],
+     "credit": "Photo by Gorkemography on Pexels",
+     "source": "pexels-gorkemography-1013671176-36675160.jpg"
+    },
+    {
+     "img": "img/vehicle-11.jpg",
+     "a": [
+      "طائرة",
+      "طيارة",
+      "طائره",
+      "طياره",
+      "طائرة ركاب",
+      "جت"
+     ],
+     "credit": "Photo by Juan Hernandez on Pexels",
+     "source": "pexels-juan-hernandez-433338469-16161497.jpg"
+    },
+    {
+     "img": "img/vehicle-12.jpg",
+     "a": [
+      "كرافان",
+      "كارافان",
+      "بيت متنقل",
+      "منزل متنقل",
+      "كرفان",
+      "سيارة تخييم"
+     ],
+     "credit": "Photo by Kampus on Pexels",
+     "source": "pexels-kampus-7967392.jpg"
+    },
+    {
+     "img": "img/vehicle-13.jpg",
+     "a": [
+      "جريدر",
+      "كريدر",
+      "ممهدة",
+      "مسوية"
+     ],
+     "credit": "Photo by Mehmetakifarts on Pexels",
+     "source": "pexels-mehmetakifarts-18812422.jpg"
+    },
+    {
+     "img": "img/vehicle-14.jpg",
+     "a": [
+      "دراجة نارية",
+      "موتور",
+      "موتوسيكل",
+      "دراجة",
+      "هارلي",
+      "دباب"
+     ],
+     "credit": "Photo by Noelace on Pexels",
+     "source": "pexels-noelace-16108566.jpg"
+    },
+    {
+     "img": "img/vehicle-15.jpg",
+     "a": [
+      "عربة غولف",
+      "عربات غولف",
+      "سيارة غولف",
+      "سيارات غولف",
+      "كارت غولف",
+      "جولف",
+      "غولف"
+     ],
+     "credit": "Photo by Pixabay on Pexels",
+     "source": "pexels-pixabay-274108.jpg"
+    },
+    {
+     "img": "img/vehicle-16.jpg",
+     "a": [
+      "شاحنة",
+      "تريلا",
+      "لوري",
+      "كاميون",
+      "شاحنة نقل",
+      "نقل",
+      "قاطرة"
+     ],
+     "credit": "Photo by R9media on Pexels",
+     "source": "pexels-r9media-41158058.jpg"
+    },
+    {
+     "img": "img/vehicle-17.jpg",
+     "a": [
+      "حفارة",
+      "حفار",
+      "مجرفة",
+      "اكسكفاتور",
+      "بوكلين",
+      "بوكلاين"
+     ],
+     "credit": "Photo by Rezwan on Pexels",
+     "source": "pexels-rezwan-1078884.jpg"
+    },
+    {
+     "img": "img/vehicle-18.jpg",
+     "a": [
+      "مدحلة",
+      "مدحله",
+      "رولو",
+      "رولر",
+      "مسطحة"
+     ],
+     "credit": "Photo by Robertkso on Pexels",
+     "source": "pexels-robertkso-12274274.jpg"
+    },
+    {
+     "img": "img/vehicle-19.jpg",
+     "a": [
+      "قلاب",
+      "شاحنة قلابة",
+      "دمبر",
+      "شاحنة",
+      "قلابة",
+      "سيارة قلاب"
+     ],
+     "credit": "Photo by Robertkso on Pexels",
+     "source": "pexels-robertkso-14484399.jpg"
+    },
+    {
+     "img": "img/vehicle-21.jpg",
+     "a": [
+      "رافعة",
+      "رافعة سلة",
+      "رافعة بشرية",
+      "رافعه"
+     ],
+     "credit": "Photo by Theshuttervision on Pexels",
+     "source": "pexels-theshuttervision-9690057.jpg"
+    },
+    {
+     "img": "img/vehicle-22.jpg",
+     "a": [
+      "رافعة",
+      "كرين",
+      "رافعة برجية",
+      "ونش",
+      "رافعة بناء",
+      "رافعه"
+     ],
+     "credit": "Photo by Vadym Alyekseyenko on Pexels",
+     "source": "pexels-vadym-alyekseyenko-137433856-38520017.jpg"
+    },
+    {
+     "img": "img/vehicle-23.jpg",
+     "a": [
+      "باص",
+      "حافلة",
+      "اوتوبيس",
+      "باص ياباني",
+      "باص ركاب",
+      "حافله"
+     ],
+     "credit": "Photo by Vinnyanugraha on Pexels",
+     "source": "pexels-vinnyanugraha-33326934.jpg"
+    },
+    {
+     "img": "img/vehicle-24.jpg",
+     "a": [
+      "باص مدرسي",
+      "باص مدرسة",
+      "حافلة مدرسية",
+      "باص",
+      "حافلة",
+      "اوتوبيس"
+     ],
+     "credit": "Photo by Vitaliy Haiduk on Pexels",
+     "source": "pexels-vitaliy-haiduk-326720599-19760978.jpg"
+    }
+   ]
+  }
+ ]
+}

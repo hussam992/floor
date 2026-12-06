@@ -1,0 +1,21 @@
+{"style":"Photorealistic professional food photo, single dish centered, natural soft lighting, plain neutral background, no text, no letters, no logos, no people",
+ "categories":[
+ {"n":"أكلات","e":"🍲","items":[
+  {"q":"Saudi kabsa rice with roasted lamb on a large platter","a":["كبسة","مندي","مجبوس"]},
+  {"q":"Jordanian mansaf lamb with yogurt sauce on rice and flatbread","a":["منسف"]},
+  {"q":"maqluba upside-down rice cake with vegetables and chicken","a":["مقلوبة","مقلوبه"]},
+  {"q":"knafeh golden cheese pastry with syrup and pistachios","a":["كنافة","كنافه"]},
+  {"q":"hummus bowl with olive oil and paprika","a":["حمص","حمّص"]},
+  {"q":"falafel balls with tahini sauce","a":["فلافل","فلافل","طعمية"]},
+  {"q":"chicken shawarma sandwich wrap","a":["شاورما","شورما"]},
+  {"q":"baklava pastry with pistachios","a":["بقلاوة","بقلاوه","بقلاوا"]},
+  {"q":"tabbouleh parsley salad with bulgur and tomato","a":["تبولة","تبوله"]},
+  {"q":"fattoush salad with crispy bread pieces","a":["فتوش","سلطة فتوش"]},
+  {"q":"grilled kebab skewers with grilled tomato","a":["كباب","شيش كباب","مشاوي"]},
+  {"q":"um ali Egyptian bread pudding in a bowl","a":["ام علي","أم علي"]},
+  {"q":"samosa fried pastry triangles","a":["سمبوسة","سمبوسك","سمبوسه"]},
+  {"q":"shakshuka eggs poached in tomato sauce in a pan","a":["شكشوكة","شكشوكه"]},
+  {"q":"dates on a plate with Arabic coffee dallah","a":["تمر","تمور"]},
+  {"q":"labneh dip with olive oil and za'atar","a":["لبنة","لبنه"]}
+ ]}
+]}
