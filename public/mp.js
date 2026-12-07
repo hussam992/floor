@@ -58,7 +58,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     if (host && n >= 2) $('#go').onclick = () => sk.emit('start');
     document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { myFace = +b.dataset.f; sk.emit('face', myFace); });
   }
-  let rl = 0;
+  let rl = 0, lastPass = 0;
   function drawRoulette(d) { // قرعة عشوائية: من يبدأ؟
     const my = ++rl, P = d.pool, wi = P.findIndex(p => p.i == d.winner), STEPS = 24, seq = [];
     const r0 = ((wi - (STEPS - 1)) % P.length + P.length) % P.length;
@@ -114,18 +114,23 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       app.innerHTML = `<div class="top"><span>فئة: ${esc(D.cat)}</span><span>${mySide < 0 ? '👀 مشاهدة' : 'مبارزة'}</span></div>
       <div class="duel"><div>${fimg(D.faces[0], 'pf')}${esc(D.names[0])}<div class="clock" id="c0"></div></div><div>${fimg(D.faces[1], 'pf')}${esc(D.names[1])}<div class="clock" id="c1"></div></div></div>
       <div class="pic" id="pic"></div><div class="msg" id="fl"></div>
-      ${mySide < 0 ? '' : '<div class="mic" id="mic">🎙️</div><input id="tx" placeholder="اكتب الإجابة (احتياطي)" style="display:none"><button class="r" id="ps">تخطي (−3 ثوانٍ)</button>'}`;
+      ${mySide < 0 ? '' : '<div class="mic" id="mic">🎙️</div><input id="tx" placeholder="اكتب الإجابة (احتياطي)" style="display:none"><button class="r" id="ps">تخطي (−3 ثوانٍ) — أو قل «باس»</button>'}`;
       if (mySide >= 0) { $('#ps').onclick = () => sk.emit('pass'); startRec(); }
     }
     [0, 1].forEach(i => { const e = $('#c' + i); e.textContent = D.t[i].toFixed(1); e.className = 'clock' + (D.turn == i ? ' on' : '') + (D.t[i] < 10 ? ' low' : ''); });
     const pc = $('#pic'); if (pc.dataset.s != D.item) { pc.dataset.s = D.item; pulse('pic', 'pp'); pc.innerHTML = isImg(D.item) ? `<img src="${esc(D.item)}" alt="">` : D.item; }
-    $('#fl').textContent = D.flash; const m = $('#mic'); if (m) m.className = 'mic' + (D.turn == mySide ? ' on' : '');
+    $('#fl').textContent = D.flash; $('#fl').style.color = /الإجابة الصحيحة/.test(D.flash) ? 'var(--gold)' : ''; const m = $('#mic'); if (m) m.className = 'mic' + (D.turn == mySide ? ' on' : '');
   }
   function showTx() { const x = $('#tx'); if (!x) return; x.style.display = 'block'; x.onkeydown = e => { if (e.key == 'Enter') { sk.emit('ans', [x.value]); x.value = ''; } }; }
   function startRec() {
     if (!SR) return showTx();
     rec = new SR(); rec.lang = 'ar-SA'; rec.continuous = true; rec.interimResults = true; rec.maxAlternatives = 3;
-    rec.onresult = e => { if (!D || D.turn != mySide) return; const t = []; for (let r = e.resultIndex; r < e.results.length; r++) for (let a = 0; a < e.results[r].length; a++) t.push(e.results[r][a].transcript); sk.emit('ans', t); };
+    const PASSW = ['باس', 'pass', 'تخطي', 'تخطى', 'سكيب', 'skip'], isPass = x => { const k = x.trim().toLowerCase().split(/\s+/); return k.length <= 2 && k.every(a => PASSW.includes(a)); };
+    rec.onresult = e => {
+      if (!D || D.turn != mySide) return; const t = [];
+      for (let r = e.resultIndex; r < e.results.length; r++) for (let a = 0; a < e.results[r].length; a++) t.push(e.results[r][a].transcript);
+      if (t.some(isPass)) { if (Date.now() - lastPass > 1500) { lastPass = Date.now(); sk.emit('pass'); } return; }   // قول «باس» = تخطٍّ بالصوت
+      sk.emit('ans', t); };
     rec.onerror = e => { if (e.error == 'not-allowed' || e.error == 'service-not-allowed') { const f = $('#fl'); if (f) f.textContent = 'اسمح باستخدام المايكروفون'; showTx(); } };
     const me_ = rec; rec.onend = () => { if (D && rec === me_) setTimeout(() => { try { me_.start(); } catch (e) {} }, 150); };
     try { rec.start(); } catch (e) {}

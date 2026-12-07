@@ -63,14 +63,15 @@ io.on('connection', s => {
   const side = R => { const D = R && R.D; if (!D) return -1; return R.pl[D.c].sid == s.id ? 0 : R.pl[D.d].sid == s.id ? 1 : -1; };
   s.on('ans', txts => {
     const R = room(s), D = R && R.D; if (!D || side(R) != D.turn || !Array.isArray(txts)) return;
-    const al = D.deck[D.k % D.deck.length].a.map(norm);
+    const cur = D.deck[D.k % D.deck.length], al = cur.a.map(norm);
     if (txts.slice(0, 6).some(t => { const n = norm(t); return al.some(a => n.includes(a)); })) {
-      D.flash = '✅ ' + R.pl[D.sides[D.turn]].name + ' أجاب صح'; D.k++; D.turn ^= 1; s.emit('ok'); emit(R);
+      D.flash = '✅ ' + R.pl[D.sides[D.turn]].name + ': ' + cur.a[0]; D.k++; D.turn ^= 1; s.emit('ok'); emit(R);
     }
   });
   s.on('pass', () => {
     const R = room(s), D = R && R.D; if (!D || side(R) != D.turn) return;
-    D.t[D.turn] -= 3; D.k++; D.flash = 'تخطي −3 ثوانٍ'; emit(R);
+    const it = D.deck[D.k % D.deck.length];
+    D.t[D.turn] -= 3; D.k++; D.flash = `⏭️ تخطي −3 ثوانٍ — الإجابة الصحيحة: ${it.a[0]}`; s.emit('ok'); emit(R);
   });
   s.on('disconnect', () => {
     const R = room(s); if (!R) return;

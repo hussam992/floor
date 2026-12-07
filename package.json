@@ -5,8 +5,7 @@
   "start": "node server.js",
   "fetch": "node scripts/fetch-images.js",
   "commons": "node scripts/fetch-commons.js",
-  "folder": "node scripts/build-from-folder.js",
-  "ai": "node scripts/generate-ai-images.js"
+  "folder": "node scripts/build-from-folder.js"
  },
  "dependencies": {
   "express": "^4.19.2",
