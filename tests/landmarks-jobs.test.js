@@ -8,7 +8,8 @@ const card = (name, aliases) => cards(name).find(item => item.a.some(value => al
 
 test('expanded professions and landmarks retain distinct canonical spoken answers', () => {
   assert.ok(cards('مهن').length >= 24);
-  assert.ok(cards('معالم').length >= 8);
+  assert.equal(cards('معالم').length, 11);
+  assert.ok(cards('معالم').every(item=>item.img.startsWith('img/landmark-clear-')));
   for (const category of ['مهن', 'معالم']) {
     const deck = cards(category);
     for (const item of deck) {
@@ -27,6 +28,7 @@ test('familiar landmark names work without accepting a generic building or a cit
     [['برج إيفل','برج ايفل'],['إيفل','برج ايفل','برج إفيل'],['برج','باريس']],
     [['تمثال الحرية'],['تمثال الحريه'],['تمثال','نيويورك']],
     [['بيغ بن','بيج بن','ساعة بيغ بن'],['بيج بن','ساعة لندن'],['ساعة','لندن']],
+    [['الكولوسيوم'],['كولوزيوم روما','الكوليسيوم','مدرج روما القديم'],['روما','مدرج']],
     [['برج خليفة','برج خليفه'],['برج خليفه'],['برج','دبي']],
     [['برج بيزا المائل','برج بيزا'],['برج بيزا','البرج المائل'],['برج']],
   ];

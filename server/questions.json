@@ -4433,16 +4433,21 @@
             "مدرج فلافيوس",
             "ساحة الكولوسيوم",
             "Colosseum",
-            "Coliseum"
+            "Coliseum",
+            "كولوزيوم روما",
+            "الكوليسيوم",
+            "كولسيوم روما",
+            "الكولوسيوم في روما",
+            "مدرج روما القديم"
           ],
           "difficulty": "easy",
-          "credit": "الكولوسيوم — David Iliff · CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) · تحجيم وتحويل WebP",
+          "credit": "Rome Colosseum exterior panorama.jpg — Nicholas Hartmann (Wikimedia Commons), CC BY-SA 4.0. المصدر: https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_panorama.jpg | الرخصة: https://creativecommons.org/licenses/by-sa/4.0/ | قصّ وتصغير وتحويل إلى WebP.",
           "title": "Colosseum in Rome, Italy - April 2007.jpg",
-          "source": "https://upload.wikimedia.org/wikipedia/commons/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_panorama.jpg",
           "sourcePage": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-          "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "imageChanges": "قصّ خفيف للحواف وتصغير وتحويل إلى WebP"
         },
         {
           "img": "img/landmark-clear-eiffel.webp",
@@ -4467,7 +4472,7 @@
           "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
         },
         {
-          "img": "img/stage3-land-burjkhalifa.webp",
+          "img": "img/landmark-clear-burj-khalifa.webp",
           "a": [
             "برج خليفة",
             "برج الخَليفة",
@@ -4479,7 +4484,7 @@
           "difficulty": "easy",
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:L19",
-          "imageChanges": "إعادة استخدام رسم اللعبة المطابق وتحويله إلى WebP"
+          "imageChanges": "قصّ مركزي من أصل اللعبة مع توضيح خفيف للحواف؛ دون تغيير المعلم أو إضافة تفاصيل؛ تحويل إلى WebP."
         },
         {
           "img": "img/landmark-clear-zayed.webp",
