@@ -4674,556 +4674,599 @@
       "e": "💡",
       "items": [
         {
-          "img": "img/inv-wheel.webp",
-          "a": [
-            "عجلة",
-            "العجلة",
-            "دولاب",
-            "دولاب خشبي"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I0",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-fire.webp",
-          "a": [
-            "نار",
-            "النار",
-            "اشتعال",
-            "لهب",
-            "حريق"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I1",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-writing.webp",
-          "a": [
-            "كتابة",
-            "الكتابة",
-            "لوح طيني",
-            "لوح مسماري",
-            "الكتابة المسمارية",
-            "لوح كتابة",
-            "الألواح الطينية"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I2",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-printing.webp",
-          "a": [
-            "طباعة",
-            "الطباعة",
-            "مطبعة",
-            "آلة الطباعة",
-            "جوتنبرغ",
-            "مطبعة جوتنبرغ",
-            "المطبعة"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I3",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-microscope.webp",
-          "a": [
-            "مجهر",
-            "المجهر",
-            "ميكروسكوب",
-            "المجهر الضوئي",
-            "الميكروسكوب"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I4",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-telescope.webp",
-          "a": [
-            "تلسكوب",
-            "التلسكوب",
-            "مقراب",
-            "تلسكوب فلكي",
-            "منظار",
-            "تيليسكوب"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I5",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-steam.webp",
-          "a": [
-            "محرك بخاري",
-            "المحرك البخاري",
-            "آلة بخارية",
-            "محرك البخار",
-            "آلة البخار",
-            "ماكينة بخار"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I6",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-telephone.webp",
-          "a": [
-            "هاتف",
-            "الهاتف",
-            "تلفون",
-            "تليفون",
-            "هاتف قديم",
-            "هاتف ارضي",
-            "هاتف أرضي",
-            "تلفون قديم"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I7",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-bulb.webp",
-          "a": [
-            "مصباح",
-            "لمبة",
-            "مصباح كهربائي",
-            "لمبه",
-            "المصباح الكهربائي",
-            "لمبة كهربائية",
-            "المصباح",
-            "لمبة اديسون",
-            "مصباح إديسون"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I8",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-car.webp",
-          "a": [
-            "سيارة",
-            "سيارة قديمة",
-            "السيارة",
-            "سيارة كلاسيكية",
-            "سيارة بنز",
-            "أول سيارة",
-            "عربة",
-            "سيارة فورد"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I9",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-airplane.webp",
-          "a": [
-            "طائرة",
-            "طيارة",
-            "طائرة الأخوين رايت",
-            "طائرة قديمة",
-            "الطائرة",
-            "الطائرة الأولى",
-            "طائرة رايت"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I10",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-radio.webp",
-          "a": [
-            "راديو",
-            "الراديو",
-            "مذياع",
-            "المذياع",
-            "جهاز راديو",
-            "راديو قديم"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I11",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-tv.webp",
+          "img": "img/inv-new-01.webp",
           "a": [
             "تلفزيون",
             "تلفاز",
-            "تلفزيون قديم",
-            "التلفاز",
-            "التلفزيون",
-            "تلفاز قديم"
+            "تليفزيون",
+            "TV"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I13",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-computer.webp",
+          "img": "img/inv-new-02.webp",
           "a": [
-            "حاسوب",
-            "كمبيوتر",
-            "الحاسوب",
-            "حاسوب قديم",
-            "كمبيوتر قديم",
-            "إنياك",
-            "الكمبيوتر",
-            "أول حاسوب"
+            "هاتف أرضي",
+            "هاتف",
+            "تلفون",
+            "تليفون",
+            "telephone"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I14",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-transistor.webp",
+          "img": "img/inv-new-03.webp",
           "a": [
-            "ترانزستور",
-            "الترانزستور",
-            "ترانزيستور",
-            "ترنزستور"
+            "مصباح كهربائي",
+            "لمبة",
+            "مصباح",
+            "ضو",
+            "light bulb"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I15",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-nuclear.webp",
+          "img": "img/inv-new-04.webp",
           "a": [
-            "طاقة نووية",
-            "الطاقة النووية",
-            "نووي",
-            "نووية",
-            "إشعاع",
-            "اشعاع نووي",
-            "إشعاع نووي",
-            "خطر نووي"
+            "كاميرا",
+            "آلة تصوير",
+            "camera"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I16",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-satellite.webp",
+          "img": "img/inv-new-05.webp",
           "a": [
-            "قمر صناعي",
-            "الأقمار الصناعية",
-            "قمر اصطناعي",
-            "سبوتنيك",
-            "الأقمار الاصطناعية",
-            "قمر"
+            "طائرة",
+            "طيارة",
+            "طياره",
+            "airplane"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I18",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-internet.webp",
+          "img": "img/inv-new-06.webp",
           "a": [
-            "إنترنت",
-            "الإنترنت",
-            "انترنت",
-            "شبكة",
-            "الشبكة العنكبوتية",
-            "شبكة عالمية",
-            "الشبكة",
-            "الانترنت",
-            "الويب",
-            "شبكة الانترنت"
+            "غسالة ملابس",
+            "غسالة",
+            "washing machine"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I19",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-laser.webp",
+          "img": "img/inv-new-07.webp",
           "a": [
-            "ليزر",
-            "الليزر",
-            "شعاع ليزر",
-            "أشعة الليزر",
-            "اشعة ليزر"
+            "ثلاجة",
+            "براد",
+            "تلاجة",
+            "fridge"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I20",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-dna.webp",
-          "a": [
-            "حمض نووي",
-            "الحمض النووي",
-            "دي إن إيه",
-            "dna",
-            "الدنا",
-            "جينات",
-            "الشفرة الوراثية",
-            "دي ان ايه",
-            "الجينوم",
-            "دنا"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I21",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-fiber.webp",
-          "a": [
-            "ألياف بصرية",
-            "الياف بصرية",
-            "الألياف البصرية",
-            "كابل ألياف",
-            "ألياف ضوئية",
-            "ليف بصري",
-            "فايبر",
-            "الياف ضوئية"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I24",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-atm.webp",
-          "a": [
-            "صراف آلي",
-            "الصراف الآلي",
-            "جهاز الصراف",
-            "ماكينة صراف",
-            "اي تي ام",
-            "atm",
-            "ماكينة سحب",
-            "صراف",
-            "الصراف",
-            "صراف الي",
-            "ماكينة الصراف"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I26",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-cpu.webp",
-          "a": [
-            "معالج",
-            "المعالج",
-            "شريحة",
-            "رقاقة",
-            "سي بي يو",
-            "cpu",
-            "وحدة المعالجة المركزية",
-            "معالج الكمبيوتر",
-            "شريحة إلكترونية",
-            "دائرة متكاملة"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I27",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-pen.webp",
-          "a": [
-            "قلم جاف",
-            "القلم الجاف",
-            "قلم",
-            "قلم حبر",
-            "بيرو",
-            "القلم",
-            "قلم حبر جاف"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I28",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/inv-microwave.webp",
+          "img": "img/inv-new-08.webp",
           "a": [
             "ميكروويف",
-            "فرن ميكروويف",
-            "الميكروويف",
-            "مايكروويف",
-            "فرن الميكروويف",
-            "ميكرويف",
             "مايكرويف",
-            "فرن مايكروويف"
+            "ميكرويف",
+            "microwave"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I29",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-battery.webp",
+          "img": "img/inv-new-09.webp",
           "a": [
-            "بطارية",
-            "البطارية",
-            "بطارية قابلة للشحن",
-            "باطارية",
-            "بطاريه",
-            "بطارية الشحن"
+            "فرن",
+            "فرن كهربائي",
+            "oven"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I31",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-smartphone.webp",
+          "img": "img/inv-new-10.webp",
           "a": [
-            "هاتف ذكي",
-            "الهاتف الذكي",
-            "سمارت فون",
+            "مكيف",
+            "مكيف هواء",
+            "تكييف",
+            "air conditioner"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-11.webp",
+          "a": [
+            "كمبيوتر مكتبي",
+            "حاسوب",
+            "كمبيوتر",
+            "حاسب آلي",
+            "desktop computer"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-12.webp",
+          "a": [
+            "لابتوب",
+            "لاب توب",
+            "حاسوب محمول",
+            "كمبيوتر محمول",
+            "laptop"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-13.webp",
+          "a": [
+            "تابلت",
+            "جهاز لوحي",
+            "آيباد",
+            "ايباد",
+            "tablet"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-14.webp",
+          "a": [
+            "هاتف محمول",
             "جوال",
             "موبايل",
-            "آيفون",
+            "هاتف ذكي",
             "ايفون",
-            "هاتف محمول",
-            "تلفون ذكي",
-            "هاتف جوال",
-            "الجوال",
-            "تلفون محمول"
+            "smartphone"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I32",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-mri.webp",
+          "img": "img/inv-new-15.webp",
           "a": [
-            "رنين مغناطيسي",
-            "جهاز الرنين المغناطيسي",
-            "التصوير بالرنين المغناطيسي",
-            "ام ار اي",
-            "mri",
-            "جهاز أشعة",
-            "أشعة",
-            "الرنين المغناطيسي",
-            "جهاز التصوير",
-            "رنين",
-            "جهاز الاشعة"
+            "ساعة ذكية",
+            "سمارت واتش",
+            "smartwatch"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I33",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-surgicalrobot.webp",
+          "img": "img/inv-new-16.webp",
           "a": [
-            "روبوت جراحي",
-            "الروبوت الجراحي",
-            "روبوت",
-            "جراحة روبوتية",
-            "دافنشي",
-            "روبوت طبي",
-            "الروبوت",
-            "جراحة بالروبوت"
+            "سماعات رأس",
+            "سماعة رأس",
+            "هيدفون",
+            "headphones"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I34",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-printer3d.webp",
+          "img": "img/inv-new-17.webp",
           "a": [
-            "طابعة ثلاثية الأبعاد",
-            "الطابعة ثلاثية الأبعاد",
-            "طابعة 3d",
-            "طابعة ثلاثية",
-            "طابعة ثري دي",
-            "طابعة",
-            "طابعة ثلاثية الابعاد",
-            "طباعة ثلاثية الأبعاد",
-            "طابعة 3 دي"
+            "مكبرات صوت",
+            "سماعات",
+            "سبيكر",
+            "speakers"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I36",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-vaccine.webp",
+          "img": "img/inv-new-18.webp",
           "a": [
-            "لقاح",
-            "اللقاحات",
-            "اللقاح",
-            "مطعوم",
-            "تطعيم",
-            "لقاح حديث",
-            "مصل",
-            "حقنة لقاح",
-            "لقاح كورونا"
+            "راديو",
+            "مذياع",
+            "radio"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I37",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-solar.webp",
+          "img": "img/inv-new-19.webp",
           "a": [
-            "طاقة شمسية",
-            "الطاقة الشمسية",
+            "منبه",
+            "ساعة منبه",
+            "ساعة",
+            "alarm clock"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-20.webp",
+          "a": [
+            "مروحة",
+            "مروحة كهربائية",
+            "fan"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-21.webp",
+          "a": [
+            "مكواة",
+            "كواية",
+            "مكواية",
+            "iron"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-22.webp",
+          "a": [
+            "مكنسة كهربائية",
+            "مكنسة",
+            "vacuum cleaner"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-23.webp",
+          "a": [
+            "خلاط",
+            "خلاط كهربائي",
+            "بلندر",
+            "blender"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-24.webp",
+          "a": [
+            "ماكينة قهوة",
+            "آلة قهوة",
+            "صانعة قهوة",
+            "coffee maker"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-25.webp",
+          "a": [
+            "محمصة خبز",
+            "توستر",
+            "محمصة",
+            "toaster"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-26.webp",
+          "a": [
+            "غلاية كهربائية",
+            "غلاية",
+            "كتل",
+            "ابريق كهربائي",
+            "kettle"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-27.webp",
+          "a": [
+            "طنجرة ضغط",
+            "قدر ضغط",
+            "حلة ضغط",
+            "pressure cooker"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-28.webp",
+          "a": [
+            "طباخة أرز",
+            "قدر أرز",
+            "طباخة رز",
+            "rice cooker"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-29.webp",
+          "a": [
+            "فرن صغير",
+            "فرن كهربائي",
+            "فرن",
+            "toaster oven"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-30.webp",
+          "a": [
+            "غسالة صحون",
+            "جلاية",
+            "غسالة أطباق",
+            "dishwasher"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-31.webp",
+          "a": [
+            "مثقاب",
+            "دريل",
+            "شنيور",
+            "drill"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-32.webp",
+          "a": [
+            "ماكينة خياطة",
+            "آلة خياطة",
+            "مكنة خياطة",
+            "sewing machine"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-33.webp",
+          "a": [
+            "دراجة هوائية",
+            "دراجة",
+            "بسكليت",
+            "عجلة",
+            "bicycle"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-34.webp",
+          "a": [
+            "دراجة نارية",
+            "موتوسيكل",
+            "موتور",
+            "motorcycle"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-35.webp",
+          "a": [
+            "سيارة",
+            "عربية",
+            "car"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-36.webp",
+          "a": [
+            "قطار",
+            "train"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-37.webp",
+          "a": [
+            "سفينة",
+            "باخرة",
+            "مركب",
+            "ship"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-38.webp",
+          "a": [
+            "صاروخ",
+            "ساروخ",
+            "rocket"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-39.webp",
+          "a": [
+            "قمر صناعي",
+            "ساتلايت",
+            "satellite"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-40.webp",
+          "a": [
+            "تلسكوب",
+            "منظار فلكي",
+            "telescope"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-41.webp",
+          "a": [
+            "مجهر",
+            "ميكروسكوب",
+            "microscope"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-42.webp",
+          "a": [
+            "حقنة",
+            "إبرة",
+            "سرنجة",
+            "syringe"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-43.webp",
+          "a": [
+            "سماعة طبيب",
+            "سماعة طبية",
+            "سماعة الدكتور",
+            "stethoscope"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-44.webp",
+          "a": [
+            "ميزان حرارة",
+            "ترمومتر",
+            "مقياس حرارة",
+            "thermometer"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-45.webp",
+          "a": [
+            "أشعة سينية",
+            "أشعة إكس",
+            "صورة أشعة",
+            "اشعة",
+            "x ray"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-46.webp",
+          "a": [
             "لوح شمسي",
             "ألواح شمسية",
-            "خلايا شمسية",
-            "الواح شمسية",
-            "لوحة شمسية",
-            "ألواح الطاقة الشمسية",
-            "الواح الطاقة",
-            "لوح طاقة شمسية"
+            "طاقة شمسية",
+            "solar panel"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I38",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-ai.webp",
+          "img": "img/inv-new-47.webp",
           "a": [
-            "ذكاء اصطناعي",
-            "الذكاء الاصطناعي",
-            "ذكاء صناعي",
-            "ai",
-            "دماغ",
-            "عقل إلكتروني",
-            "الدماغ",
-            "عقل",
-            "الذكاء"
+            "توربين رياح",
+            "طاحونة هواء",
+            "مروحة رياح",
+            "wind turbine"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I39",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-selfdriving.webp",
+          "img": "img/inv-new-48.webp",
           "a": [
-            "سيارة ذاتية القيادة",
-            "السيارات ذاتية القيادة",
-            "سيارة ذكية",
-            "سيارة بدون سائق",
-            "سيارة ذاتية",
-            "سيارة آلية القيادة",
-            "سيارة تسلا",
-            "سيارة ذاتية القياده",
-            "سيارة اوتوماتيك",
-            "السيارة الذكية"
+            "مولد كهربائي",
+            "مولد",
+            "جنريتر",
+            "generator"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I41",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         },
         {
-          "img": "img/inv-vr.webp",
+          "img": "img/inv-new-49.webp",
           "a": [
-            "واقع افتراضي",
-            "الواقع الافتراضي",
-            "نظارة واقع افتراضي",
-            "نظارة في آر",
-            "vr",
-            "نظارة افتراضية",
-            "نظارة الواقع الافتراضي",
-            "نظارة ثلاثية الأبعاد",
-            "نظارة في ار",
-            "نظارات الواقع الافتراضي"
+            "إشارة مرور",
+            "إشارة ضوئية",
+            "إشارة",
+            "traffic light"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
-          "source": "user-sheet:I43",
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-new-50.webp",
+          "a": [
+            "طفاية حريق",
+            "مطفأة حريق",
+            "طفاية",
+            "fire extinguisher"
+          ],
+          "credit": "AI-generated illustration",
+          "source": "generated invention contact sheet",
           "difficulty": "easy"
         }
       ]

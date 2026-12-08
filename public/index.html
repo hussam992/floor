@@ -268,7 +268,7 @@ function duel(opp,c,pFirst,of){return new Promise(res=>{
  const q=k,r=new SR();rec=r;voiceQuestion=q;r.lang=localStorage.getItem('fl_lang')||'ar-SA';r.continuous=true;r.interimResults=true;r.maxAlternatives=10;
  const current=()=>rec===r&&live&&!turn&&k===q&&voiceOn;
  r.onstart=()=>{if(current())window.floorListening=true};
- r.onresult=e=>{if(!current())return;for(let i=e.resultIndex;i<e.results.length;i++){const result=e.results[i];if(!result.length)continue;const heard=result[0].transcript;$('#heardSolo').textContent='سمعت: '+heard;if(isVoicePass(heard)){$('#ps').click();return}for(let a=0;a<result.length;a++){if(hit(result[a].transcript))return;}}};
+ r.onresult=e=>{if(!current())return;for(let i=e.resultIndex;i<e.results.length;i++){const result=e.results[i];if(!result.length)continue;const heard=result[0].transcript;$('#heardSolo').textContent='سمعت: '+heard;if(FloorAnswers.voicePass(Array.from(result,x=>x.transcript))){$('#ps').click();return}for(let a=0;a<result.length;a++){if(hit(result[a].transcript))return;}}};
  r.onerror=e=>{if(!current())return;if(['not-allowed','service-not-allowed','audio-capture','language-not-supported'].includes(e.error)){voiceOn=false;flash='الصوت غير متاح — أعد تشغيل الميكروفون';stopVoice()}else{retryAt=performance.now()+250;stopVoice()}};
  r.onend=()=>{if(rec===r){stopVoice();retryAt=performance.now()+80}};
  try{r.start()}catch{stopVoice();retryAt=performance.now()+250}};

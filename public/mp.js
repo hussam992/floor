@@ -178,7 +178,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
         for (const o of out) {
           let alts = o.alts; if (o.idx < skip.idx) continue;
           if (o.idx == skip.idx) alts = alts.map(t => t.slice(skip.len)).filter(t => t.trim().length > 0);   // تجاهل ما قيل سابقاً في نفس الجملة
-          if (alts.length && isPass(alts[0])) { passSent = true; skip = { idx: o.idx, len: o.alts[0].length }; sk.emit('pass', question); return; }
+          if (alts.length && FloorAnswers.voicePass(alts)) { passSent = true; skip = { idx: o.idx, len: o.alts[0].length }; sk.emit('pass', question); return; }
           all = all.concat(alts.map(t=>t.trim().slice(-120)).filter(Boolean));
         }
         if (!all.length) return; const key = all.join('|'); if (key == lastKey && Date.now() - lastSend < 400) return;
