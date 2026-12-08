@@ -44,7 +44,7 @@ window.MP = (() => {
     sk.on('duelEnd', d => { D = null; window.floorToast(d.text);  if (d.winner == me) { wins++; FX.win(); confetti(); } else if (d.loser == me) { FX.lose(); shake(); } stopRec(); pick = null; msg = d.text; });
     sk.on('ok', () => { skip = { idx: lastRes.idx, len: lastRes.len }; });
     sk.on('over', d => { stopRec(); if (S && d.winner == S.names[me]) { FX.win(); confetti(); } app.innerHTML = `<h1>${d.winner == (S && S.names[me]) ? '🏆 أنت البطل!' : '🏆 البطل: ' + esc(d.winner)}</h1>${fimg(d.face, 'pf')}${d.reason == 'limit' ? `<div class="msg" style="font-size:14px">انتهت المبارزات (${d.max}) — الفوز لصاحب أكثر المربعات: ${d.squares}${d.tie ? ' (تعادل في المربعات فحُسم بعدد الانتصارات/القرعة)' : ''}</div>` : ''}${S ? progressHTML(S.own, S.names, me, wins, S.faces, S.cols) : ''}<button class="y" id="ag">القائمة الرئيسية</button>`; $('#ag').onclick = () => {sk.disconnect();sk=null;menu();}; });
-    sk.on('disconnect', () => {stopRec();activeQuestion=null;netStatus('انقطع الاتصال — نحاول الاستعادة…');});
+    sk.on('disconnect', () => {stopRec();activeQuestion=null;setVoiceMeter('error','انقطع الاتصال');netStatus('انقطع الاتصال — نحاول الاستعادة…');});
     sk.on('connect',()=>{netStatus('متصل',true);if(!sk.recovered && (L||S||D)){L=S=D=pick=null;prog=false;menu('تعذر استعادة الجلسة، انضم مجدداً');} });
     sk.io.on('reconnect_attempt',()=>netStatus('جارٍ إعادة الاتصال…')); 
   }
@@ -123,14 +123,16 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       curId = D.id; stopRec(); activeQuestion=null;
       app.innerHTML = `<div class="top"><span>فئة: ${categoryArt(D.cat)} ${esc(D.cat)}</span><span>${mySide < 0 ? '👀 مشاهدة' : 'مبارزة'}</span></div>
       <div class="duel"><div>${fimg(D.faces[0], 'pf')}${esc(D.names[0])}<div class="clock" id="c0"></div></div><div>${fimg(D.faces[1], 'pf')}${esc(D.names[1])}<div class="clock" id="c1"></div></div></div>
-      <div class="pic" id="pic"></div><div class="msg" id="fl"></div>
-      ${mySide < 0 ? '' : '<div class="mic" id="mic">🎙️</div><div class="msg" id="mst" style="font-size:12px;min-height:16px"></div><div class="msg" id="heard" style="font-size:14px;min-height:20px;opacity:.9"></div><button class="r" id="ps">تخطي (−3 ثوانٍ) — أو قل «باس»</button>'}`;
+      ${mySide < 0 ? '' : voiceMeterHTML}<div class="pic" id="pic"></div><div class="msg" id="fl"></div>
+      ${mySide < 0 ? '' : '<div class="msg" id="heard" style="font-size:14px;min-height:20px;opacity:.9"></div><button class="r" id="ps">تخطي (−3 ثوانٍ) — أو قل «باس»</button>'}`;
       if (mySide >= 0) { $('#ps').onclick = () => sk.emit('pass', D.qid); }
     }
-    if(D.turn===mySide && D.qid!==activeQuestion){stopRec();activeQuestion=D.qid;startRec();} else if(D.turn!==mySide){stopRec();activeQuestion=null;}
+    if(mySide>=0 && D.turn===mySide && D.qid!==activeQuestion){
+      stopRec();activeQuestion=D.qid;$('#heard').textContent='';startRec();
+    } else if(D.turn!==mySide || mySide<0){stopRec();activeQuestion=null;setVoiceMeter(SR?'idle':'unsupported');}
     [0, 1].forEach(i => { const e = $('#c' + i); e.textContent = D.t[i].toFixed(1); e.className = 'clock' + (D.turn == i ? ' on' : '') + (D.t[i] < 10 ? ' low' : ''); });
     const pc = $('#pic'); if (pc.dataset.s != D.item) { pc.dataset.s = D.item; pulse('pic', 'pp'); pc.innerHTML = isImg(D.item) ? `<img src="${esc(D.item)}" alt="">` : D.item; }
-    $('#fl').textContent = D.flash; $('#fl').style.color = /الإجابة الصحيحة/.test(D.flash) ? 'var(--gold)' : ''; const m = $('#mic'); if (m) m.className = 'mic' + (D.turn == mySide ? ' on' : '');
+    $('#fl').textContent = D.flash; $('#fl').style.color = /الإجابة الصحيحة/.test(D.flash) ? 'var(--gold)' : '';
   }
   // ===== محرك الصوت: إعادة تشغيل سريعة، بلا قطع بين الصور، لهجات، وتشخيص لما يسمعه المايك =====
   const DIALECTS = [['ar-SA', 'فصحى / خليجي (السعودية)'], ['ar-AE', 'إماراتي'], ['ar-KW', 'كويتي'], ['ar-QA', 'قطري'], ['ar-JO', 'شامي — أردني'], ['ar-PS', 'شامي — فلسطيني'], ['ar-LB', 'شامي — لبناني'], ['ar-SY', 'شامي — سوري'], ['ar-EG', 'مصري'], ['ar-IQ', 'عراقي'], ['ar-YE', 'يمني'], ['ar-SD', 'سوداني'], ['ar-LY', 'ليبي'], ['ar-TN', 'تونسي'], ['ar-DZ', 'جزائري'], ['ar-MA', 'مغربي']];
@@ -140,7 +142,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
   let lastRes = { idx: -1, len: 0 }, skip = { idx: -1, len: 0 }, testRec = null, testOn = false;
   function makeRec(h) {
     const r = new SR(); r.lang = getLang(); r.continuous = true; r.interimResults = true; r.maxAlternatives = 10; let alive = true;
-    r.onstart = () => { window.floorListening=true; skip = { idx: -1, len: 0 }; lastRes = { idx: -1, len: 0 }; h.status('🎙️ أستمع...', 'ok'); };
+    r.onstart = () => { if(!alive)return;window.floorListening=true; skip = { idx: -1, len: 0 }; lastRes = { idx: -1, len: 0 }; h.status('🎙️ أستمع...', 'ok'); };
     r.onresult = e => {
       if (!alive) return;
       const out = [];
@@ -148,17 +150,22 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       if (out.length) h.text(out);
     };
     r.onerror = e => {
-      if (e.error == 'network') { alive=false; if(h.fatal)h.fatal(); h.status('⚠️ مشكلة اتصال بالإنترنت — خدمة الصوت لا تصل', 'err'); }
-      else if (e.error == 'not-allowed' || e.error == 'service-not-allowed') { alive = false; h.status('🚫 المايك غير مسموح — فعّله من إعدادات المتصفح للموقع', 'err'); if (h.fatal) h.fatal(); }
-      else if (e.error == 'audio-capture') h.status('⚠️ لا يوجد مايكروفون متاح', 'err');
-      else if (e.error == 'language-not-supported') h.status('⚠️ اللهجة غير مدعومة في متصفحك، اختر «فصحى / خليجي»', 'err');
+      if(!alive)return;
+      if(Object.hasOwn(voiceErrors,e.error)){
+        r.kill();h.status(voiceErrors[e.error],'err');
+      }
     };
-    r.onend = () => { window.floorListening=false; if (alive) setTimeout(() => { if(!alive)return; try { r.start(); } catch (e) {} }, 100); };   // إعادة تشغيل فورية إن أنهى المتصفح الجلسة
-    r.kill = () => { window.floorListening=false; alive = false; r.onresult = null; r.onend = null; try { r.abort(); } catch (e) {} };
-    try { r.start(); } catch (e) {}
+    function begin(){
+      if(!alive)return;
+      h.status('جارٍ تشغيل المايك…','starting');
+      try{r.start()}catch{r.kill();h.status('تعذّر تشغيل المايك','err')}
+    }
+    r.onend = () => { if(!alive)return;window.floorListening=false;h.status('جارٍ تشغيل المايك…','starting');setTimeout(begin,100); };
+    r.kill = () => { alive=false;window.floorListening=false;r.onstart=r.onresult=r.onerror=r.onend=null;try{r.abort()}catch{} };
+    begin();
     return r;
   }
-  const setSt = (id, m, k) => { const e = document.getElementById(id); if (e) { e.textContent = m; e.style.color = k == 'err' ? 'var(--red)' : 'var(--green)'; } };
+  const setSt = (id, m, k) => { const e = document.getElementById(id); if (e) { e.textContent = m; e.style.color = k == 'err' ? 'var(--red)' : k === 'starting' ? 'var(--gold)' : 'var(--green)'; } };
   function startTest() {
     if (!SR) { setSt('mtst', 'متصفحك لا يدعم التعرف على الصوت — استخدم Chrome', 'err'); return; }
     testOn = true; warmMic();
@@ -167,10 +174,10 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
   function stopTest() { testOn = false; if (testRec) { testRec.kill(); testRec = null; } }
   const isPass = isVoicePass;
   function startRec() {
-    stopTest(); if (!SR) return setSt('mst','المتصفح لا يدعم التعرف على الصوت','err');
+    stopTest(); if (!SR) return setVoiceMeter('unsupported');
     const question=D.qid; let lastKey = '', lastSend = 0, passSent = false;
     rec = makeRec({
-      status: (m, k) => setSt('mst', m, k), fatal: () => {},
+      status: (m, k) => k==='ok'?setVoiceMeter('listening'):setVoiceMeter(k==='err'?'error':'starting',m),
       text: out => {
         if (!D || mySide < 0 || D.turn!==mySide || D.qid!==question || passSent) return;
         const he = document.getElementById('heard'); if (he) he.textContent = 'سمعتُ: «' + out[out.length - 1].alts[0] + '»';
