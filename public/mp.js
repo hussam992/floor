@@ -100,7 +100,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     app.innerHTML = `<h1 style="font-size:22px;margin:6px 0">اختر فئات مربعاتك</h1>
     <p class="sub" style="margin:0;font-size:13px">لوحة ${cph.N} مربعاً (${cph.cols}×${Math.ceil(cph.N / cph.cols)}) · لكل لاعب ${cph.k} — اختر فئة لكل مربع، ويمكنك تكرار الفئة</p>
     <div class="top"><span>اخترت</span><b>${total()} / ${cph.k}</b></div>
-    <div class="grid" style="grid-template-columns:repeat(2,1fr)">${cph.cats.map((c, i) => `<button data-k="${i}" style="${counts[i] ? 'background:var(--green)' : ''}">${c.e} ${c.n}${counts[i] ? ' ×' + counts[i] : ''}</button>`).join('')}</div>
+    <div class="grid" style="grid-template-columns:repeat(2,1fr)">${cph.cats.map((c, i) => `<button data-k="${i}" style="${counts[i] ? 'background:var(--green)' : ''}">${categoryArt(c.n)} ${c.n}${counts[i] ? ' ×' + counts[i] : ''}</button>`).join('')}</div>
     <button id="rs" style="background:#333">مسح الاختيار</button><button class="g" id="ok" ${total() == cph.k ? '' : 'disabled'}>جاهز ✓</button>
     <div class="msg" id="wt" style="font-size:12px">يُكمَّل ما لم تختره عشوائياً بعد ${cph.secs} ثانية</div>`;
     document.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (total() < cph.k) { counts[+b.dataset.k]++; drawCats(); } });
@@ -121,7 +121,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     mySide = D.sides.indexOf(me);
     if (curId != D.id || !$('#c0')) {
       curId = D.id; stopRec(); activeQuestion=null;
-      app.innerHTML = `<div class="top"><span>فئة: ${esc(D.cat)}</span><span>${mySide < 0 ? '👀 مشاهدة' : 'مبارزة'}</span></div>
+      app.innerHTML = `<div class="top"><span>فئة: ${categoryArt(D.cat)} ${esc(D.cat)}</span><span>${mySide < 0 ? '👀 مشاهدة' : 'مبارزة'}</span></div>
       <div class="duel"><div>${fimg(D.faces[0], 'pf')}${esc(D.names[0])}<div class="clock" id="c0"></div></div><div>${fimg(D.faces[1], 'pf')}${esc(D.names[1])}<div class="clock" id="c1"></div></div></div>
       <div class="pic" id="pic"></div><div class="msg" id="fl"></div>
       ${mySide < 0 ? '' : '<div class="mic" id="mic">🎙️</div><div class="msg" id="mst" style="font-size:12px;min-height:16px"></div><div class="msg" id="heard" style="font-size:14px;min-height:20px;opacity:.9"></div><button class="r" id="ps">تخطي (−3 ثوانٍ) — أو قل «باس»</button>'}`;
@@ -142,6 +142,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     const r = new SR(); r.lang = getLang(); r.continuous = true; r.interimResults = true; r.maxAlternatives = 10; let alive = true;
     r.onstart = () => { window.floorListening=true; skip = { idx: -1, len: 0 }; lastRes = { idx: -1, len: 0 }; h.status('🎙️ أستمع...', 'ok'); };
     r.onresult = e => {
+      if (!alive) return;
       const out = [];
       for (let i = e.resultIndex; i < e.results.length; i++) { const alts = []; for (let a = 0; a < e.results[i].length; a++) alts.push(e.results[i][a].transcript); out.push({ idx: i, alts, final: e.results[i].isFinal }); lastRes = { idx: i, len: alts[0].length }; }
       if (out.length) h.text(out);
@@ -153,7 +154,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       else if (e.error == 'language-not-supported') h.status('⚠️ اللهجة غير مدعومة في متصفحك، اختر «فصحى / خليجي»', 'err');
     };
     r.onend = () => { window.floorListening=false; if (alive) setTimeout(() => { if(!alive)return; try { r.start(); } catch (e) {} }, 300); };   // إعادة تشغيل فورية إن أنهى المتصفح الجلسة
-    r.kill = () => { window.floorListening=false; alive = false; r.onend = null; try { r.abort(); } catch (e) {} };
+    r.kill = () => { window.floorListening=false; alive = false; r.onresult = null; r.onend = null; try { r.abort(); } catch (e) {} };
     try { r.start(); } catch (e) {}
     return r;
   }

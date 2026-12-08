@@ -87,6 +87,24 @@ button:disabled{opacity:.35}
 .floor .tile.me .owner-tag{background:#ffe16b;color:#17120a;font-weight:900}.floor .tile.me .cr{z-index:5;top:-8px;filter:drop-shadow(0 0 5px #ffd34e)}
 .floor .tile.me .av{animation:none}.floor .tile.me .fl{color:#fff;text-shadow:0 1px 3px #000}
 @media(prefers-reduced-motion:no-preference){.floor .tile.me:not(.flip){animation:ownFocus 1.8s ease-in-out infinite alternate!important}@keyframes ownFocus{from{filter:brightness(1)}to{filter:brightness(1.22)}}}
+
+/* Alpha 3: independent foreground contrast, not a filter on the entire tile. */
+.cat-art{width:1.65em;height:1.65em;object-fit:contain;border-radius:4px;vertical-align:middle;flex-shrink:0}
+.floor .tile:not(.me),.floor .tile.can:not(.me){filter:none!important;background:#141e2e!important;border-color:#344052!important;box-shadow:none!important;animation:none!important}
+.floor .tile:not(.me) .av{opacity:.18;filter:grayscale(1)}
+.floor .tile:not(.me) .owner-tag{opacity:.28}
+.floor .tile .fl{display:flex;flex-direction:column;align-items:center;gap:2px;color:#fff!important;font-weight:900;text-shadow:0 1px 2px #000;line-height:1.12;width:100%;text-align:center}
+.floor .tile .fl .cat-art{width:clamp(19px,6vw,35px);height:clamp(19px,6vw,35px)}
+.floor .tile:not(.me) .fl{opacity:1;filter:none}
+.floor .tile.can:not(.me){outline:1px dashed #8795aa;outline-offset:-3px}
+.floor .tile:not(.me) .attack-tag{background:#27364a;color:#c3cbd7}
+.floor .tile.me{background:linear-gradient(145deg,#ffdf77,#9b5c0b)!important;border-color:#fff2a5!important;box-shadow:inset 0 0 14px #fff8,0 0 13px 3px #ffc83d,0 0 24px #ffb900aa!important;filter:none!important;z-index:4;overflow:visible}
+.floor .tile.me .av{opacity:1;filter:none;width:78%;position:relative}
+.floor .tile.me .cr{display:block;position:absolute;top:-9px;left:50%;transform:translateX(-50%);z-index:5;width:24px;height:24px}
+.floor .tile.me .cr img{width:100%;height:100%;object-fit:contain;border-radius:5px}
+.floor .tile.me .owner-tag{background:#fff0a3;color:#211500;font-weight:900;opacity:1}
+.floor .tile{aspect-ratio:1/1.55;justify-content:center;gap:2px}.floor{gap:4px}
+@media(prefers-reduced-motion:no-preference){.floor .tile.me:not(.flip){animation:goldFocus3 1.4s ease-in-out infinite alternate!important}@keyframes goldFocus3{from{box-shadow:inset 0 0 12px #fff8,0 0 8px 2px #ffc83d}to{box-shadow:inset 0 0 16px #fff9,0 0 19px 4px #ffc83d}}}
 </style>
 </head>
 <body>
@@ -94,6 +112,7 @@ button:disabled{opacity:.35}
 <script src="answers.js"></script>
 <script src="chars.js" onerror="void 0"></script>
 <script>
+const categoryArt = (name) => { const key = {"حيوانات": "animals", "أعلام": "flags", "أكلات": "food", "طعام": "food", "فواكه": "fruit", "مركبات": "vehicles", "لوحات مرورية": "signs", "معالم": "landmarks", "اختراعات": "inventions", "آلات موسيقية": "music", "موسيقى": "music", "مهن": "jobs", "رياضات": "sports", "رياضة": "sports"}[name]; return typeof key === "string" && /^[a-z]+$/.test(key) ? `<img class="cat-art" src="/icons/categories/${key}.webp" alt="" aria-hidden="true">` : ""; };
 let CATS=[
 {n:'حيوانات',e:'🐘',i:[['🐘','فيل'],['🦁','اسد','ليث'],['🐪','جمل','ناقة'],['🐧','بطريق'],['🦒','زرافة'],['🐒','قرد']]},
 {n:'فواكه',e:'🍎',i:[['🍎','تفاح','تفاحة'],['🍌','موز','موزة'],['🍉','بطيخ','جبس'],['🍇','عنب'],['🍓','فراولة','فريز'],['🍍','اناناس']]},
@@ -123,7 +142,7 @@ function profile(cb){
 const $=s=>document.querySelector(s),app=$('#app');
 const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
 const norm=s=>s.replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase().replace(/[^\u0621-\u064Aa-z0-9 ]/g,'').replace(/(^| )ال/g,'$1').trim();
-const isVoicePass = x => { const w=String(x).toLowerCase().replace(/[\u064B-\u065F\u0670]/g,'').replace(/[.,!?،؟؛]/g,' ').trim().split(/\s+/); return w.length>0 && w.every(a=>/^(?:pass|باس+|پاس+|تخطي|تخطى|تجاوز|سكيب|skip|التالي|next)$/.test(a)); };
+const isVoicePass = x => FloorAnswers.isPass(x);
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const FX=(()=>{let c,mute=false;try{mute=localStorage.getItem('fl_mute')=='1'}catch(e){}
@@ -167,7 +186,7 @@ function arena(own,cat,names,me,can,faces,cols,home){
   const T=i>=cols?i-cols:-1,B=i+cols<N?i+cols:-1,R=c>0?i-1:-1,L=(c<cols-1&&i+1<N)?i+1:-1; // الصفحة RTL: يمين الشاشة = العمود الأول
   const x=n=>n<0||own[n]!==o,eT=x(T),eR=x(R),eB=x(B),eL=x(L),w=b=>b?3:0,rd=b=>b?'10px':'0';
   const sh=[eT&&'inset 0 4px 8px -4px var(--ln),0 -2px 8px -3px var(--ln)',eR&&'inset -4px 0 8px -4px var(--ln),2px 0 8px -3px var(--ln)',eB&&'inset 0 -4px 8px -4px var(--ln),0 2px 8px -3px var(--ln)',eL&&'inset 4px 0 8px -4px var(--ln),-2px 0 8px -3px var(--ln)'].filter(Boolean).join(',')||'none';
-  return `<div class="tile ${m?'me':can(i)?'can':''} ${!pv?'pop':pv[i]!==o?'flip':''}" data-i="${i}" style="animation-delay:${!pv?i*35:0}ms;--ln:${m?'#ffc83d':`hsl(${h} 90% 72%)`};background:linear-gradient(150deg,hsl(${h} 65% 38%),hsl(${h} 70% 20%));border-width:${w(eT)}px ${w(eR)}px ${w(eB)}px ${w(eL)}px;border-radius:${rd(eT&&eL)} ${rd(eT&&eR)} ${rd(eB&&eR)} ${rd(eB&&eL)};box-shadow:${sh}">${true?`<span class="nm">${m?'أنت':E(names[o])}</span><div class="av${m?' meav':''}" style="animation-delay:-${(i*.37)%1.6}s">${m?'<b class="cr">👑</b>':''}${fimg(faces?faces[o]:0)}</div>`:''}<span class="fl">${E(cat[i].e||'')} ${E(cat[i].n)}</span><span class="owner-tag">${m?'أنت':E(names[o])}</span>${can(i)?'<span class="attack-tag">⚔ تحدٍّ</span>':''}</div>`};
+  return `<div class="tile ${m?'me':can(i)?'can':''} ${!pv?'pop':pv[i]!==o?'flip':''}" data-i="${i}" style="animation-delay:${!pv?i*35:0}ms;--ln:${m?'#ffc83d':`hsl(${h} 90% 72%)`};background:linear-gradient(150deg,hsl(${h} 65% 38%),hsl(${h} 70% 20%));border-width:${w(eT)}px ${w(eR)}px ${w(eB)}px ${w(eL)}px;border-radius:${rd(eT&&eL)} ${rd(eT&&eR)} ${rd(eB&&eR)} ${rd(eB&&eL)};box-shadow:${sh}">${true?`<span class="nm">${m?'أنت':E(names[o])}</span><div class="av${m?' meav':''}" style="animation-delay:-${(i*.37)%1.6}s">${m?'<b class="cr"><img src="/icons/categories/crown.webp" alt=""></b>':''}${fimg(faces?faces[o]:0)}</div>`:''}<span class="fl">${categoryArt(cat[i].n)}<span>${E(cat[i].n)}</span></span><span class="owner-tag">${m?'أنت':E(names[o])}</span>${can(i)?'<span class="attack-tag">⚔ تحدٍّ</span>':''}</div>`};
  const legend=[...new Set(own)].map(o=>`<span style="--owner:hsl(${o*47%360} 90% 72%)">${o===me?'أنت':E(names[o])} · ${own.filter(x=>x===o).length}</span>`).join('');
  return `<div class="arena"><div class="arpill">ساحة ${cols}×${Math.ceil(N/cols)} • ${new Set(own).size} لاعب</div><div class="floor c${cols}" style="grid-template-columns:repeat(${cols},1fr)">${own.map(tile).join('')}</div></div>`}
 
@@ -188,7 +207,7 @@ function menu(msg){
  <p class="sub" style="font-size:13px">أجب بصوتك عن الصورة المعروضة. التخطي يخصم 3 ثوانٍ. من تنتهي ساعته يخسر مربعاته.</p>${installHtml()}`;
  $('#solo').onclick=()=>{daily=false;chooseLevel()};$('#daily').onclick=()=>{if(stats().daily===day())return menu('أنهيت تحدي اليوم');daily=true;level='normal';start()};$('#ach').onclick=()=>{let a=stats();app.innerHTML=`<h1>إنجازاتي</h1><div class="msg">${a.xp} XP · ${a.wins} انتصار · ${a.games} مباراة<br>${a.wins?'🏅 أول انتصار':'🔒 أول انتصار'} · ${a.xp>=100?'🏆 محارب':'🔒 محارب'}</div><button id="bk">رجوع</button>`;$('#bk').onclick=()=>menu()};if($('#cr'))$('#cr').onclick=credits;if($('#inst'))$('#inst').onclick=doInstall;$('#fr').onclick=()=>window.MP?MP.open():menu('وضع الأصدقاء يعمل عند تشغيل السيرفر فقط (npm start)');
 }
-function pickCat(cb){app.innerHTML=`<h1 style="font-size:26px">اختر فئتك المفضلة</h1><p class="sub">ستدافع عن هذه الفئة أمام الخصوم</p><div class="grid" style="grid-template-columns:repeat(2,1fr)">${CATS.map((c,i)=>`<button data-i="${i}" style="font-size:18px">${c.e} ${c.n}</button>`).join('')}</div><button id="bk" style="background:#333">رجوع</button>`;document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>cb(+b.dataset.i));$('#bk').onclick=()=>menu()}
+function pickCat(cb){app.innerHTML=`<h1 style="font-size:26px">اختر فئتك المفضلة</h1><p class="sub">ستدافع عن هذه الفئة أمام الخصوم</p><div class="grid" style="grid-template-columns:repeat(2,1fr)">${CATS.map((c,i)=>`<button data-i="${i}" style="font-size:18px">${categoryArt(c.n)} ${c.n}</button>`).join('')}</div><button id="bk" style="background:#333">رجوع</button>`;document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>cb(+b.dataset.i));$('#bk').onclick=()=>menu()}
 function chooseLevel(){app.innerHTML=`<h1>مستوى الصعوبة</h1><button id="easy">سهل</button><button id="normal">متوسط</button><button id="hard">صعب</button><div class="voice-settings"><label for="slang">اللهجة</label><select id="slang">${['ar-SA','ar-JO','ar-PS','ar-EG','ar-AE','ar-IQ','ar-MA','ar-DZ','ar-TN','ar-LB','ar-SY'].map(l=>`<option ${l===(localStorage.getItem('fl_lang')||'ar-SA')?'selected':''}>${l}</option>`).join('')}</select></div><button id="bk">رجوع</button>`;$('#slang').onchange=e=>localStorage.setItem('fl_lang',e.target.value);Object.keys(levels).forEach(k=>$("#"+k).onclick=()=>{level=k;start()});$("#bk").onclick=()=>menu()}
 function start(){profile(()=>pickCat(start2))}
 function start2(ci){FX.intro();
@@ -233,7 +252,7 @@ function duel(opp,c,pFirst,of){return new Promise(res=>{
  let t=[45,45],turn=pFirst?0:1,deck=shuffle(c.i),k=0,botAt=0,botPass=false,rec=null,live=true,flash='';
  const setBot=()=>{botAt=Date.now()+levels[level][0]+Math.random()*levels[level][1];botPass=Math.random()<levels[level][2]};if(turn)setBot();
  const cur=()=>deck[k%deck.length];
- app.innerHTML=`<div class="top"><span>فئة: ${c.e} ${c.n}</span><span>خصمك: ${opp}</span></div>
+ app.innerHTML=`<div class="top"><span>فئة: ${categoryArt(c.n)} ${c.n}</span><span>خصمك: ${opp}</span></div>
  <div class="duel"><div>${fimg(faces[P],'pf')}${ESC(ME.name)}<div class="clock" id="c0"></div></div><div>${fimg(of,'pf')}${ESC(opp)}<div class="clock" id="c1"></div></div></div>
  <div class="pic" id="pic"></div><div class="msg" id="fl"></div><div class="mic" id="mic">🎙️</div>
  <button id="voiceSolo">🎙️ تشغيل / إيقاف الميكروفون</button><div id="heardSolo" role="status"></div><button class="r" id="ps">تخطي (−3 ثوانٍ)</button>`;
