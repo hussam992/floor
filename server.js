@@ -21,7 +21,7 @@ const colsOf = N => N <= 12 ? 4 : N == 16 ? 4 : N == 18 ? 6 : 5;               /
 const nbs = (i, cols, N) => { const c = i % cols, o = []; if (c > 0) o.push(i - 1); if (c < cols - 1 && i + 1 < N) o.push(i + 1); if (i - cols >= 0) o.push(i - cols); if (i + cols < N) o.push(i + cols); return o; };
 const rnd = n => Math.random() * n | 0;
 const shuffle = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(x => x[1]);
-const { matches } = require('./server/answers');
+const { decideVoice } = require('./server/answers');
 const { performance } = require('node:perf_hooks');
 const crypto = require('node:crypto');
 const rooms = Object.create(null), room = s => rooms[s.data.code], live = R => R.pl.filter(p => !p.dc);
@@ -75,15 +75,20 @@ io.on('connection', s => {
     const R = room(s), D = R && R.D; if (!D || side(R) != D.turn || !Array.isArray(txts) || txts.length>14 || qid !== `${D.id}:${D.k}` || !txts.every(t=>typeof t==='string'&&t.length<=120)) return;
     if(!charge(R))return;
     const cur = D.deck[D.k % D.deck.length];
-    if (matches(txts.slice(0, 14).map(String), cur.a)) {
-      markSeen(R,D); D.flash = '✅ ' + R.pl[D.sides[D.turn]].name + ': ' + cur.a[0]; D.k++; D.turn ^= 1; s.emit('ok'); emit(R);
+    const decision=decideVoice(txts,cur.a);
+    if(decision==='pass')return passTurn(R,D);
+    if(decision==='answer') {
+      markSeen(R,D); D.flash = '✅ ' + R.pl[D.sides[D.turn]].name + ': ' + cur.a[0]; D.k++; D.turn ^= 1; emit(R);
     }
   });
+  function passTurn(R,D){
+    const it = D.deck[D.k % D.deck.length];
+    markSeen(R,D); D.t[D.turn] -= 3; if(D.t[D.turn]<=0)return endDuel(R,D.turn);
+    D.k++;D.flash = `⏭️ تخطي −3 ثوانٍ — الإجابة الصحيحة: ${it.a[0]}`;emit(R);
+  }
   s.on('pass', qid => {
     const R = room(s), D = R && R.D; if (!D || side(R) != D.turn || qid !== `${D.id}:${D.k}`) return;
-    if(!charge(R))return;
-    const it = D.deck[D.k % D.deck.length];
-    markSeen(R,D); D.t[D.turn] -= 3; if(D.t[D.turn]<=0)return endDuel(R,D.turn); D.k++; D.flash = `⏭️ تخطي −3 ثوانٍ — الإجابة الصحيحة: ${it.a[0]}`; s.emit('ok'); emit(R);
+    if(charge(R))passTurn(R,D);
   });
   if(s.recovered){const R=room(s);const p=R?.pl.find(p=>p.sid===s.id);if(p){clearTimeout(p.dropTimer);p.offline=false; if(R.st==='lobby')lobby(R);else if(R.st==='pick'&&!p.picks)s.emit('catphase',{k:R.k,N:R.N,cols:R.cols,players:R.pl.length,cats:Q.map(c=>({n:c.n,e:c.e})),secs:60});else if(R.st==='play'){state(R);if(R.D)emit(R);if(R.pickFor?.sid===s.id)s.emit('pick',{cells:R.pickFor.cells,secs:15});}}}
   s.on('disconnect', () => {

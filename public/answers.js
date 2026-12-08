@@ -1,16 +1,187 @@
-(()=>{
-const norm=s=>String(s).normalize('NFKC').replace(/[\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim().replace(/(^| )ال(?=\S)/g,'$1');
-const groups=[['طماطم','بندورة','طماطة'],['بطاطا','بطاطس'],['غيتار','جيتار','قيتار'],['بوشار','فشار','بوب كورن'],['ذرة','درة'],['سيارة','عربية'],['ديك','ديك ذكر'],['دراجة','بسكليت','عجلة'],['هاتف','جوال','موبايل','تلفون'],['مطرقة','شاكوش','جاكوش'],['فراولة','فريز'],['طائرة','طيارة'],['برجر','برغر','همبرغر','هامبرغر','همبرجر','هامبرجر','burger'],['دونات','دونت','دونوت','donut','doughnut']];
-// Explicit dialect aliases; conservative phonetic substitutions, one per word.
-groups.push(['طائرة','طيارة','تيارة'],['صاروخ','ساروخ'],['ضبع','دبع'],['ثعلب','سعلب','تعلب'],['ذئب','زئب','دئب'],['قطة','كطة','گطة'],['حافلة','باص','اتوبيس'],['سيارة','موتر'],['طماطم','قوطة'],['دونات','dont']);
-groups.push(['غيتار','جيتار','كيتار','قيتار','گيتار','قيثار','قيثارة','غيتاره','جيتاره','كيتاره','guitar'],['جيتار كهربائي','غيتار كهربائي','كيتار كهربائي','گيتار كهربائي','electric guitar'],['تركيا','turkey','türkiye','توركيا'],['بيتزا','بتزا','بيتسا','بيزا','pizza'],['تلفزيون','تلفاز','تليفزيون','tv'],['فيديو','ڤيديو'],['فولكس فاغن','فولكس واجن']);
-groups.push(['هليكوبتر','هيليكوبتر','هليكبتر','هيلكوبتر','هليكوبتر','مروحية','طائرة مروحية','طيارة مروحية','helicopter'],['سيارة ليموزين','ليموزين','لموزين','ليموزن','ليموزينه','limousine'],['سيارة إسعاف','اسعاف','عربية اسعاف','ambulance'],['سيارة إطفاء','اطفاء','شاحنة اطفاء','مطافي','fire truck'],['فلسطين','دولة فلسطين','palestine'],['سويسرا','سويسره','switzerland'],['المكسيك','مكسيك','mexico'],['حفارة','حفار','باجر','بوكلين','بوكلاين'],['بلدوزر','بلدوزير','bulldozer'],['عبد الله','عبدالله']);
-const passWords=new Set(['pass','باس','پاس','تخطي','تخطى','تخط','تخطيه','تجاوز','skip','سكيب','التالي','next','تخطّي','تخطي السؤال'].map(norm));
-function isPass(t){return norm(t).split(' ').some(w=>passWords.has(w)||/^[بپ]ا+س+$/.test(w)||/^تخط+ي+$/.test(w));}
-function voicePass(alts){return alts.some(isPass);}
-const pairs=['تط','سص','دض','زظ','ثست','ذزد','قگ','جگغكق','فڤ'];
-function phonetic(a,b){if(isPass(a)||isPass(b))return false;if(a.length!==b.length||a.length<4||!/^\p{Script=Arabic}+$/u.test(a+b))return false;let diff=0;for(let i=0;i<a.length;i++){if(a[i]===b[i])continue;if(++diff>1||!pairs.some(g=>g.includes(a[i])&&g.includes(b[i])))return false;}return true;}
-function matches(txts,aliases){const valid=new Set(aliases.map(norm).filter(Boolean));let changed=true;while(changed){changed=false;for(const g of groups){const n=g.map(norm);if(n.some(x=>valid.has(x)))for(const x of n)if(!valid.has(x)){valid.add(x);changed=true;}}}return txts.some(t=>{const n=norm(t);if(!n)return false;const words=n.split(' '); if(isPass(n)&&words.length===1)return false;for(const a of valid){const aw=a.split(' ');if(aw.length>1&&words.includes(aw.join('')))return true;for(let i=0;i<=words.length-aw.length;i++){const chunk=words.slice(i,i+aw.length);if(chunk.every((w,j)=>w===aw[j]))return true;if(chunk.every((w,j)=>w===aw[j]||phonetic(w,aw[j])))return true;}}return false;});}
-if(typeof module!=='undefined'&&module.exports)module.exports={norm,matches,isPass,voicePass};else window.FloorAnswers={norm,matches,isPass,voicePass};
+(() => {
+'use strict';
 
+function normalize(value, foldAlef = true, stripArticle = true) {
+  if (typeof value !== 'string') return '';
+  let text = value.normalize('NFKC').replace(/[\u064b-\u065f\u0670\u0640]/g, '');
+  if (foldAlef) text = text.replace(/[أإآٱ]/g, 'ا');
+  text = text.replace(/[٠-٩۰-۹]/g, digit => String(digit.charCodeAt(0) & 15)).replace(/ى/g, 'ي').replace(/ة/g, 'ه').toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  return stripArticle ? text.replace(/(^| )ال(?=\S)/g, '$1') : text;
+}
+const norm = value => normalize(value);
+const words = value => value ? value.split(' ') : [];
+
+// Dialect and loanword substitutions are scoped to known concepts. Applying
+// sound-alike letter swaps globally can accept another real Arabic word.
+const groups = [
+  ['طماطم', 'بندورة', 'طماطة', 'قوطة'], ['بطاطا', 'بطاطس'],
+  ['بوشار', 'فشار', 'بوب كورن'], ['ذرة', 'درة'], ['سيارة', 'عربية', 'موتر'],
+  ['ديك', 'ديك ذكر'], ['دراجة', 'بسكليت', 'عجلة'],
+  ['هاتف', 'جوال', 'موبايل', 'تلفون'], ['مطرقة', 'شاكوش', 'جاكوش'],
+  ['فراولة', 'فريز'], ['طائرة', 'طيارة', 'تيارة'],
+  ['برجر', 'برغر', 'همبرغر', 'هامبرغر', 'همبرجر', 'هامبرجر', 'burger'],
+  ['دونات', 'دونت', 'دونوت', 'donut', 'doughnut'],
+  ['صاروخ', 'ساروخ'], ['ضبع', 'دبع'], ['ثعلب', 'سعلب', 'تعلب'],
+  ['ذئب', 'زئب', 'دئب'], ['قطة', 'كطة', 'گطة'],
+  ['حافلة', 'باص', 'اتوبيس', 'اوتوبيس'],
+  ['غيتار', 'جيتار', 'كيتار', 'قيتار', 'گيتار', 'قيثار', 'غيتاره', 'جيتاره', 'كيتاره', 'guitar',
+    'جيتار صوتي', 'غيتار صوتي', 'كيتار صوتي', 'جيتار أكوستيك', 'جيتار كلاسيكي', 'قيثارة إسبانية',
+    'acoustic guitar', 'classical guitar'],
+  ['جيتار كهربائي', 'غيتار كهربائي', 'كيتار كهربائي', 'گيتار كهربائي', 'جيتار كهربا', 'جيتار كهرباء',
+    'جيتار إلكتروني', 'قيثار كهربائي', 'electric guitar'],
+  ['تركيا', 'turkey', 'türkiye', 'turkiye', 'توركيا'],
+  ['بيتزا', 'بتزا', 'بيتسا', 'بيزا', 'pizza'], ['تلفزيون', 'تلفاز', 'تليفزيون', 'tv'],
+  ['فيديو', 'ڤيديو'], ['فولكس فاغن', 'فولكس واجن'],
+  ['هليكوبتر', 'هيليكوبتر', 'هليكبتر', 'هيلكوبتر', 'مروحية', 'طائرة مروحية', 'طيارة مروحية', 'تيارة مروحية', 'helicopter'],
+  ['سيارة ليموزين', 'ليموزين', 'لموزين', 'ليموزن', 'ليموزينه', 'limousine'],
+  ['سيارة إسعاف', 'اسعاف', 'عربية اسعاف', 'ambulance'],
+  ['سيارة إطفاء', 'اطفاء', 'شاحنة اطفاء', 'مطافي', 'fire truck'],
+  ['فلسطين', 'دولة فلسطين', 'palestine'], ['سويسرا', 'سويسره', 'switzerland'],
+  ['المكسيك', 'مكسيك', 'mexico'], ['حفارة', 'حفار', 'باجر', 'بوكلين', 'بوكلاين'],
+  ['بلدوزر', 'بلدوزير', 'bulldozer'], ['عبد الله', 'عبدالله'],
+];
+const groupsByAlias = new Map();
+for (const group of groups.map(group => [...new Set(group.map(norm))])) {
+  for (const alias of group) {
+    if (!groupsByAlias.has(alias)) groupsByAlias.set(alias, []);
+    groupsByAlias.get(alias).push(group);
+  }
+}
+
+// When a more specific, conflicting concept is spoken, do not let its shorter
+// alias accidentally match another image (e.g. an electric guitar as an acoustic one).
+const protectedPhrases = [
+  'جيتار كهربائي', 'غيتار كهربائي', 'كيتار كهربائي', 'گيتار كهربائي', 'جيتار كهربا', 'جيتار كهرباء',
+  'جيتار إلكتروني', 'قيثار كهربائي', 'electric guitar',
+  'جيتار صوتي', 'غيتار صوتي', 'كيتار صوتي', 'جيتار أكوستيك', 'جيتار كلاسيكي', 'قيثارة إسبانية',
+  'acoustic guitar', 'classical guitar', 'باس جيتار', 'غيتار باس', 'جيتار باس', 'bass guitar',
+  'طائرة مروحية', 'طيارة مروحية', 'تيارة مروحية',
+  'سيارة إسعاف', 'عربية إسعاف', 'سيارة إطفاء', 'سيارة ليموزين', 'سيارة لموزين', 'سيارة ليموزن', 'سيارة ليموزينه',
+].map(norm);
+const protectedByFirstWord = new Map();
+for (const phrase of protectedPhrases) {
+  const tokens = words(phrase);
+  if (!protectedByFirstWord.has(tokens[0])) protectedByFirstWord.set(tokens[0], []);
+  protectedByFirstWord.get(tokens[0]).push({ phrase, tokens });
+}
+const negators = new Set(['لا', 'ولا', 'ما', 'ليس', 'ليست', 'مش', 'مو', 'مب', 'ماهو', 'ماهي', 'ماشي', 'بدون', 'غير', 'not', 'no'].map(norm));
+const fillers = new Set(['هذا', 'هذه', 'هاد', 'هاي', 'هو', 'هي', 'انه', 'انها', 'a', 'an', 'the'].map(norm));
+function negated(tokens, start) {
+  let i = start - 1;
+  while (i >= 0 && i >= start - 3 && fillers.has(tokens[i])) i--;
+  return negators.has(tokens[i]);
+}
+function tokensAt(tokens, pattern, start) {
+  return start + pattern.length <= tokens.length && pattern.every((token, i) => token === tokens[start + i]);
+}
+const skipWords = new Set(['تخطي', 'تخطى', 'تخط', 'تخطيه', 'تجاوز', 'skip', 'سكيب', 'التالي', 'next'].map(w => normalize(w, false, false)));
+const prohibition = new Set(['ممنوع', 'منع', 'عدم'].map(norm));
+const weakSkip = /^(pass|[بپ]ا+س+)$/;
+// Skip is a command at the end of a hypothesis. It can follow earlier
+// guesses, but it must not come from inside an answer (e.g. باس جيتار).
+function passKind(value) {
+  const tokens = words(normalize(value, false, false));
+  let end = tokens.length - 1;
+  if (end < 0) return null;
+  const last = tokens[end];
+  if (last === 'سؤال' || last === 'السؤال' || last === 'question') {
+    end--;
+    if (fillers.has(norm(tokens[end]))) end--;
+  }
+  if (end < 0 || negated(tokens.map(norm), end) || prohibition.has(norm(tokens[end - 1]))) return null;
+  const word = tokens[end];
+  if (skipWords.has(word) || /^تخط+ي+$/.test(word)) return 'strong';
+  if (end === tokens.length - 1 && weakSkip.test(word)
+      && !/^(جيتار|غيتار|كيتار|قيتار|گيتار)$/.test(norm(tokens[end - 1]))) return 'weak';
+  return null;
+}
+const isPass = value => passKind(value) !== null;
+const voicePass = alternatives => Array.isArray(alternatives) && alternatives.some(isPass);
+
+const speedForms = new Map([
+  ['40', ['اربعين', 'اربعون']],
+  ['60', ['ستين', 'ستون']],
+  ['80', ['ثمانين', 'ثمانون', 'تمانين', 'تمانون']],
+  ['100', ['مئه', 'مائه', 'ميه', 'ميا']],
+]);
+const speedNumbers = new Map([...speedForms].flatMap(([number, forms]) => forms.map(form => [form, number])));
+const cache = new WeakMap();
+function compileAnswers(aliases) {
+  if (!Array.isArray(aliases)) return { valid: new Set(), patterns: [], speed: new Set() };
+  const signature = aliases.join('\u0000');
+  const cached = cache.get(aliases);
+  if (cached?.signature === signature) return cached.value;
+  const valid = new Set(aliases.map(norm).filter(Boolean));
+  for (const alias of valid) {
+    for (const group of groupsByAlias.get(alias) ?? []) {
+      for (const member of group) valid.add(member);
+    }
+  }
+  const speed = new Set([...valid].filter(a => a.includes('سرع')).flatMap(a => words(a).filter(w => /^\d+$/.test(w))));
+  for (const number of speed) {
+    valid.add(number);
+    for (const form of speedForms.get(number) ?? []) valid.add(form);
+  }
+  const patterns = [...valid].map(alias => ({ tokens: words(alias), joined: alias.includes(' ') ? alias.replaceAll(' ', '') : null }));
+  const value = { valid, patterns, speed };
+  cache.set(aliases, { signature, value });
+  return value;
+}
+function matchUtterance(transcript, { valid, patterns, speed }) {
+  if (isPass(transcript)) return false;
+  const tokens = words(norm(transcript));
+  if (!tokens.length) return false;
+  if (speed.size) {
+    const spoken = tokens.flatMap((token, i) => {
+      const value = speedNumbers.get(token) ?? (/^\d+$/.test(token) ? token : null);
+      return value && !negated(tokens, i) ? [value] : [];
+    });
+    if (spoken.length && !spoken.some(value => speed.has(value))) return false;
+  }
+  const blocked = new Set();
+  for (let i = 0; i < tokens.length; i++) {
+    if (negated(tokens, i)) {
+      for (const { tokens: pattern } of patterns) {
+        if (pattern.length > 1 && tokensAt(tokens, pattern, i)) {
+          for (let j = 0; j < pattern.length; j++) blocked.add(i + j);
+        }
+      }
+    }
+    for (const { phrase, tokens: special } of protectedByFirstWord.get(tokens[i]) ?? []) {
+      if ((!valid.has(phrase) || negated(tokens, i)) && tokensAt(tokens, special, i)) {
+        for (let j = 0; j < special.length; j++) blocked.add(i + j);
+      }
+    }
+  }
+  for (let i = 0; i < tokens.length; i++) {
+    if (blocked.has(i) || negated(tokens, i)) continue;
+    for (const { tokens: pattern, joined } of patterns) {
+      if ((joined && tokens[i] === joined)
+          || (tokensAt(tokens, pattern, i) && pattern.every((_, j) => !blocked.has(i + j)))) return true;
+    }
+  }
+  return false;
+}
+function matches(alternatives, aliases) {
+  if (!Array.isArray(alternatives)) return false;
+  const compiled = compileAnswers(aliases);
+  return alternatives.some(transcript => matchUtterance(transcript, compiled));
+}
+function decideVoice(alternatives, aliases) {
+  if (!Array.isArray(alternatives) || !alternatives.length) return null;
+  // An explicit skip in the top hypothesis is intentional. For باس vs باص,
+  // prefer an actual matching answer in the batch; otherwise allow the skip.
+  const best = passKind(alternatives[0]);
+  if (best === 'strong') return 'pass';
+  if (matches(alternatives, aliases)) return 'answer';
+  if (best === 'weak' || alternatives.some(t => passKind(t) === 'strong')) return 'pass';
+  // When the top transcription explicitly says bus, an alternate باس alone
+  // should not cost the player time on an unrelated question.
+  if (words(norm(alternatives[0])).some(word => ['باص', 'حافله', 'اوتوبيس', 'اتوبيس'].includes(word))) return null;
+  return voicePass(alternatives) ? 'pass' : null;
+}
+const api = { norm, matches, isPass, voicePass, decideVoice };
+if (typeof module !== 'undefined' && module.exports) module.exports = api;
+else window.FloorAnswers = api;
 })();

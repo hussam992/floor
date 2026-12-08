@@ -1,0 +1,93 @@
+# Optional end-to-end smoke test. Start npm start first, then run with Python Playwright.
+# Set FLOOR_BASE_URL to the local test app and FLOOR_CHROMIUM for a custom Chromium.
+import os
+from playwright.sync_api import sync_playwright, expect
+BASE=os.getenv('FLOOR_BASE_URL','http://127.0.0.1:3000')
+MOCK="""
+window.speechSessions=[];
+class FakeSR {
+ constructor(){speechSessions.push(this)}
+ start(){queueMicrotask(()=>this.onstart?.())}
+ abort(){this.killed=true}
+}
+window.SpeechRecognition=window.webkitSpeechRecognition=FakeSR;
+window.speak=(...alternatives)=>{
+  const result=Object.assign(alternatives.map(transcript=>({transcript})),{isFinal:true});
+  speechSessions.at(-1).onresult({resultIndex:0,results:[result]});
+};
+"""
+def state(page, s):
+    expect(page.locator('#mic')).to_have_attribute('data-state',s,timeout=5000)
+def speak(page, word):
+    page.evaluate('(w)=>speak(w)',word)
+def answer(page):
+    src=page.locator('#pic img').get_attribute('src')
+    return page.evaluate("""async src=>{
+      const cats=await (await fetch('/api/solo-categories')).json();
+      return cats.flatMap(c=>c.i).find(i=>i[0]===src)[1];
+    }""",src)
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path=os.getenv('FLOOR_CHROMIUM') or None)
+    contexts=[b.new_context(viewport={'width':width,'height':height},is_mobile=True,has_touch=True,service_workers='block') for width,height in [(375,667),(390,844),(360,740)]]
+    for cx in contexts: cx.add_init_script(MOCK)
+    solo,a,z=[cx.new_page() for cx in contexts]
+    for page in (solo,a,z): page.goto(BASE)
+    solo.locator('#solo').click();solo.locator('#easy').click()
+    solo.locator('#pn').fill('فردي');solo.locator('#pgo').click()
+    solo.locator('button[data-i]').first.click();solo.locator('.tile.can').first.click()
+    state(solo,'listening')
+    assert solo.locator('#mic').bounding_box()['y'] < solo.locator('#pic').bounding_box()['y']
+    assert solo.get_by_role('button',name='تشغيل أو إيقاف الميكروفون').count()==1
+    solo.locator('#mic').click();state(solo,'off')
+    solo.locator('#mic').click();state(solo,'listening')
+    solo.evaluate('speechSessions.at(-1).onspeechstart()');state(solo,'speech')
+    expect(solo.locator('#mic .bars i')).to_have_count(9)
+    solo.evaluate('speechSessions.at(-1).onspeechend()');state(solo,'processing')
+    speak(solo,'سؤال مستحيل تماما');expect(solo.locator('#heardSolo')).to_contain_text('مستحيل')
+    solo.evaluate('window.stale=()=>{}; {const on=speechSessions.at(-1).onresult; stale=()=>on({resultIndex:0,results:[[{transcript:"باس"}]]});}')
+    speak(solo,'سؤال مستحيل تماما باس')
+    expect(solo.locator('#fl')).to_contain_text('تم التخطي')
+    expect(solo.locator('#heardSolo')).to_be_empty()
+    solo.evaluate('stale()')
+    expect(solo.locator('#heardSolo')).to_be_empty()
+    state(solo,'listening')
+    speak(solo,answer(solo))
+    expect(solo.locator('#fl')).to_contain_text('إجابة صحيحة')
+    expect(solo.locator('#heardSolo')).to_be_empty()
+    for page,name in [(a,'أ'),(z,'ب')]:
+        page.locator('#fr').click();page.locator('#nm').fill(name)
+    a.locator('#mk').click()
+    code=a.locator('.top b').first.inner_text()
+    z.locator('#cd').fill(code);z.locator('#jn').click()
+    a.locator('#go').click()
+    for page in (a,z):
+        for i in range(10): page.locator('button[data-k]').first.click()
+        page.locator('#ok').click()
+    for _ in range(30):
+        ready=next((page for page in (a,z) if page.locator('.tile.can').count()),None)
+        if ready: break
+        a.wait_for_timeout(500)
+    assert ready
+    ready.locator('.tile.can').first.click()
+    for page in (a,z):
+        expect(page.locator('#mic')).to_be_visible()
+        assert page.locator('#pic').bounding_box()['y'] > page.locator('#mic').bounding_box()['y']
+        assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+    current=next(page for page in (a,z) if page.locator('#mic').get_attribute('data-state')=='listening')
+    waiting = z if current==a else a
+    state(waiting,'idle')
+    current.locator('#mic').click();state(current,'off')
+    current.locator('#mic').click();state(current,'listening')
+    speak(current,'جواب خاطئ');expect(current.locator('#heard')).to_contain_text('خاطئ')
+    speak(current,'جواب خاطئ باس')
+    expect(current.locator('#fl')).to_contain_text('تخطي')
+    expect(current.locator('#heard')).to_be_empty()
+    state(current,'listening')
+    speak(current,answer(current))
+    expect(current.locator('#fl')).to_contain_text('✅')
+    expect(current.locator('#heard')).to_be_empty()
+    state(waiting,'listening')
+    state(current,'idle')
+    waiting.evaluate("speechSessions.at(-1).onerror({error:'not-allowed'})")
+    state(waiting,'error')
+    print('Stage 3 Chromium: solo and two real Socket.IO room clients; mic toggle, speech/processing, wrong → voice skip, correct answer, stale callback rejected, transcript reset, microphone denied.')

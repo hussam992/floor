@@ -108,7 +108,12 @@ button:disabled{opacity:.35}
 
 .pic{height:clamp(180px,34dvh,310px);display:flex;align-items:center;justify-content:center;box-sizing:border-box}.pic img{height:100%;width:100%;object-fit:contain}.mic.on{animation:voicepulse 1s ease-in-out infinite}@keyframes voicepulse{50%{opacity:.55;transform:scale(1.08)}}
 /* Keep the recording state visible above the photo, including on short mobile screens. */
-.voice-meter{display:flex;align-items:center;justify-content:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:12px;background:#111d30;color:#e1e9f5;font-size:14px;line-height:1.35;text-align:center}
+.voice-meter{width:100%;min-height:44px;display:flex;align-items:center;justify-content:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:12px;background:#111d30;color:#e1e9f5;font-size:14px;line-height:1.35;text-align:center}
+.voice-meter:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.voice-meter:disabled{opacity:1}
+.voice-context{min-height:21px;height:21px;margin:0;font-size:13px;line-height:21px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center}
+.duel-feedback{height:2.6em;min-height:2.6em;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#pic{height:clamp(188px,39dvh,355px);padding:3px}
 .voice-meter svg{width:20px;height:20px;flex:none}
 .voice-meter:is([data-state="listening"],[data-state="speech"]){color:#6ff2b1;border-color:#35d399;background:#10312b}
 .voice-meter[data-state="listening"] svg{animation:voicepulse 1s ease-in-out infinite}
@@ -125,6 +130,7 @@ button:disabled{opacity:.35}
 <body>
 <div id="app"></div>
 <script src="answers.js"></script>
+<script src="voice-input.js"></script>
 <script src="chars.js" onerror="void 0"></script>
 <script>
 const categoryArt = (name) => { const key = {"حيوانات": "animals", "أعلام": "flags", "أكلات": "food", "طعام": "food", "فواكه": "fruit", "مركبات": "vehicles", "لوحات مرورية": "signs", "معالم": "landmarks", "اختراعات": "inventions", "آلات موسيقية": "music", "موسيقى": "music", "مهن": "jobs", "رياضات": "sports", "رياضة": "sports"}[name]; return typeof key === "string" && /^[a-z]+$/.test(key) ? `<img class="cat-art" src="/icons/categories/${key}.webp" alt="" aria-hidden="true">` : ""; };
@@ -157,10 +163,9 @@ function profile(cb){
 const $=s=>document.querySelector(s),app=$('#app');
 const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
 const norm=s=>s.replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase().replace(/[^\u0621-\u064Aa-z0-9 ]/g,'').replace(/(^| )ال/g,'$1').trim();
-const isVoicePass = x => FloorAnswers.isPass(x);
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const voiceBars=Array.from({length:9},(_,i)=>'<i style="--i:'+i+'"></i>').join('');
-const voiceMeterHTML='<div class="voice-meter" id="mic" role="status" data-state="idle"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6"/></svg><span class="bars" aria-hidden="true">'+voiceBars+'</span><span id="micStatus">بانتظار دورك</span></div>';
+const voiceMeterHTML='<button type="button" class="voice-meter" id="mic" aria-label="تشغيل أو إيقاف الميكروفون" aria-pressed="true" data-state="idle"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6"/></svg><span class="bars" aria-hidden="true">'+voiceBars+'</span><span id="micStatus" role="status">بانتظار دورك</span></button>';
 const voiceLabels={idle:'بانتظار دورك',starting:'جارٍ تشغيل المايك…',listening:'أستمع إليك',speech:'أسمع صوتك الآن',processing:'جارٍ معالجة الإجابة…',off:'المايك متوقف',unsupported:'المتصفح لا يدعم التعرف على الصوت',error:'المايك غير متاح'};
 const voiceErrors={'not-allowed':'إذن المايك مرفوض','service-not-allowed':'إذن المايك مرفوض','audio-capture':'ما في مايك متاح','language-not-supported':'اللهجة غير مدعومة','network':'تعذّر الاتصال بخدمة الصوت'};
 function setVoiceMeter(state,label=voiceLabels[state]){
@@ -278,34 +283,41 @@ function duel(opp,c,pFirst,of){return new Promise(res=>{
  const cur=()=>deck[k%deck.length];
  app.innerHTML=`<div class="top"><span>فئة: ${categoryArt(c.n)} ${c.n}</span><span>خصمك: ${opp}</span></div>
  <div class="duel"><div>${fimg(faces[P],'pf')}${ESC(ME.name)}<div class="clock" id="c0"></div></div><div>${fimg(of,'pf')}${ESC(opp)}<div class="clock" id="c1"></div></div></div>
- ${voiceMeterHTML}<div class="pic" id="pic"></div><div class="msg" id="fl"></div>
- <button id="voiceSolo" aria-pressed="true">🎙️ تشغيل / إيقاف الميكروفون</button><div id="heardSolo" role="status"></div><button class="r" id="ps">تخطي (−3 ثوانٍ)</button>`;
- const ui=()=>{[0,1].forEach(i=>{const e=$('#c'+i);e.textContent=Math.max(0,t[i]).toFixed(1);e.className='clock'+(turn==i?' on':'')+(t[i]<10?' low':'')});
-  const s=cur()[0],pc=$('#pic'),nx=deck[(k+1)%deck.length][0];$('#ps').disabled=!!turn;if(pc.dataset.k!=s){pc.dataset.k=s;pulse('pic','pp')}
-  [s,nx].forEach(u=>{if(/^(img\/|https?:)/.test(u))new Image().src=u});
+ ${voiceMeterHTML}<div class="pic" id="pic"></div><div class="msg duel-feedback" id="fl"></div>
+ <div class="voice-context" id="heardSolo" role="status"></div><button class="r" id="ps">تخطي (−3 ثوانٍ)</button>`;
+ let shownQuestion=-1;
+ const ui=()=>{if(shownQuestion!==k){shownQuestion=k;$('#heardSolo').textContent=''}[0,1].forEach(i=>{const e=$('#c'+i);e.textContent=Math.max(0,t[i]).toFixed(1);e.className='clock'+(turn==i?' on':'')+(t[i]<10?' low':'')});
+  const s=cur()[0],pc=$('#pic'),nx=deck[(k+1)%deck.length][0];$('#ps').disabled=!!turn;if(pc.dataset.k!==String(k)){pc.dataset.k=k;pulse('pic','pp');if(/^(img\/|https?:)/.test(nx))new Image().src=nx}
   if(turn){pc.textContent='🤔';pc.dataset.s=''}else if(/^(img\/|https?:)/.test(s)){if(pc.dataset.s!=s){pc.dataset.s=s;pc.innerHTML='<img src="'+s+'" alt="">'}}else pc.textContent=s;$('#fl').textContent=flash};
  const fin=()=>{if(!live)return;live=false;window.floorListening=false;clearInterval(iv);stopVoice();{const w=t[1]<=0;if(w)W++;w?(FX.win(),confetti()):(FX.lose(),shake());res(w)}};
- const hit=txt=>{if(turn||!live)return false;const now=performance.now();t[turn]-=(now-last)/1000;last=now;if(t[0]<=0){fin();return false}if(FloorAnswers.matches([txt],cur().slice(1))){flash='✅ إجابة صحيحة!';window.floorListening=false;FX.correct();pulse('pic','ok');k++;turn=1;setBot();ui();syncVoice();return true}return false};
+ const hit=()=>{if(turn||!live)return false;const now=performance.now();t[turn]-=(now-last)/1000;last=now;if(t[0]<=0){fin();return false}flash='✅ إجابة صحيحة!';window.floorListening=false;FX.correct();pulse('pic','ok');k++;turn=1;setBot();ui();syncVoice();return true};
  let lastTick=99,last=performance.now(),voiceOn=true,voiceQuestion=-1,retryAt=0,voiceError='';
  const stopVoice=()=>{const old=rec;rec=null;voiceQuestion=-1;window.floorListening=false;if(old){old.onresult=old.onend=old.onerror=old.onstart=old.onspeechstart=old.onspeechend=null;try{old.abort()}catch{}}};
  const syncVoice=()=>{
  if(!SR){setVoiceMeter('unsupported');return}
  if(!live||turn||!voiceOn){if(rec)stopVoice();if(live)setVoiceMeter(!voiceOn?(voiceError?'error':'off'):'idle',!voiceOn&&voiceError?voiceError:undefined);return}
  if(rec&&voiceQuestion===k)return;if(rec)stopVoice();setVoiceMeter('starting');if(performance.now()<retryAt)return;
- const q=k,r=new SR();rec=r;voiceQuestion=q;r.lang=localStorage.getItem('fl_lang')||'ar-SA';r.continuous=true;r.interimResults=true;r.maxAlternatives=10;
+ const q=k,aliases=cur().slice(1),r=new SR();rec=r;voiceQuestion=q;r.lang=localStorage.getItem('fl_lang')||'ar-SA';r.continuous=true;r.interimResults=true;r.maxAlternatives=10;
  const current=()=>rec===r&&live&&!turn&&k===q&&voiceOn;
  r.onstart=()=>{if(current()){window.floorListening=true;setVoiceMeter('listening')}};
  r.onspeechstart=()=>{if(current())setVoiceMeter('speech')};
  r.onspeechend=()=>{if(current())setVoiceMeter('processing')};
- r.onresult=e=>{if(!current())return;if(e.results[e.results.length-1]?.isFinal)setVoiceMeter('listening');for(let i=e.resultIndex;i<e.results.length;i++){const result=e.results[i];if(!result.length)continue;const heard=result[0].transcript;$('#heardSolo').textContent='سمعت: '+heard;if(FloorAnswers.voicePass(Array.from(result,x=>x.transcript))){$('#ps').click();return}for(let a=0;a<result.length;a++){if(hit(result[a].transcript))return;}}};
- r.onerror=e=>{if(!current())return;if(Object.hasOwn(voiceErrors,e.error)){voiceOn=false;voiceError=voiceErrors[e.error];$('#voiceSolo').setAttribute('aria-pressed','false');stopVoice()}else{retryAt=performance.now()+250;stopVoice()}syncVoice()};
+ r.onresult=e=>{
+ if(!current())return;
+ const out=FloorVoiceInput.read(e);if(!out)return;
+ if(out.final)setVoiceMeter('listening');
+ $('#heardSolo').textContent='سمعت: '+out.latest;
+ const decision=FloorAnswers.decideVoice(out.candidates,aliases);
+ if(decision==='pass')$('#ps').click();else if(decision==='answer')hit();
+ };
+ r.onerror=e=>{if(!current())return;if(Object.hasOwn(voiceErrors,e.error)){voiceOn=false;voiceError=voiceErrors[e.error];$('#mic').setAttribute('aria-pressed','false');stopVoice()}else{retryAt=performance.now()+250;stopVoice()}syncVoice()};
  r.onend=()=>{if(rec===r){stopVoice();retryAt=performance.now()+80;syncVoice()}};
  try{r.start()}catch{stopVoice();retryAt=performance.now()+250}};
  const iv=setInterval(()=>{const now=performance.now();t[turn]-=(now-last)/1000;last=now;if(turn==0&&t[0]<=5&&t[0]>0&&Math.ceil(t[0])!=lastTick){lastTick=Math.ceil(t[0]);FX.tick()}
   if(turn&&Date.now()>=botAt){if(botPass){t[1]-=3;k++;flash=opp+' تخطى';FX.pass();setBot()}else{k++;turn=0;flash=opp+' أجاب';FX.turn()}}
   if(t[0]<=0||t[1]<=0)return fin();syncVoice();ui()},100);
  $('#ps').onclick=()=>{if(turn==0&&live){const now=performance.now();t[0]-=(now-last)/1000+3;last=now;if(t[0]<=0)return fin();FX.pass();const previousAnswer=cur()[1];stopVoice();k++;flash='تم التخطي −3 ثوانٍ — الإجابة الصحيحة: '+previousAnswer;$('#heardSolo').textContent='';ui();syncVoice()}};
- $('#voiceSolo').disabled=!SR;if(!SR){$('#voiceSolo').setAttribute('aria-pressed','false');setVoiceMeter('unsupported')}else{$('#voiceSolo').onclick=()=>{voiceOn=!voiceOn;voiceError='';$('#voiceSolo').setAttribute('aria-pressed',String(voiceOn));if(!voiceOn)stopVoice();else retryAt=0;$('#heardSolo').textContent='';syncVoice()};syncVoice()}
+ $('#mic').disabled=!SR;if(!SR){$('#mic').setAttribute('aria-pressed','false');setVoiceMeter('unsupported')}else{$('#mic').onclick=()=>{voiceOn=!voiceOn;voiceError='';$('#mic').setAttribute('aria-pressed',String(voiceOn));if(!voiceOn)stopVoice();else retryAt=0;$('#heardSolo').textContent='';syncVoice()};syncVoice()}
  ui();
 })}
 let CREDITS=[];
