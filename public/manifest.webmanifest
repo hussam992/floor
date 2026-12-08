@@ -1,0 +1,36 @@
+{
+  "name": "الأرض — لوحة المنافسة والذكاء",
+  "short_name": "الأرض",
+  "description": "مسابقة ثقافية تفاعلية: أسئلة وأجوبة وتنافس على المربعات",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0630",
+  "theme_color": "#170a5c",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

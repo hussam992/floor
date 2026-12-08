@@ -2,32 +2,39 @@
 // قواعد: من 2 إلى 20 لاعباً حقيقياً فقط (لا لاعبين آليين). السيرفر هو الحَكَم الوحيد للساعات والإجابات والمربعات.
 const express = require('express'), http = require('http'), fs = require('fs'), path = require('path');
 const { Server } = require('socket.io');
-const app = express(), srv = http.createServer(app), io = new Server(srv);
+const app = express(), srv = http.createServer(app), io = new Server(srv,{maxHttpBufferSize:16384,connectionStateRecovery:{maxDisconnectionDuration:45000,skipMiddlewares:false},pingInterval:10000,pingTimeout:20000});
 const pub = path.join(__dirname, 'public');
+app.use((req,res,next)=>{if (/^\/(questions\.json|library-report\.json|raw)([./]|$)/i.test(req.path)) return res.sendStatus(404);next();});
 app.use(express.static(pub));
 
-const qFile = path.join(pub, 'questions.json');
+const qFile = path.join(__dirname, 'server/questions.json');
 const Q = JSON.parse(fs.readFileSync(fs.existsSync(qFile) ? qFile : path.join(__dirname, 'server/fallback.json'), 'utf8')).categories;
+app.get('/api/credits',(req,res)=>res.json(Q.flatMap(c=>c.items.filter(x=>x.credit).map(x=>({credit:x.credit})))));
 const CH = require('./server/chars.json');
 console.log('الفئات:', Q.length, fs.existsSync(qFile) ? '(صور حقيقية)' : '(إيموجي احتياطي)');
 
-const MIN_P = 2, MAX_P = 20, DUEL_SECS = +process.env.DUEL_SECS || 45, MAX_DUELS = +process.env.MAX_DUELS || 10;   // سقف المبارزات في المباراة
+const MIN_P = 2, MAX_P = 20, DUEL_SECS = +process.env.DUEL_SECS || 45, MAX_DUELS = +process.env.MAX_DUELS || 100;   // سقف المبارزات في المباراة
 const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 };      // مربعات كل لاعب (11 فأكثر: مربع واحد)
 const perOf = n => PER[n] || 1;
 const colsOf = N => N <= 12 ? 4 : N == 16 ? 4 : N == 18 ? 6 : 5;               // عدد أعمدة اللوحة حسب حجمها
 const nbs = (i, cols, N) => { const c = i % cols, o = []; if (c > 0) o.push(i - 1); if (c < cols - 1 && i + 1 < N) o.push(i + 1); if (i - cols >= 0) o.push(i - cols); if (i + cols < N) o.push(i + cols); return o; };
 const rnd = n => Math.random() * n | 0;
 const shuffle = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(x => x[1]);
-const norm = s => String(s).replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').toLowerCase().replace(/[^\u0621-\u064Aa-z0-9 ]/g, '').replace(/(^| )ال/g, '$1').trim();
-const rooms = {}, room = s => rooms[s.data.code], live = R => R.pl.filter(p => !p.dc);
+const { matches } = require('./server/answers');
+const { performance } = require('node:perf_hooks');
+const crypto = require('node:crypto');
+const rooms = Object.create(null), room = s => rooms[s.data.code], live = R => R.pl.filter(p => !p.dc);
 
 io.on('connection', s => {
+  let events=0, windowStart=Date.now(); s.use(([event],next)=>{if(Date.now()-windowStart>1000){events=0;windowStart=Date.now();} if(++events>25)return;next();});
   const join = (R, name) => { s.join(R.code); s.data.code = R.code; R.pl.push({ sid: s.id, name: (name || 'لاعب').toString().slice(0, 12), dc: false }); lobby(R); };
   s.on('create', name => {
+    if(room(s)||Object.keys(rooms).length>=200)return s.emit('err','غادر الغرفة أولاً أو حاول لاحقاً');
     let code; do code = Array.from({ length: 4 }, () => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[rnd(32)]).join(''); while (rooms[code]);
     join(rooms[code] = { code, pl: [], st: 'lobby', host: s.id, own: [], cat: [], cur: -1, D: null }, name);
   });
-  s.on('join', ({ code, name } = {}) => {
+  s.on('join', (payload) => {
+    if(room(s)||!payload||typeof payload!=='object')return; const {code,name}=payload;
     const R = rooms[String(code || '').toUpperCase()];
     if (!R) return s.emit('err', 'الغرفة غير موجودة');
     if (R.st != 'lobby') return s.emit('err', 'المباراة بدأت');
@@ -37,6 +44,7 @@ io.on('connection', s => {
   s.on('face', i => {
     const R = room(s); if (!R || R.st != 'lobby' || !Number.isInteger(i) || i < 0 || i >= CH.length) return;
     const me = R.pl.find(p => p.sid == s.id);
+    if (!me)return;
     if (R.pl.some(p => p !== me && p.face === i)) return s.emit('err', 'هذه الشخصية محجوزة');
     me.face = i; lobby(R);
   });
@@ -61,20 +69,26 @@ io.on('connection', s => {
     clearTimeout(R.pt); const c = R.cw; R.cw = null; yes ? startTurn(R, c) : nextStarter(R);
   });
   const side = R => { const D = R && R.D; if (!D) return -1; return R.pl[D.c].sid == s.id ? 0 : R.pl[D.d].sid == s.id ? 1 : -1; };
-  s.on('ans', txts => {
-    const R = room(s), D = R && R.D; if (!D || side(R) != D.turn || !Array.isArray(txts)) return;
-    const cur = D.deck[D.k % D.deck.length], al = cur.a.map(norm);
-    if (txts.slice(0, 6).some(t => { const n = norm(t); return al.some(a => n.includes(a)); })) {
-      D.flash = '✅ ' + R.pl[D.sides[D.turn]].name + ': ' + cur.a[0]; D.k++; D.turn ^= 1; s.emit('ok'); emit(R);
+  s.on('ans', payload => {
+    const {qid,txts}=payload||{};
+    const R = room(s), D = R && R.D; if (!D || side(R) != D.turn || !Array.isArray(txts) || txts.length>14 || qid !== `${D.id}:${D.k}` || !txts.every(t=>typeof t==='string'&&t.length<=120)) return;
+    if(!charge(R))return;
+    const cur = D.deck[D.k % D.deck.length];
+    if (matches(txts.slice(0, 14).map(String), cur.a)) {
+      markSeen(R,D); D.flash = '✅ ' + R.pl[D.sides[D.turn]].name + ': ' + cur.a[0]; D.k++; D.turn ^= 1; s.emit('ok'); emit(R);
     }
   });
-  s.on('pass', () => {
-    const R = room(s), D = R && R.D; if (!D || side(R) != D.turn) return;
+  s.on('pass', qid => {
+    const R = room(s), D = R && R.D; if (!D || side(R) != D.turn || qid !== `${D.id}:${D.k}`) return;
+    if(!charge(R))return;
     const it = D.deck[D.k % D.deck.length];
-    D.t[D.turn] -= 3; D.k++; D.flash = `⏭️ تخطي −3 ثوانٍ — الإجابة الصحيحة: ${it.a[0]}`; s.emit('ok'); emit(R);
+    markSeen(R,D); D.t[D.turn] -= 3; if(D.t[D.turn]<=0)return endDuel(R,D.turn); D.k++; D.flash = `⏭️ تخطي −3 ثوانٍ — الإجابة الصحيحة: ${it.a[0]}`; s.emit('ok'); emit(R);
   });
+  if(s.recovered){const R=room(s);const p=R?.pl.find(p=>p.sid===s.id);if(p){clearTimeout(p.dropTimer);p.offline=false; if(R.st==='lobby')lobby(R);else if(R.st==='pick'&&!p.picks)s.emit('catphase',{k:R.k,N:R.N,cols:R.cols,players:R.pl.length,cats:Q.map(c=>({n:c.n,e:c.e})),secs:60});else if(R.st==='play'){state(R);if(R.D)emit(R);if(R.pickFor?.sid===s.id)s.emit('pick',{cells:R.pickFor.cells,secs:15});}}}
   s.on('disconnect', () => {
     const R = room(s); if (!R) return;
+    const pending=R.pl.find(p=>p.sid===s.id);if(!pending)return;pending.offline=true;
+    pending.dropTimer=setTimeout(()=>{if(!pending.offline||rooms[R.code]!==R)return;
     if (R.st == 'lobby') {
       R.pl = R.pl.filter(p => p.sid != s.id);
       if (!R.pl.length) return delete rooms[R.code];
@@ -85,6 +99,7 @@ io.on('connection', s => {
     if (!live(R).length) { clearTimeout(R.pt); clearTimeout(R.pickT); R.D && clearInterval(R.D.iv); return delete rooms[R.code]; }
     if (R.st == 'pick') { if (!live(R).some(p => !p.picks)) begin(R); return; }
     if ((R.pickFor && R.pickFor.sid == s.id) || R.cw === R.pl.indexOf(p)) { clearTimeout(R.pt); R.pickFor = null; R.cw = null; setTimeout(() => nextStarter(R), 300); }
+    },45000);
   });
 });
 
@@ -155,24 +170,26 @@ function go(R, c, cell) {
   if (R.pl[d].dc) { io.to(R.code).emit('announce', R.pl[d].name + ' انسحب — تنتقل مربعاته تلقائياً'); return setTimeout(() => finish(R, c, cell, true, true), 1200); }
   startDuel(R, c, cell);
 }
+function nextDeck(R,cat){R.seen ||= new Map();let seen=R.seen.get(cat)||new Set();const all=Q[cat].items;let fresh=shuffle(all.filter(x=>!seen.has(x.img)));if(!fresh.length){seen=new Set();fresh=shuffle(all);}R.seen.set(cat,seen);return fresh;}
+function markSeen(R,D){R.seen.get(R.cat[D.cell]).add(D.deck[D.k%D.deck.length].img);}
 function startDuel(R, c, cell) {
-  const d = R.own[cell], D = R.D = { id: Date.now(), c, d, cell, sides: [c, d], t: [DUEL_SECS, DUEL_SECS], turn: 0, k: 0, flash: '', n: 0, cat: Q[R.cat[cell]], deck: shuffle(Q[R.cat[cell]].items) };
+  const d = R.own[cell], D = R.D = { id: crypto.randomUUID(), last: performance.now(), c, d, cell, sides: [c, d], t: [DUEL_SECS, DUEL_SECS], turn: 0, k: 0, flash: '', n: 0, cat: Q[R.cat[cell]], deck: nextDeck(R,R.cat[cell]) };
   D.iv = setInterval(() => {
     if (R.pl[D.c].dc || R.pl[D.d].dc) return endDuel(R, R.pl[D.c].dc ? 0 : 1);
-    D.t[D.turn] -= .1;
-    if (D.t[0] <= 0 || D.t[1] <= 0) return endDuel(R, D.t[0] <= 0 ? 0 : 1);
+    if(!charge(R))return;
     if (++D.n % 3 == 0) emit(R);
   }, 100);
   emit(R);
 }
-const emit = R => { const D = R.D; if (D) io.to(R.code).emit('duel', { id: D.id, sides: D.sides, names: D.sides.map(i => R.pl[i].name), faces: D.sides.map(i => R.pl[i].face), t: D.t.map(x => Math.max(0, +x.toFixed(1))), turn: D.turn, item: D.deck[D.k % D.deck.length].img, cat: D.cat.e + ' ' + D.cat.n, flash: D.flash }); };
+function charge(R){const D=R.D;if(!D)return false;const now=performance.now();D.t[D.turn]-=(now-D.last)/1000;D.last=now;if(D.t[D.turn]<=0){endDuel(R,D.turn);return false;}return true;}
+const emit = R => { const D = R.D; if (D) io.to(R.code).emit('duel', { id: D.id, qid: `${D.id}:${D.k}`, sides: D.sides, names: D.sides.map(i => R.pl[i].name), faces: D.sides.map(i => R.pl[i].face), t: D.t.map(x => Math.max(0, +x.toFixed(1))), turn: D.turn, item: D.deck[D.k % D.deck.length].img, cat: D.cat.e + ' ' + D.cat.n, flash: D.flash }); };
 function endDuel(R, loserSide) { const D = R.D; clearInterval(D.iv); R.D = null; finish(R, D.c, D.cell, loserSide == 1, loserSide == 1 && R.pl[D.d].dc); }
 // الفائز يأخذ المربع المتنازع عليه فقط. إذا نزلت مربعات الخاسر عن نصف عدد مربعاته الابتدائي يُقصى وتنتقل كل مربعاته للفائز.
 function finish(R, c, cell, challengerWon, forfeit) {
   const d = R.own[cell]; let text, elim = null;
   if (challengerWon) {
     R.own[cell] = c;
-    if (forfeit || R.own.filter(o => o == d).length < R.k / 2) { elim = d; R.own = R.own.map(o => o == d ? c : o); }
+    if (forfeit || !R.own.includes(d)) { elim = d; R.own = R.own.map(o => o == d ? c : o); }
     text = elim != null ? `❌ ${R.pl[d].name} خرج من اللعبة! 🏆 ${R.pl[c].name} أخذ كل مربعاته` : `🏆 ${R.pl[c].name} احتل مربعاً من ${R.pl[d].name}`;
   } else text = `🛡️ ${R.pl[d].name} صدّ ${R.pl[c].name} وحافظ على مربعه`;
   if (!forfeit) { R.duels++; R.wins[challengerWon ? c : d]++; }

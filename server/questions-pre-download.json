@@ -1,0 +1,4423 @@
+{
+  "categories": [
+    {
+      "n": "حيوانات",
+      "e": "🦁",
+      "items": [
+        {
+          "img": "img/animals-00.jpg",
+          "a": [
+            "قرد",
+            "قردة",
+            "قرد ماكاك"
+          ],
+          "credit": "Photo by Aleksey Kuprikov on Pexels",
+          "source": "pexels-aleksey-kuprikov-1883853-3493731.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-01.jpg",
+          "a": [
+            "دلفين",
+            "دولفين"
+          ],
+          "credit": "Photo by Alohaphotostudio on Pexels",
+          "source": "pexels-alohaphotostudio-4886378.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-02.jpg",
+          "a": [
+            "قرد",
+            "قردة"
+          ],
+          "credit": "Photo by Arindam on Pexels",
+          "source": "pexels-arindam-2213575.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-03.jpg",
+          "a": [
+            "كابيبارا",
+            "كابيبرا",
+            "خنزير الماء"
+          ],
+          "credit": "Photo by Ayyeee Ayyeee on Pexels",
+          "source": "pexels-ayyeee-ayyeee-434363205-19868795.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-04.jpg",
+          "a": [
+            "جمل",
+            "ناقة",
+            "بعير"
+          ],
+          "credit": "Photo by Basheer Alshammari on Pexels",
+          "source": "pexels-basheer-alshammari-35454597-7115884.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-05.jpg",
+          "a": [
+            "سحلية",
+            "عظاية",
+            "زاحف"
+          ],
+          "credit": "Photo by Berkan I Yili on Pexels",
+          "source": "pexels-berkan-i-yili-2154679279-34690962.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-06.jpg",
+          "a": [
+            "راكون",
+            "حيوان الراكون"
+          ],
+          "credit": "Photo by Chris F on Pexels",
+          "source": "pexels-chris-f-38966-31955723.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-07.jpg",
+          "a": [
+            "ارنب",
+            "أرنب",
+            "أرنب بري"
+          ],
+          "credit": "Photo by Daciana Cristina Visan on Pexels",
+          "source": "pexels-daciana-cristina-visan-2149801141-32563122.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-08.jpg",
+          "a": [
+            "طاووس",
+            "طاوس"
+          ],
+          "credit": "Photo by Devansh Rajput on Pexels",
+          "source": "pexels-devansh-rajput-2160987549-37142880.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-09.jpg",
+          "a": [
+            "حمار"
+          ],
+          "credit": "Photo by Di Lewis on Pexels",
+          "source": "pexels-di-lewis-1380537-11272584.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-10.jpg",
+          "a": [
+            "سمك",
+            "اسماك",
+            "سمكة",
+            "أسماك"
+          ],
+          "credit": "Photo by Diego Sandoval on Pexels",
+          "source": "pexels-diego-sandoval-3158170-4766972.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-11.jpg",
+          "a": [
+            "بطة",
+            "بطه",
+            "بط الماء"
+          ],
+          "credit": "Photo by Dogan Simsek on Pexels",
+          "source": "pexels-dogan-simsek-2160139073-37632663.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-12.jpg",
+          "a": [
+            "نمر",
+            "فهد",
+            "ليوبارد",
+            "نمر مرقط"
+          ],
+          "credit": "Photo by Dream on Pexels",
+          "source": "pexels-dream-3501653.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-13.jpg",
+          "a": [
+            "بطريق",
+            "بطاريق"
+          ],
+          "credit": "Photo by Dsd on Pexels",
+          "source": "pexels-dsd-143941-689784.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-14.jpg",
+          "a": [
+            "بجع",
+            "بجعة",
+            "بيليكان"
+          ],
+          "credit": "Photo by Enes Erdemli on Pexels",
+          "source": "pexels-enes-erdemli-649062305-35609485.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-16.jpg",
+          "a": [
+            "دب قطبي",
+            "دب ابيض",
+            "دب",
+            "دب الثلج"
+          ],
+          "credit": "Photo by Geraldine Geraldine on Pexels",
+          "source": "pexels-geraldine-geraldine-2154056267-33867566.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-17.jpg",
+          "a": [
+            "نسر",
+            "عقاب",
+            "نسر ابيض الرأس"
+          ],
+          "credit": "Photo by Gordy on Pexels",
+          "source": "pexels-gordy-7099328.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-18.jpg",
+          "a": [
+            "بقرة",
+            "بقره",
+            "بقر",
+            "ابقار"
+          ],
+          "credit": "Photo by Griffinw on Pexels",
+          "source": "pexels-griffinw-19977235.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-19.jpg",
+          "a": [
+            "وبر",
+            "هيراكس"
+          ],
+          "credit": "Photo by Guerrero De La Luz on Pexels",
+          "source": "pexels-guerrero-de-la-luz-346901328-32692931.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-20.jpg",
+          "a": [
+            "اسد",
+            "أسد",
+            "ليث"
+          ],
+          "credit": "Photo by Haim Charbit on Pexels",
+          "source": "pexels-haim-charbit-46102840-27742024.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-21.jpg",
+          "a": [
+            "قنفذ",
+            "قنفد"
+          ],
+          "credit": "Photo by Hartonosbg on Pexels",
+          "source": "pexels-hartonosbg-34826748.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-23.jpg",
+          "a": [
+            "ببغاء",
+            "ببغا",
+            "ماكاو",
+            "مكاو",
+            "ببغاوات"
+          ],
+          "credit": "Photo by Jamshed on Pexels",
+          "source": "pexels-jamshed-1316294.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-24.jpg",
+          "a": [
+            "غزال",
+            "ايل",
+            "أيل",
+            "وعل"
+          ],
+          "credit": "Photo by Jimmyflowers10 on Pexels",
+          "source": "pexels-jimmyflowers10-32803039.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-25.jpg",
+          "a": [
+            "كسلان",
+            "دب كسلان"
+          ],
+          "credit": "Photo by Jose Galarza on Pexels",
+          "source": "pexels-jose-galarza-677920650-19760427.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-26.jpg",
+          "a": [
+            "فلامنغو",
+            "فلامينغو",
+            "نحام",
+            "طائر الفلامنغو"
+          ],
+          "credit": "Photo by Kerber on Pexels",
+          "source": "pexels-kerber-1327405.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-27.jpg",
+          "a": [
+            "نمر",
+            "تايغر",
+            "نمر مخطط",
+            "نمر بنغالي"
+          ],
+          "credit": "Photo by Kevin Bruhn on Pexels",
+          "source": "pexels-kevin-bruhn-2160372194-36674621.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-28.jpg",
+          "a": [
+            "قطة",
+            "قط",
+            "هر",
+            "بسة",
+            "قطه"
+          ],
+          "credit": "Photo by Konrads Photo on Pexels",
+          "source": "pexels-konrads-photo-40726788.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-29.jpg",
+          "a": [
+            "بومة",
+            "بوم"
+          ],
+          "credit": "Photo by Laubeaujac on Pexels",
+          "source": "pexels-laubeaujac-36658539.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-30.jpg",
+          "a": [
+            "ليمور",
+            "ليمر"
+          ],
+          "credit": "Photo by Lorenzo Manera on Pexels",
+          "source": "pexels-lorenzo-manera-686693293-35449030.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-31.jpg",
+          "a": [
+            "عجل",
+            "عجلة",
+            "عجل صغير",
+            "عجول",
+            "بقرة"
+          ],
+          "credit": "Photo by Manda Walker on Pexels",
+          "source": "pexels-manda-walker-3506863-35243823.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-32.jpg",
+          "a": [
+            "كلب",
+            "جرو",
+            "كلب صغير"
+          ],
+          "credit": "Photo by Manish Sharma on Pexels",
+          "source": "pexels-manish-sharma-1900698-29932030.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-34.jpg",
+          "a": [
+            "باندا حمراء",
+            "باندا",
+            "باندا صغيرة"
+          ],
+          "credit": "Photo by Molnartamasphotography on Pexels",
+          "source": "pexels-molnartamasphotography-27269360.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-35.jpg",
+          "a": [
+            "فيل",
+            "فيله"
+          ],
+          "credit": "Photo by Rachel Claire on Pexels",
+          "source": "pexels-rachel-claire-4577791.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-36.jpg",
+          "a": [
+            "زرافة",
+            "زرافه",
+            "زرافات"
+          ],
+          "credit": "Photo by Rachel Claire on Pexels",
+          "source": "pexels-rachel-claire-4577792.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-37.jpg",
+          "a": [
+            "نعامة",
+            "نعامه",
+            "نعام"
+          ],
+          "credit": "Photo by Simeon Maryska on Pexels",
+          "source": "pexels-simeon-maryska-2003803697-34778770.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-39.jpg",
+          "a": [
+            "كتكوت",
+            "فرخ",
+            "صوص",
+            "كتاكيت",
+            "فروج"
+          ],
+          "credit": "Photo by Umar S on Pexels",
+          "source": "pexels-umar-s-812619232-37150857.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-40.jpg",
+          "a": [
+            "بيسون",
+            "ثور",
+            "جاموس",
+            "ثور وحشي",
+            "بقر وحشي"
+          ],
+          "credit": "Photo by Valdemaras D on Pexels",
+          "source": "pexels-valdemaras-d-784301-7244258.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-41.jpg",
+          "a": [
+            "حصان",
+            "فرس",
+            "خيل",
+            "جواد"
+          ],
+          "credit": "Photo by Vedran Miletic on Pexels",
+          "source": "pexels-vedran-miletic-1215404-2313396.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-42.jpg",
+          "a": [
+            "دب",
+            "دب بني"
+          ],
+          "credit": "Photo by Vincent Ma Janssen on Pexels",
+          "source": "pexels-vincent-ma-janssen-3048722.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-43.jpg",
+          "a": [
+            "ميركات",
+            "ميركت",
+            "سرقاط",
+            "نمس"
+          ],
+          "credit": "Photo by Vovaflame on Pexels",
+          "source": "pexels-vovaflame-2713133.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/animals-44.jpg",
+          "a": [
+            "قطة",
+            "قط",
+            "هر",
+            "بسة",
+            "قطه"
+          ],
+          "credit": "Photo by Ykv1suals on Pexels",
+          "source": "pexels-ykv1suals-2162020305-37979761.jpg",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "n": "أعلام",
+      "e": "🚩",
+      "items": [
+        {
+          "img": "img/flags-01.jpg",
+          "a": [
+            "استراليا",
+            "أستراليا"
+          ],
+          "credit": "Photo by Aboodi on Pexels",
+          "source": "pexels-aboodi-13899132 (1).jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-03.jpg",
+          "a": [
+            "كوريا الجنوبية",
+            "كوريا",
+            "كوريا الجنوبيه"
+          ],
+          "credit": "Photo by Aboodi on Pexels",
+          "source": "pexels-aboodi-13966943.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-04.jpg",
+          "a": [
+            "ايران",
+            "إيران"
+          ],
+          "credit": "Photo by Aboodi on Pexels",
+          "source": "pexels-aboodi-13992106.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-05.jpg",
+          "a": [
+            "الامارات",
+            "الإمارات",
+            "الامارات العربية المتحدة",
+            "الإمارات العربية"
+          ],
+          "credit": "Photo by Aboodi on Pexels",
+          "source": "pexels-aboodi-18294707.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-06.jpg",
+          "a": [
+            "فلسطين"
+          ],
+          "credit": "Photo by Afitab on Pexels",
+          "source": "pexels-afitab-152665775-34178723.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-07.jpg",
+          "a": [
+            "باكستان"
+          ],
+          "credit": "Photo by Azhaan Bashmil on Pexels",
+          "source": "pexels-azhaan-bashmil-728761857-30497672.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-08.jpg",
+          "a": [
+            "البرتغال",
+            "برتغال"
+          ],
+          "credit": "Photo by Cruz In Portugal on Pexels",
+          "source": "pexels-cruz-in-portugal-26448162.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-09.jpg",
+          "a": [
+            "الصين",
+            "صين"
+          ],
+          "credit": "Photo by Da Na on Pexels",
+          "source": "pexels-da-na-461418424-28635331.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-10.jpg",
+          "a": [
+            "السعودية",
+            "المملكة العربية السعودية",
+            "سعودية"
+          ],
+          "credit": "Photo by Du_ Black on Pexels",
+          "source": "pexels-du_-black-2150658020-36405563.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-11.jpg",
+          "a": [
+            "تركيا"
+          ],
+          "credit": "Photo by Feyza Ebrar on Pexels",
+          "source": "pexels-feyza-ebrar-930560379-27166613.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-12.jpg",
+          "a": [
+            "اسبانيا",
+            "إسبانيا"
+          ],
+          "credit": "Photo by Fotografia Creativa on Pexels",
+          "source": "pexels-fotografia-creativa-2163020948-38731567.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-14.jpg",
+          "a": [
+            "ماليزيا"
+          ],
+          "credit": "Photo by Hyqall1803 on Pexels",
+          "source": "pexels-hyqall1803-19555394.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-15.jpg",
+          "a": [
+            "ايطاليا",
+            "إيطاليا"
+          ],
+          "credit": "Photo by Jan Van Der Wolf on Pexels",
+          "source": "pexels-jan-van-der-wolf-11680885-17881598 (1).jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-17.jpg",
+          "a": [
+            "كندا"
+          ],
+          "credit": "Photo by Jaredvandermeer on Pexels",
+          "source": "pexels-jaredvandermeer-3744699.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-18.jpg",
+          "a": [
+            "البرازيل"
+          ],
+          "credit": "Photo by Jonathanborba on Pexels",
+          "source": "pexels-jonathanborba-15831911.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-19.jpg",
+          "a": [
+            "نيجيريا"
+          ],
+          "credit": "Photo by Lekepov on Pexels",
+          "source": "pexels-lekepov-2044219506-38960393.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-21.jpg",
+          "a": [
+            "فرنسا"
+          ],
+          "credit": "Photo by Matreding on Pexels",
+          "source": "pexels-matreding-18111222.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-22.jpg",
+          "a": [
+            "الاردن",
+            "الأردن"
+          ],
+          "credit": "Photo by Mihaela Claudia Puscas on Pexels",
+          "source": "pexels-mihaela-claudia-puscas-836545137-23124608.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-23.jpg",
+          "a": [
+            "بريطانيا",
+            "المملكة المتحدة",
+            "انجلترا",
+            "إنجلترا"
+          ],
+          "credit": "Photo by Mikebird on Pexels",
+          "source": "pexels-mikebird-12592538.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-24.jpg",
+          "a": [
+            "الهند"
+          ],
+          "credit": "Photo by Ohmyshahs on Pexels",
+          "source": "pexels-ohmyshahs-32441588.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-25.jpg",
+          "a": [
+            "جنوب افريقيا",
+            "جنوب أفريقيا",
+            "جنوب إفريقيا"
+          ],
+          "credit": "Photo by Ubuntu Images on Pexels",
+          "source": "pexels-ubuntu-images-140938303-11514758.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-26.jpg",
+          "a": [
+            "روسيا"
+          ],
+          "credit": "Photo by Welov on Pexels",
+          "source": "pexels-welov-11875346.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-27.jpg",
+          "a": [
+            "المانيا",
+            "ألمانيا"
+          ],
+          "credit": "Photo by Wolfgang Weiser on Pexels",
+          "source": "pexels-wolfgang-weiser-467045605-37336305.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flags-28.jpg",
+          "a": [
+            "اذربيجان",
+            "أذربيجان",
+            "ازربيجان"
+          ],
+          "credit": "Photo by Zulfugarkarimov on Pexels",
+          "source": "pexels-zulfugarkarimov-33237519.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-japan.jpg",
+          "a": [
+            "اليابان"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:japan",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-usa.jpg",
+          "a": [
+            "الولايات المتحدة",
+            "امريكا",
+            "أمريكا",
+            "الولايات المتحدة الأمريكية",
+            "الولايات المتحدة الامريكية"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:usa",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-argentina.jpg",
+          "a": [
+            "الارجنتين",
+            "الأرجنتين"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:argentina",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-ethiopia.jpg",
+          "a": [
+            "اثيوبيا",
+            "إثيوبيا"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:ethiopia",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-kuwait.jpg",
+          "a": [
+            "الكويت"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:kuwait",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-qatar.jpg",
+          "a": [
+            "قطر"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:qatar",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-thailand.jpg",
+          "a": [
+            "تايلاند",
+            "تايلند"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:thailand",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-vietnam.jpg",
+          "a": [
+            "فيتنام"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:vietnam",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-indonesia.jpg",
+          "a": [
+            "اندونيسيا",
+            "إندونيسيا"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:indonesia",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-denmark.jpg",
+          "a": [
+            "الدنمارك",
+            "الدنمرك"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:denmark",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-norway.jpg",
+          "a": [
+            "النرويج"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:norway",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-sweden.jpg",
+          "a": [
+            "السويد"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:sweden",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-poland.jpg",
+          "a": [
+            "بولندا",
+            "بولاندا"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:poland",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-greece.jpg",
+          "a": [
+            "اليونان"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:greece",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-austria.jpg",
+          "a": [
+            "النمسا"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:austria",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-switzerland.jpg",
+          "a": [
+            "سويسرا"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:switzerland",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-belgium.jpg",
+          "a": [
+            "بلجيكا"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:belgium",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-netherlands.jpg",
+          "a": [
+            "هولندا",
+            "هولاندا"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:netherlands",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-cuba.jpg",
+          "a": [
+            "كوبا"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:cuba",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-venezuela.jpg",
+          "a": [
+            "فنزويلا"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:venezuela",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-peru.jpg",
+          "a": [
+            "بيرو"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:peru",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-colombia.jpg",
+          "a": [
+            "كولومبيا"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:colombia",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-chile.jpg",
+          "a": [
+            "تشيلي",
+            "شيلي"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:chile",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-bangladesh.jpg",
+          "a": [
+            "بنغلاديش",
+            "بنجلاديش"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:bangladesh",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-newzealand.jpg",
+          "a": [
+            "نيوزيلندا",
+            "نيوزيلاند"
+          ],
+          "credit": "علم مُعاد رسمه بجودة عالية",
+          "source": "flag:newzealand",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-mexico.jpg",
+          "a": [
+            "المكسيك",
+            "مكسيك"
+          ],
+          "credit": "علم من لوحة المستخدم (مُحسَّن)",
+          "source": "flag:mexico",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-egypt.jpg",
+          "a": [
+            "مصر"
+          ],
+          "credit": "علم من لوحة المستخدم (مُحسَّن)",
+          "source": "flag:egypt",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/flag-kenya.jpg",
+          "a": [
+            "كينيا"
+          ],
+          "credit": "علم من لوحة المستخدم (مُحسَّن)",
+          "source": "flag:kenya",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "n": "أكلات",
+      "e": "🍲",
+      "items": [
+        {
+          "img": "img/food-00.jpg",
+          "a": [
+            "برجر",
+            "همبرغر",
+            "هامبرغر",
+            "برغر"
+          ],
+          "credit": "Photo by Ali Dashti on Pexels",
+          "source": "pexels-ali-dashti-506667798-17398037.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/food-05.jpg",
+          "a": [
+            "كوسا محشي",
+            "محشي كوسا",
+            "كوسا",
+            "كوسة",
+            "محشي"
+          ],
+          "credit": "Photo by Anthony Rahayel on Pexels",
+          "source": "pexels-anthony-rahayel-125801377-38706545.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/food-06.jpg",
+          "a": [
+            "كبة",
+            "كبه",
+            "كبة مقلية"
+          ],
+          "credit": "Photo by Anthony Rahayel on Pexels",
+          "source": "pexels-anthony-rahayel-125801377-39548937.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/food-07.jpg",
+          "a": [
+            "ورق عنب",
+            "ورق دوالي",
+            "دوالي",
+            "محشي ورق عنب",
+            "دولمة",
+            "يلنجي"
+          ],
+          "credit": "Photo by Esraa Abuhashem on Pexels",
+          "source": "pexels-esraa-abuhashem-259736-10106917.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/food-08.jpg",
+          "a": [
+            "دجاج مقلي",
+            "فراخ مقلية",
+            "دجاج مقرمش",
+            "بروستد",
+            "دجاج",
+            "فراخ"
+          ],
+          "credit": "Photo by Foturecreative on Pexels",
+          "source": "pexels-foturecreative-33101863.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/food-10.jpg",
+          "a": [
+            "كشري",
+            "كشرى",
+            "كوشري"
+          ],
+          "credit": "Photo by Madeinegypt Ca on Pexels",
+          "source": "pexels-madeinegypt-ca-121489142-10445962.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/food-12.jpg",
+          "a": [
+            "ملفوف",
+            "محشي ملفوف",
+            "كرنب",
+            "لفائف الملفوف",
+            "محشي كرنب"
+          ],
+          "credit": "Photo by Nour Alhoda on Pexels",
+          "source": "pexels-nour-alhoda-2151678059-32802073.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/food-14.jpg",
+          "a": [
+            "معكرونة",
+            "مكرونة",
+            "سباغيتي",
+            "اسباغيتي",
+            "باستا",
+            "سباجتي"
+          ],
+          "credit": "Photo by Shameel Mukkath on Pexels",
+          "source": "pexels-shameel-mukkath-3421394-5175528.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/food-15.jpg",
+          "a": [
+            "لحم بعجين",
+            "لحمة بعجين",
+            "صفيحة",
+            "معجنات"
+          ],
+          "credit": "Photo by Shameel Mukkath on Pexels",
+          "source": "pexels-shameel-mukkath-3421394-6089825.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-kabsa.jpg",
+          "a": [
+            "كبسة",
+            "كبسه",
+            "أرز كبسة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A00",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-maqluba.jpg",
+          "a": [
+            "مقلوبة",
+            "مقلوبه"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A02",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-falafel.jpg",
+          "a": [
+            "فلافل",
+            "طعمية",
+            "طعميه"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A04",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-hummus.jpg",
+          "a": [
+            "حمص",
+            "حمّص"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A05",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-mutabbal.jpg",
+          "a": [
+            "متبل",
+            "بابا غنوج",
+            "بابا غنوش",
+            "باذنجان مهروس"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A06",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-tabbouleh.jpg",
+          "a": [
+            "تبولة",
+            "تبوله"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A08",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-fattoush.jpg",
+          "a": [
+            "فتوش",
+            "سلطة فتوش"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A09",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-molokhia.jpg",
+          "a": [
+            "ملوخية",
+            "ملوخيه",
+            "ملوخيا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A12",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-musakhan.jpg",
+          "a": [
+            "مسخن",
+            "دجاج مسخن"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A13",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-shawarma.jpg",
+          "a": [
+            "شاورما",
+            "شورما",
+            "شاورمة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A14",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-shakshuka.jpg",
+          "a": [
+            "شكشوكة",
+            "شكشوكه",
+            "شاكشوكة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A20",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-fasolia.jpg",
+          "a": [
+            "فاصوليا",
+            "فاصولياء",
+            "فاصوليا بالزيت"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A21",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-sayadieh.jpg",
+          "a": [
+            "صيادية",
+            "صياديه",
+            "سمك بالرز",
+            "أرز بالسمك"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A22",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-harees.jpg",
+          "a": [
+            "هريسة",
+            "هريس",
+            "هريسه"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A26",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-fatayer.jpg",
+          "a": [
+            "فطاير",
+            "فطيرة",
+            "فطائر",
+            "فطاير سبانخ"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A27",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-saleeg.jpg",
+          "a": [
+            "سليق",
+            "سليج"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A28",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-couscous.jpg",
+          "a": [
+            "كسكس",
+            "كسكسي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B01",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-haneeth.jpg",
+          "a": [
+            "حنيذ",
+            "لحم حنيذ"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B02",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-madhbi.jpg",
+          "a": [
+            "مظبي",
+            "دجاج مظبي",
+            "مضبي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B03",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-mandi.jpg",
+          "a": [
+            "مندي",
+            "لحم مندي",
+            "أرز مندي",
+            "مضغوط"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B04",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-osban.jpg",
+          "a": [
+            "عصبان",
+            "عصبانة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B05",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-mahajeb.jpg",
+          "a": [
+            "محاجب",
+            "محجبة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B06",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-bastilla.jpg",
+          "a": [
+            "بسطيلة",
+            "بسطيله",
+            "باستيلا",
+            "بسطيلا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B08",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-harira.jpg",
+          "a": [
+            "حريرة",
+            "حريره",
+            "شوربة حريرة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B09",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-araies.jpg",
+          "a": [
+            "عرايس",
+            "عرايس لحمة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B10",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-kofta.jpg",
+          "a": [
+            "كفتة",
+            "كفته",
+            "كباب",
+            "كباب كفتة",
+            "سيخ كفتة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B11",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-shishbarak.jpg",
+          "a": [
+            "شيش برك",
+            "شيشبرك"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B12",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-qursan.jpg",
+          "a": [
+            "قرصان",
+            "قرصانة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B15",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-marqooq.jpg",
+          "a": [
+            "مرقوق"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B16",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-masoub.jpg",
+          "a": [
+            "معصوب",
+            "معصوب بالموز"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B18",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-mutabbaq.jpg",
+          "a": [
+            "مطبق",
+            "مطبّق"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B19",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-maamoul.jpg",
+          "a": [
+            "معمول",
+            "معمول بالتمر"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B20",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-basbousa.jpg",
+          "a": [
+            "بسبوسة",
+            "بسبوسه",
+            "نمورة",
+            "بسبوسا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B21",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-luqaimat.jpg",
+          "a": [
+            "لقيمات",
+            "لقمة القاضي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B22",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-balaleet.jpg",
+          "a": [
+            "بلاليط",
+            "بالاليط"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B23",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-tharid.jpg",
+          "a": [
+            "ثريد",
+            "ثريدة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B24",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-jalebi.jpg",
+          "a": [
+            "زلابية",
+            "زلابيا",
+            "جلابي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B25",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-ricepudding.jpg",
+          "a": [
+            "رز بلبن",
+            "أرز بحليب",
+            "رز بحليب",
+            "ارز بحليب"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B26",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-muhallabia.jpg",
+          "a": [
+            "مهلبية",
+            "مهلبيه",
+            "محلبية"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B27",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-halawetjibn.jpg",
+          "a": [
+            "حلاوة الجبن",
+            "حلاوة الجبنة",
+            "حلاوه الجبن"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B28",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-kleija.jpg",
+          "a": [
+            "كليجا",
+            "كليجة",
+            "كلايجا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B29",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-mashawi.jpg",
+          "a": [
+            "مشاوي",
+            "مشويات",
+            "مشاوي مشكلة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C16",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-kunafa.jpg",
+          "a": [
+            "كنافة",
+            "كنافه",
+            "كنافة نابلسية"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C21",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-baklava.jpg",
+          "a": [
+            "بقلاوة",
+            "بقلاوه",
+            "بقلاوا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C22",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-umali.jpg",
+          "a": [
+            "ام علي",
+            "أم علي",
+            "ام على"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C23",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-qatayef.jpg",
+          "a": [
+            "قطايف",
+            "قطائف"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C24",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-sambousek.jpg",
+          "a": [
+            "سمبوسة",
+            "سمبوسك",
+            "سمبوسه",
+            "سمبوسا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C25",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-fatteh.jpg",
+          "a": [
+            "فتة",
+            "فته",
+            "فتة حمص",
+            "فتة بالحمص"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C26",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-lentilsoup.jpg",
+          "a": [
+            "عدس",
+            "شوربة عدس",
+            "شوربة العدس"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C27",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-okra.jpg",
+          "a": [
+            "بامية",
+            "باميه",
+            "بامية باللحم"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C28",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-tajine.jpg",
+          "a": [
+            "طاجن",
+            "طاجين",
+            "طاجن لحم"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C29",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "n": "فواكه",
+      "e": "🍎",
+      "items": [
+        {
+          "img": "img/fruit-01.jpg",
+          "a": [
+            "توت",
+            "توت العليق",
+            "توت احمر",
+            "توت أحمر",
+            "راسبيري",
+            "عليق"
+          ],
+          "credit": "Photo by Amar on Pexels",
+          "source": "pexels-amar-41303885.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-02.jpg",
+          "a": [
+            "دوريان",
+            "دوريون"
+          ],
+          "credit": "Photo by Andromeda99 on Pexels",
+          "source": "pexels-andromeda99-18068868.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-03.jpg",
+          "a": [
+            "برتقال",
+            "برتقالة",
+            "برتقاله"
+          ],
+          "credit": "Photo by Anna Nekrashevich on Pexels",
+          "source": "pexels-anna-nekrashevich-7214901.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-04.jpg",
+          "a": [
+            "باشن فروت",
+            "فاكهة العاطفة",
+            "باشن",
+            "ماراكوجا",
+            "فاكهة الباشن"
+          ],
+          "credit": "Photo by Any Lane on Pexels",
+          "source": "pexels-any-lane-5945945.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-05.jpg",
+          "a": [
+            "كيوي"
+          ],
+          "credit": "Photo by Any Lane on Pexels",
+          "source": "pexels-any-lane-5946070.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-06.jpg",
+          "a": [
+            "بطيخ",
+            "بطيخة",
+            "جبس"
+          ],
+          "credit": "Photo by Any Lane on Pexels",
+          "source": "pexels-any-lane-5946081.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-07.jpg",
+          "a": [
+            "عنب",
+            "عناقيد"
+          ],
+          "credit": "Photo by Any Lane on Pexels",
+          "source": "pexels-any-lane-5946082.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-08.jpg",
+          "a": [
+            "فاكهة التنين",
+            "تنين",
+            "دراغون فروت",
+            "بيتايا",
+            "دراجون فروت"
+          ],
+          "credit": "Photo by Baarast Project on Pexels",
+          "source": "pexels-baarast-project-243124132-12337545.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-09.jpg",
+          "a": [
+            "رمان",
+            "رمانة"
+          ],
+          "credit": "Photo by Badulescu Badulescu on Pexels",
+          "source": "pexels-badulescu-badulescu-1138694-2171078.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-10.jpg",
+          "a": [
+            "يوسفي",
+            "برتقال",
+            "مندرين",
+            "ماندرين",
+            "كلمنتين",
+            "كليمنتين"
+          ],
+          "credit": "Photo by Chiko Sinkala on Pexels",
+          "source": "pexels-chiko-sinkala-70201719-8373706.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-11.jpg",
+          "a": [
+            "بطيخ",
+            "بطيخة"
+          ],
+          "credit": "Photo by Enginakyurt on Pexels",
+          "source": "pexels-enginakyurt-2894205.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-12.jpg",
+          "a": [
+            "شمام",
+            "قاوون",
+            "كنتالوب",
+            "بطيخ اصفر"
+          ],
+          "credit": "Photo by Enginakyurt on Pexels",
+          "source": "pexels-enginakyurt-2894285.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-13.jpg",
+          "a": [
+            "كاكا",
+            "كاكي",
+            "خرما",
+            "لوتس",
+            "فاكهة الكاكي"
+          ],
+          "credit": "Photo by F on Pexels",
+          "source": "pexels-f-2154796291-34485884.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-14.jpg",
+          "a": [
+            "تين شوكي",
+            "صبر",
+            "صبار",
+            "تين هندي"
+          ],
+          "credit": "Photo by Giovanni Bongarzone on Pexels",
+          "source": "pexels-giovanni-bongarzone-239175140-39141726.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-15.jpg",
+          "a": [
+            "مانجو",
+            "مانغا",
+            "منجا",
+            "مانجا",
+            "انبه",
+            "مانغو"
+          ],
+          "credit": "Photo by Gustavo Fring on Pexels",
+          "source": "pexels-gustavo-fring-7156058.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-17.jpg",
+          "a": [
+            "يوسفي",
+            "برتقال",
+            "مندرين",
+            "ماندرين",
+            "كلمنتين",
+            "كليمنتين"
+          ],
+          "credit": "Photo by Jayce Q on Pexels",
+          "source": "pexels-jayce-q-132128526-36590032.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-18.jpg",
+          "a": [
+            "مانجو",
+            "مانغا",
+            "منجا",
+            "مانجا",
+            "مانغو",
+            "انبه"
+          ],
+          "credit": "Photo by Julieaagaard on Pexels",
+          "source": "pexels-julieaagaard-2294471.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-19.jpg",
+          "a": [
+            "كمثرى",
+            "اجاص",
+            "إجاص",
+            "كمثري",
+            "بير",
+            "كمثره"
+          ],
+          "credit": "Photo by Kate L on Pexels",
+          "source": "pexels-kate-l-2149358429-31024470.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-20.jpg",
+          "a": [
+            "تفاح",
+            "تفاحة",
+            "تفاحه",
+            "تفاح اخضر"
+          ],
+          "credit": "Photo by Laura Lumimaa on Pexels",
+          "source": "pexels-laura-lumimaa-1119727985-27289084.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-21.jpg",
+          "a": [
+            "تين",
+            "تينة"
+          ],
+          "credit": "Photo by Lidya Kohen on Pexels",
+          "source": "pexels-lidya-kohen-250321-12488382.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-22.jpg",
+          "a": [
+            "توت ازرق",
+            "توت أزرق",
+            "بلوبيري",
+            "عنب الدب",
+            "توت"
+          ],
+          "credit": "Photo by Monstera on Pexels",
+          "source": "pexels-monstera-12716481.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-23.jpg",
+          "a": [
+            "فراولة",
+            "فراوله",
+            "فريز",
+            "فراولا"
+          ],
+          "credit": "Photo by Nietjuhart on Pexels",
+          "source": "pexels-nietjuhart-934066.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-24.jpg",
+          "a": [
+            "ليتشي",
+            "ليشي",
+            "لتشي"
+          ],
+          "credit": "Photo by Pauline Raw on Pexels",
+          "source": "pexels-pauline-raw-131148428-41133182.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-25.jpg",
+          "a": [
+            "رامبوتان",
+            "رامبوتن",
+            "رمبوتان"
+          ],
+          "credit": "Photo by Ryshy S on Pexels",
+          "source": "pexels-ryshy-s-2149956588-35539330.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-26.jpg",
+          "a": [
+            "تين",
+            "تينة"
+          ],
+          "credit": "Photo by Solodsha on Pexels",
+          "source": "pexels-solodsha-7664087.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-27.jpg",
+          "a": [
+            "كيفانو",
+            "خيار قرني",
+            "كيوانو",
+            "قثاء قرنية",
+            "ثمرة قرنية"
+          ],
+          "credit": "Photo by Tijana Drndarski on Pexels",
+          "source": "pexels-tijana-drndarski-449691-5490122.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-28.jpg",
+          "a": [
+            "اناناس",
+            "أناناس",
+            "اناناسة"
+          ],
+          "credit": "Photo by Tonywuphotography on Pexels",
+          "source": "pexels-tonywuphotography-16814703.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-29.jpg",
+          "a": [
+            "خوخ",
+            "خوخة",
+            "دراق",
+            "دراقن",
+            "دراقة"
+          ],
+          "credit": "Photo by Valentin Ivantsov on Pexels",
+          "source": "pexels-valentin-ivantsov-2154772556-34414484.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/fruit-30.jpg",
+          "a": [
+            "موز",
+            "موزة",
+            "موزه"
+          ],
+          "credit": "Photo by Yelenaodintsova on Pexels",
+          "source": "pexels-yelenaodintsova-13211456.jpg",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "n": "مركبات",
+      "e": "🚗",
+      "items": [
+        {
+          "img": "img/vehicle-00.jpg",
+          "a": [
+            "رافعة شوكية",
+            "رافعه شوكيه",
+            "فورك ليفت",
+            "رافعة",
+            "فوركلفت"
+          ],
+          "credit": "Photo by Acecranesindia on Pexels",
+          "source": "pexels-acecranesindia-29491416.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-01.jpg",
+          "a": [
+            "جرافة",
+            "جرافه",
+            "حفارة",
+            "لودر",
+            "شيول",
+            "جي سي بي",
+            "تركس",
+            "بوكلين"
+          ],
+          "credit": "Photo by Ahmed Al Hilali on Pexels",
+          "source": "pexels-ahmed-al-hilali-84876-15495394.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-02.jpg",
+          "a": [
+            "ترام",
+            "ترامواي",
+            "قطار كهربائي",
+            "ترام كهربائي"
+          ],
+          "credit": "Photo by Alek on Pexels",
+          "source": "pexels-alek-7065563.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-04.jpg",
+          "a": [
+            "فان",
+            "شاحنة صغيرة",
+            "ميني باص",
+            "فان نقل",
+            "سيارة نقل",
+            "فانات"
+          ],
+          "credit": "Photo by Bernard Foss on Pexels",
+          "source": "pexels-bernard-foss-3049419-4620555.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-05.jpg",
+          "a": [
+            "باص لندن",
+            "باص بطابقين",
+            "باص",
+            "حافلة",
+            "اوتوبيس",
+            "باص احمر",
+            "حافلة بطابقين"
+          ],
+          "credit": "Photo by Bertellifotografia on Pexels",
+          "source": "pexels-bertellifotografia-28809206.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-06.jpg",
+          "a": [
+            "شاحنة",
+            "قلاب",
+            "شاحنة قلابة",
+            "تريلا",
+            "لوري",
+            "سيارة قلاب"
+          ],
+          "credit": "Photo by Celalkeser on Pexels",
+          "source": "pexels-celalkeser-36506004.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-07.jpg",
+          "a": [
+            "تاكسي",
+            "سيارة اجرة",
+            "سيارة أجرة",
+            "اجرة",
+            "تكسي"
+          ],
+          "credit": "Photo by Daka on Pexels",
+          "source": "pexels-daka-12471747.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-08.jpg",
+          "a": [
+            "بلدوزر",
+            "جرافة",
+            "تركس",
+            "جرارة"
+          ],
+          "credit": "Photo by Dapur Melodi on Pexels",
+          "source": "pexels-dapur-melodi-192125-1009926 (1).jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-10.jpg",
+          "a": [
+            "سكوتر",
+            "دراجة نارية",
+            "دراجة",
+            "موتور",
+            "دباب",
+            "فيسبا",
+            "موتوسيكل"
+          ],
+          "credit": "Photo by Gorkemography on Pexels",
+          "source": "pexels-gorkemography-1013671176-36675160.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-11.jpg",
+          "a": [
+            "طائرة",
+            "طيارة",
+            "طائره",
+            "طياره",
+            "طائرة ركاب",
+            "جت"
+          ],
+          "credit": "Photo by Juan Hernandez on Pexels",
+          "source": "pexels-juan-hernandez-433338469-16161497.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-12.jpg",
+          "a": [
+            "كرافان",
+            "كارافان",
+            "بيت متنقل",
+            "منزل متنقل",
+            "كرفان",
+            "سيارة تخييم"
+          ],
+          "credit": "Photo by Kampus on Pexels",
+          "source": "pexels-kampus-7967392.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-13.jpg",
+          "a": [
+            "جريدر",
+            "كريدر",
+            "ممهدة",
+            "مسوية"
+          ],
+          "credit": "Photo by Mehmetakifarts on Pexels",
+          "source": "pexels-mehmetakifarts-18812422.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-14.jpg",
+          "a": [
+            "دراجة نارية",
+            "موتور",
+            "موتوسيكل",
+            "دراجة",
+            "هارلي",
+            "دباب"
+          ],
+          "credit": "Photo by Noelace on Pexels",
+          "source": "pexels-noelace-16108566.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-15.jpg",
+          "a": [
+            "عربة غولف",
+            "عربات غولف",
+            "سيارة غولف",
+            "سيارات غولف",
+            "كارت غولف",
+            "جولف",
+            "غولف"
+          ],
+          "credit": "Photo by Pixabay on Pexels",
+          "source": "pexels-pixabay-274108.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-16.jpg",
+          "a": [
+            "شاحنة",
+            "تريلا",
+            "لوري",
+            "كاميون",
+            "شاحنة نقل",
+            "نقل",
+            "قاطرة"
+          ],
+          "credit": "Photo by R9media on Pexels",
+          "source": "pexels-r9media-41158058.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-17.jpg",
+          "a": [
+            "حفارة",
+            "حفار",
+            "مجرفة",
+            "اكسكفاتور",
+            "بوكلين",
+            "بوكلاين"
+          ],
+          "credit": "Photo by Rezwan on Pexels",
+          "source": "pexels-rezwan-1078884.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-18.jpg",
+          "a": [
+            "مدحلة",
+            "مدحله",
+            "رولو",
+            "رولر",
+            "مسطحة"
+          ],
+          "credit": "Photo by Robertkso on Pexels",
+          "source": "pexels-robertkso-12274274.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-19.jpg",
+          "a": [
+            "قلاب",
+            "شاحنة قلابة",
+            "دمبر",
+            "شاحنة",
+            "قلابة",
+            "سيارة قلاب"
+          ],
+          "credit": "Photo by Robertkso on Pexels",
+          "source": "pexels-robertkso-14484399.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-21.jpg",
+          "a": [
+            "رافعة",
+            "رافعة سلة",
+            "رافعة بشرية",
+            "رافعه"
+          ],
+          "credit": "Photo by Theshuttervision on Pexels",
+          "source": "pexels-theshuttervision-9690057.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-22.jpg",
+          "a": [
+            "رافعة",
+            "كرين",
+            "رافعة برجية",
+            "ونش",
+            "رافعة بناء",
+            "رافعه"
+          ],
+          "credit": "Photo by Vadym Alyekseyenko on Pexels",
+          "source": "pexels-vadym-alyekseyenko-137433856-38520017.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-23.jpg",
+          "a": [
+            "باص",
+            "حافلة",
+            "اوتوبيس",
+            "باص ياباني",
+            "باص ركاب",
+            "حافله"
+          ],
+          "credit": "Photo by Vinnyanugraha on Pexels",
+          "source": "pexels-vinnyanugraha-33326934.jpg",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/vehicle-24.jpg",
+          "a": [
+            "باص مدرسي",
+            "باص مدرسة",
+            "حافلة مدرسية",
+            "باص",
+            "حافلة",
+            "اوتوبيس"
+          ],
+          "credit": "Photo by Vitaliy Haiduk on Pexels",
+          "source": "pexels-vitaliy-haiduk-326720599-19760978.jpg",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "n": "لوحات مرورية",
+      "e": "🚸",
+      "items": [
+        {
+          "img": "img/sign-stop.jpg",
+          "a": [
+            "قف",
+            "ستوب",
+            "إشارة قف",
+            "stop",
+            "قف قف",
+            "علامة قف"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S0",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-yield.jpg",
+          "a": [
+            "إعطاء أولوية",
+            "اعطاء الاولوية",
+            "أعط الأولوية",
+            "أفسح الطريق",
+            "أولوية",
+            "إفساح الطريق",
+            "أعطِ الأولوية"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S1",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-noentry.jpg",
+          "a": [
+            "ممنوع المرور",
+            "ممنوع الدخول",
+            "ممنوع دخول",
+            "طريق ممنوع",
+            "اتجاه ممنوع",
+            "ممنوع الدخول للسيارات"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S2",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-nocars.jpg",
+          "a": [
+            "ممنوع السيارات",
+            "ممنوع مرور السيارات",
+            "ممنوع المركبات",
+            "ممنوع السيارة",
+            "السيارات ممنوعة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S3",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-noovertake.jpg",
+          "a": [
+            "ممنوع التجاوز",
+            "ممنوع التخطي",
+            "التجاوز ممنوع",
+            "ممنوع السبق"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S5",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-speed80.jpg",
+          "a": [
+            "سرعة 80",
+            "السرعة القصوى 80",
+            "ثمانين",
+            "80",
+            "حد السرعة 80",
+            "سرعة قصوى 80",
+            "السرعة القصوى",
+            "سرعة قصوى",
+            "حد السرعة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S6",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-nostop.jpg",
+          "a": [
+            "ممنوع الوقوف",
+            "ممنوع الانتظار",
+            "ممنوع التوقف",
+            "ممنوع الوقوف والانتظار",
+            "منع الوقوف"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S7",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-nobike.jpg",
+          "a": [
+            "ممنوع الدراجات",
+            "ممنوع مرور الدراجات",
+            "ممنوع الدراجات الهوائية",
+            "ممنوع الدراجة",
+            "ممنوع دراجات"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S9",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-children.jpg",
+          "a": [
+            "أطفال",
+            "مدرسة",
+            "منطقة مدرسة",
+            "عبور أطفال",
+            "احذر الأطفال",
+            "منطقة أطفال",
+            "أطفال يعبرون"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S17",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-trafficlight.jpg",
+          "a": [
+            "إشارة ضوئية",
+            "اشارة مرور",
+            "اشارة ضوئية",
+            "إشارة",
+            "اشارة",
+            "إشارة مرور",
+            "اشارات المرور",
+            "إشارات المرور",
+            "أضواء المرور",
+            "الإشارة الضوئية",
+            "سيمافور"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S18",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-roadwork.jpg",
+          "a": [
+            "أعمال طريق",
+            "اعمال طريق",
+            "أعمال على الطريق",
+            "ورشة",
+            "صيانة طريق",
+            "أعمال طرق",
+            "أعمال الطريق",
+            "ورشة طريق",
+            "عمال طريق"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S19",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-nopedestrian.jpg",
+          "a": [
+            "ممنوع المشاة",
+            "ممنوع عبور المشاة",
+            "ممنوع مرور المشاة",
+            "ممنوع مشاة",
+            "المشاة ممنوعون",
+            "ممنوع المشي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S29",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-crossing.jpg",
+          "a": [
+            "ممر مشاة",
+            "عبور مشاة",
+            "عبور المشاة",
+            "معبر مشاة",
+            "خط مشاة",
+            "ممر المشاة",
+            "معبر المشاة",
+            "عبور مشاه"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S40",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-hospital.jpg",
+          "a": [
+            "مستشفى",
+            "مشفى",
+            "اسعاف",
+            "مستوصف",
+            "عيادة",
+            "مركز طبي",
+            "طوارئ",
+            "إسعاف",
+            "صليب أحمر",
+            "الهلال الأحمر",
+            "مستشفيات"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S42",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-airport.jpg",
+          "a": [
+            "مطار",
+            "مطار الطائرات",
+            "المطار",
+            "طائرة",
+            "مطارات",
+            "اتجاه المطار"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S43",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-fuel.jpg",
+          "a": [
+            "محطة وقود",
+            "محطة بنزين",
+            "بنزينة",
+            "محطة محروقات",
+            "وقود",
+            "بنزين",
+            "مضخة وقود",
+            "محطة الوقود",
+            "محطة بترول",
+            "بترول"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S44",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-restaurant.jpg",
+          "a": [
+            "مطعم",
+            "المطعم",
+            "مطاعم",
+            "أكل",
+            "مطعم طعام",
+            "مكان طعام",
+            "أكلات"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S45",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-hotel.jpg",
+          "a": [
+            "فندق",
+            "هوتيل",
+            "نزل",
+            "الفندق",
+            "فنادق",
+            "هوتل",
+            "فندق فخم",
+            "فندق سياحي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S46",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-parking.jpg",
+          "a": [
+            "موقف سيارات",
+            "موقف",
+            "باركنغ",
+            "مواقف",
+            "موقف سيارة",
+            "كراج",
+            "مواقف سيارات",
+            "بارك",
+            "باركينج",
+            "باركينغ"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S47",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-info.jpg",
+          "a": [
+            "معلومات",
+            "معلومات سياحية",
+            "استعلامات",
+            "مركز معلومات",
+            "علامة معلومات",
+            "حرف آي",
+            "انفو",
+            "معلومه"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S48",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sign-exit.jpg",
+          "a": [
+            "مخرج",
+            "خروج",
+            "إكزيت",
+            "مخرج الطريق",
+            "مخرج طوارئ",
+            "اكزيت",
+            "exit",
+            "المخرج",
+            "مخرج الطوارئ"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S49",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "n": "معالم",
+      "e": "🗼",
+      "items": [
+        {
+          "img": "img/land-sydneyopera.jpg",
+          "a": [
+            "دار أوبرا سيدني",
+            "أوبرا سيدني",
+            "سيدني أوبرا",
+            "دار الأوبرا",
+            "أوبرا هاوس",
+            "دار الاوبرا",
+            "مسرح سيدني",
+            "دار اوبرا سيدني"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L1",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-kaaba.jpg",
+          "a": [
+            "الكعبة",
+            "كعبة",
+            "الكعبة المشرفة",
+            "كعبه",
+            "بيت الله الحرام",
+            "بيت الله",
+            "الكعبه المشرفه"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L2",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-bigben.jpg",
+          "a": [
+            "بيغ بن",
+            "بيج بن",
+            "بج بن",
+            "برج بيغ بن",
+            "ساعة بيغ بن",
+            "ساعة لندن",
+            "برج الساعة",
+            "بيغ بين"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L3",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-liberty.jpg",
+          "a": [
+            "تمثال الحرية",
+            "تمثال الحريه",
+            "الحرية",
+            "تمثال الحرية نيويورك",
+            "تمثال نيويورك",
+            "الحريه"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L4",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-tajmahal.jpg",
+          "a": [
+            "تاج محل",
+            "تاج محال",
+            "تاج محل الهند",
+            "تاج",
+            "تاجمحل"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L5",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-greatwall.jpg",
+          "a": [
+            "سور الصين العظيم",
+            "سور الصين",
+            "سور الصين الأعظم",
+            "سور"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L6",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-colosseum.jpg",
+          "a": [
+            "الكولوسيوم",
+            "كولوسيوم",
+            "الكولوسيم",
+            "كولوسيم",
+            "مدرج روما",
+            "كولوسيوم روما",
+            "الكولسيوم"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L7",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-eiffel.jpg",
+          "a": [
+            "برج إيفل",
+            "برج ايفل",
+            "برج إيفيل",
+            "إيفل",
+            "ايفل",
+            "برج باريس",
+            "برج ايفيل",
+            "برج إفيل"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L8",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-pyramids.jpg",
+          "a": [
+            "الأهرامات",
+            "اهرامات",
+            "الاهرامات",
+            "اهرام",
+            "هرم",
+            "أهرامات الجيزة",
+            "الأهرام",
+            "اهرامات مصر",
+            "أهرامات"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L9",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-petra.jpg",
+          "a": [
+            "البتراء",
+            "بتراء",
+            "الخزنة",
+            "خزنة فرعون",
+            "مدينة البتراء",
+            "الخزنه"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L10",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-hagia.jpg",
+          "a": [
+            "آيا صوفيا",
+            "ايا صوفيا",
+            "مسجد آيا صوفيا",
+            "آية صوفيا",
+            "اية صوفيا",
+            "مسجد ايا صوفيا",
+            "آيا صوفيه"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L11",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-goldengate.jpg",
+          "a": [
+            "جسر البوابة الذهبية",
+            "البوابة الذهبية",
+            "جسر غولدن غيت",
+            "غولدن غيت",
+            "جولدن جيت",
+            "جسر سان فرانسيسكو",
+            "جسر الغولدن غيت",
+            "قولدن قيت"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L15",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-burjkhalifa.jpg",
+          "a": [
+            "برج خليفة",
+            "خليفة",
+            "برج دبي",
+            "برج خليفه",
+            "برج خلبفة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L19",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-zayed.jpg",
+          "a": [
+            "جامع الشيخ زايد",
+            "مسجد الشيخ زايد",
+            "الشيخ زايد",
+            "جامع زايد",
+            "مسجد زايد",
+            "جامع الشيخ زايد الكبير",
+            "مسجد الشيخ زايد الكبير",
+            "جامع زايد الكبير"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L20",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-christ.jpg",
+          "a": [
+            "تمثال المسيح الفادي",
+            "المسيح الفادي",
+            "تمثال المسيح",
+            "تمثال المسيح ريو",
+            "تمثال المسيح البرازيل",
+            "المسيح",
+            "تمثال ريو دي جانيرو",
+            "تمثال يسوع"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L25",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-niagara.jpg",
+          "a": [
+            "شلالات نياغارا",
+            "نياغارا",
+            "شلالات نايغارا",
+            "نياجرا",
+            "شلال نياغارا",
+            "شلالات نياجرا",
+            "نايجرا",
+            "نايغارا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L28",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-pisa.jpg",
+          "a": [
+            "برج بيزا المائل",
+            "برج بيزا",
+            "بيزا",
+            "برج بيزة",
+            "برج بيزه",
+            "البرج المائل"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L29",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-burjalarab.jpg",
+          "a": [
+            "برج العرب",
+            "برج العرب دبي",
+            "فندق برج العرب",
+            "برج الشراع",
+            "البرج الشراعي",
+            "فندق الشراع"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L39",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-hollywood.jpg",
+          "a": [
+            "هوليوود",
+            "لافتة هوليوود",
+            "هوليوود ساين",
+            "هوليود",
+            "لافتة هوليود",
+            "علامة هوليوود",
+            "شعار هوليوود"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L43",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/land-towerbridge.jpg",
+          "a": [
+            "جسر البرج",
+            "تاور بريدج",
+            "جسر تاور",
+            "جسر لندن",
+            "تاور بردج",
+            "جسر برج لندن",
+            "جسر تاور بريدج",
+            "جسر التايمز"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L44",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "n": "اختراعات",
+      "e": "💡",
+      "items": [
+        {
+          "img": "img/inv-wheel.jpg",
+          "a": [
+            "عجلة",
+            "العجلة",
+            "دولاب",
+            "دولاب خشبي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I0",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-fire.jpg",
+          "a": [
+            "نار",
+            "النار",
+            "اشتعال",
+            "لهب",
+            "حريق"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I1",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-writing.jpg",
+          "a": [
+            "كتابة",
+            "الكتابة",
+            "لوح طيني",
+            "لوح مسماري",
+            "الكتابة المسمارية",
+            "لوح كتابة",
+            "الألواح الطينية"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I2",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-printing.jpg",
+          "a": [
+            "طباعة",
+            "الطباعة",
+            "مطبعة",
+            "آلة الطباعة",
+            "جوتنبرغ",
+            "مطبعة جوتنبرغ",
+            "المطبعة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I3",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-microscope.jpg",
+          "a": [
+            "مجهر",
+            "المجهر",
+            "ميكروسكوب",
+            "المجهر الضوئي",
+            "الميكروسكوب"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I4",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-telescope.jpg",
+          "a": [
+            "تلسكوب",
+            "التلسكوب",
+            "مقراب",
+            "تلسكوب فلكي",
+            "منظار",
+            "تيليسكوب"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I5",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-steam.jpg",
+          "a": [
+            "محرك بخاري",
+            "المحرك البخاري",
+            "آلة بخارية",
+            "محرك البخار",
+            "آلة البخار",
+            "ماكينة بخار"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I6",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-telephone.jpg",
+          "a": [
+            "هاتف",
+            "الهاتف",
+            "تلفون",
+            "تليفون",
+            "هاتف قديم",
+            "هاتف ارضي",
+            "هاتف أرضي",
+            "تلفون قديم"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I7",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-bulb.jpg",
+          "a": [
+            "مصباح",
+            "لمبة",
+            "مصباح كهربائي",
+            "لمبه",
+            "المصباح الكهربائي",
+            "لمبة كهربائية",
+            "المصباح",
+            "لمبة اديسون",
+            "مصباح إديسون"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I8",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-car.jpg",
+          "a": [
+            "سيارة",
+            "سيارة قديمة",
+            "السيارة",
+            "سيارة كلاسيكية",
+            "سيارة بنز",
+            "أول سيارة",
+            "عربة",
+            "سيارة فورد"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I9",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-airplane.jpg",
+          "a": [
+            "طائرة",
+            "طيارة",
+            "طائرة الأخوين رايت",
+            "طائرة قديمة",
+            "الطائرة",
+            "الطائرة الأولى",
+            "طائرة رايت"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I10",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-radio.jpg",
+          "a": [
+            "راديو",
+            "الراديو",
+            "مذياع",
+            "المذياع",
+            "جهاز راديو",
+            "راديو قديم"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I11",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-tv.jpg",
+          "a": [
+            "تلفزيون",
+            "تلفاز",
+            "تلفزيون قديم",
+            "التلفاز",
+            "التلفزيون",
+            "تلفاز قديم"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I13",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-computer.jpg",
+          "a": [
+            "حاسوب",
+            "كمبيوتر",
+            "الحاسوب",
+            "حاسوب قديم",
+            "كمبيوتر قديم",
+            "إنياك",
+            "الكمبيوتر",
+            "أول حاسوب"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I14",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-transistor.jpg",
+          "a": [
+            "ترانزستور",
+            "الترانزستور",
+            "ترانزيستور",
+            "ترنزستور"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I15",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-nuclear.jpg",
+          "a": [
+            "طاقة نووية",
+            "الطاقة النووية",
+            "نووي",
+            "نووية",
+            "إشعاع",
+            "اشعاع نووي",
+            "إشعاع نووي",
+            "خطر نووي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I16",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-satellite.jpg",
+          "a": [
+            "قمر صناعي",
+            "الأقمار الصناعية",
+            "قمر اصطناعي",
+            "سبوتنيك",
+            "الأقمار الاصطناعية",
+            "قمر"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I18",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-internet.jpg",
+          "a": [
+            "إنترنت",
+            "الإنترنت",
+            "انترنت",
+            "شبكة",
+            "الشبكة العنكبوتية",
+            "شبكة عالمية",
+            "الشبكة",
+            "الانترنت",
+            "الويب",
+            "شبكة الانترنت"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I19",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-laser.jpg",
+          "a": [
+            "ليزر",
+            "الليزر",
+            "شعاع ليزر",
+            "أشعة الليزر",
+            "اشعة ليزر"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I20",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-dna.jpg",
+          "a": [
+            "حمض نووي",
+            "الحمض النووي",
+            "دي إن إيه",
+            "dna",
+            "الدنا",
+            "جينات",
+            "الشفرة الوراثية",
+            "دي ان ايه",
+            "الجينوم",
+            "دنا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I21",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-fiber.jpg",
+          "a": [
+            "ألياف بصرية",
+            "الياف بصرية",
+            "الألياف البصرية",
+            "كابل ألياف",
+            "ألياف ضوئية",
+            "ليف بصري",
+            "فايبر",
+            "الياف ضوئية"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I24",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-atm.jpg",
+          "a": [
+            "صراف آلي",
+            "الصراف الآلي",
+            "جهاز الصراف",
+            "ماكينة صراف",
+            "اي تي ام",
+            "atm",
+            "ماكينة سحب",
+            "صراف",
+            "الصراف",
+            "صراف الي",
+            "ماكينة الصراف"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I26",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-cpu.jpg",
+          "a": [
+            "معالج",
+            "المعالج",
+            "شريحة",
+            "رقاقة",
+            "سي بي يو",
+            "cpu",
+            "وحدة المعالجة المركزية",
+            "معالج الكمبيوتر",
+            "شريحة إلكترونية",
+            "دائرة متكاملة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I27",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-pen.jpg",
+          "a": [
+            "قلم جاف",
+            "القلم الجاف",
+            "قلم",
+            "قلم حبر",
+            "بيرو",
+            "القلم",
+            "قلم حبر جاف"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I28",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-microwave.jpg",
+          "a": [
+            "ميكروويف",
+            "فرن ميكروويف",
+            "الميكروويف",
+            "مايكروويف",
+            "فرن الميكروويف",
+            "ميكرويف",
+            "مايكرويف",
+            "فرن مايكروويف"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I29",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-battery.jpg",
+          "a": [
+            "بطارية",
+            "البطارية",
+            "بطارية قابلة للشحن",
+            "باطارية",
+            "بطاريه",
+            "بطارية الشحن"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I31",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-smartphone.jpg",
+          "a": [
+            "هاتف ذكي",
+            "الهاتف الذكي",
+            "سمارت فون",
+            "جوال",
+            "موبايل",
+            "آيفون",
+            "ايفون",
+            "هاتف محمول",
+            "تلفون ذكي",
+            "هاتف جوال",
+            "الجوال",
+            "تلفون محمول"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I32",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-mri.jpg",
+          "a": [
+            "رنين مغناطيسي",
+            "جهاز الرنين المغناطيسي",
+            "التصوير بالرنين المغناطيسي",
+            "ام ار اي",
+            "mri",
+            "جهاز أشعة",
+            "أشعة",
+            "الرنين المغناطيسي",
+            "جهاز التصوير",
+            "رنين",
+            "جهاز الاشعة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I33",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-surgicalrobot.jpg",
+          "a": [
+            "روبوت جراحي",
+            "الروبوت الجراحي",
+            "روبوت",
+            "جراحة روبوتية",
+            "دافنشي",
+            "روبوت طبي",
+            "الروبوت",
+            "جراحة بالروبوت"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I34",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-printer3d.jpg",
+          "a": [
+            "طابعة ثلاثية الأبعاد",
+            "الطابعة ثلاثية الأبعاد",
+            "طابعة 3d",
+            "طابعة ثلاثية",
+            "طابعة ثري دي",
+            "طابعة",
+            "طابعة ثلاثية الابعاد",
+            "طباعة ثلاثية الأبعاد",
+            "طابعة 3 دي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I36",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-vaccine.jpg",
+          "a": [
+            "لقاح",
+            "اللقاحات",
+            "اللقاح",
+            "مطعوم",
+            "تطعيم",
+            "لقاح حديث",
+            "مصل",
+            "حقنة لقاح",
+            "لقاح كورونا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I37",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-solar.jpg",
+          "a": [
+            "طاقة شمسية",
+            "الطاقة الشمسية",
+            "لوح شمسي",
+            "ألواح شمسية",
+            "خلايا شمسية",
+            "الواح شمسية",
+            "لوحة شمسية",
+            "ألواح الطاقة الشمسية",
+            "الواح الطاقة",
+            "لوح طاقة شمسية"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I38",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-ai.jpg",
+          "a": [
+            "ذكاء اصطناعي",
+            "الذكاء الاصطناعي",
+            "ذكاء صناعي",
+            "ai",
+            "دماغ",
+            "عقل إلكتروني",
+            "الدماغ",
+            "عقل",
+            "الذكاء"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I39",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-selfdriving.jpg",
+          "a": [
+            "سيارة ذاتية القيادة",
+            "السيارات ذاتية القيادة",
+            "سيارة ذكية",
+            "سيارة بدون سائق",
+            "سيارة ذاتية",
+            "سيارة آلية القيادة",
+            "سيارة تسلا",
+            "سيارة ذاتية القياده",
+            "سيارة اوتوماتيك",
+            "السيارة الذكية"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I41",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/inv-vr.jpg",
+          "a": [
+            "واقع افتراضي",
+            "الواقع الافتراضي",
+            "نظارة واقع افتراضي",
+            "نظارة في آر",
+            "vr",
+            "نظارة افتراضية",
+            "نظارة الواقع الافتراضي",
+            "نظارة ثلاثية الأبعاد",
+            "نظارة في ار",
+            "نظارات الواقع الافتراضي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:I43",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "n": "آلات موسيقية",
+      "e": "🎸",
+      "items": [
+        {
+          "img": "img/mus-oud.jpg",
+          "a": [
+            "عود",
+            "العود",
+            "عود عربي",
+            "آلة العود",
+            "العود العربي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M0",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-violin.jpg",
+          "a": [
+            "كمان",
+            "الكمان",
+            "كمنجة",
+            "كمنجه",
+            "فيولين",
+            "violin",
+            "كمنجا",
+            "الكمنجة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M1",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-piano.jpg",
+          "a": [
+            "بيانو",
+            "البيانو",
+            "بيانو كبير",
+            "آلة البيانو",
+            "بيانو ملكي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M2",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-guitar.jpg",
+          "a": [
+            "جيتار",
+            "غيتار",
+            "قيثار",
+            "جيتار صوتي",
+            "جيتار أكوستيك",
+            "الجيتار",
+            "الغيتار",
+            "غيتار صوتي",
+            "جيتار كلاسيكي",
+            "قيثارة اسبانية"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M3",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-flute.jpg",
+          "a": [
+            "فلوت",
+            "الفلوت",
+            "ناي فضي",
+            "مزمار فضي",
+            "فلوت فضي",
+            "الفلوت العرضي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M5",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-qanun.jpg",
+          "a": [
+            "قانون",
+            "القانون",
+            "قانون عربي",
+            "آلة القانون",
+            "القانون العربي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M6",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-drums.jpg",
+          "a": [
+            "طبول",
+            "طبل",
+            "درامز",
+            "مجموعة طبول",
+            "الطبول",
+            "طقم طبول",
+            "باتري",
+            "طقم الدرامز",
+            "طبول الجاز"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M7",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-harp.jpg",
+          "a": [
+            "قيثارة",
+            "القيثارة",
+            "هارب",
+            "القيثاره",
+            "قيثاره",
+            "الهارب",
+            "قيثارة ذهبية",
+            "آلة الهارب"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M8",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-trumpet.jpg",
+          "a": [
+            "بوق",
+            "البوق",
+            "ترمبيت",
+            "ترومبيت",
+            "trumpet",
+            "البوق الذهبي",
+            "ترمبت"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M9",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-accordion.jpg",
+          "a": [
+            "أكورديون",
+            "اكورديون",
+            "الأكورديون",
+            "أكورديان",
+            "أوكورديون",
+            "الاكورديون",
+            "أكورديون روسي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M12",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-tabla.jpg",
+          "a": [
+            "طبلة",
+            "طبلة هندية",
+            "تابلا",
+            "طبلتان",
+            "طبلة التابلا",
+            "الطبلة",
+            "طبول هندية",
+            "طبل هندي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M14",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-harmonica.jpg",
+          "a": [
+            "هارمونيكا",
+            "الهارمونيكا",
+            "ماوث اورغن",
+            "مزمار الفم",
+            "هارمونيكا فم",
+            "الهرمونيكا",
+            "هارمنيكا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M15",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-xylophone.jpg",
+          "a": [
+            "إكسيليفون",
+            "اكسيليفون",
+            "زيلوفون",
+            "زايلوفون",
+            "إكسيلوفون",
+            "غلوكنشبيل",
+            "اكسلفون",
+            "اكسيلفون",
+            "الاكسيليفون"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M16",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-electricguitar.jpg",
+          "a": [
+            "جيتار كهربائي",
+            "غيتار كهربائي",
+            "الجيتار الكهربائي",
+            "جيتار كهربا",
+            "جيتار إلكتروني",
+            "الغيتار الكهربائي",
+            "جيتار كهرباء",
+            "قيثار كهربائي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M18",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-nay.jpg",
+          "a": [
+            "ناي",
+            "الناي",
+            "نايات",
+            "ناي خشبي",
+            "القصبة",
+            "ناي عربي",
+            "آلة الناي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M20",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-saxophone.jpg",
+          "a": [
+            "ساكسفون",
+            "الساكسفون",
+            "ساكسوفون",
+            "ساكس",
+            "ساكسفون ألتو",
+            "سكسفون",
+            "سكسوفون",
+            "الساكسوفون"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M23",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-cymbals.jpg",
+          "a": [
+            "صاجات",
+            "صنج",
+            "صنوج",
+            "سنجات",
+            "الصاجات",
+            "صنجات",
+            "سنج",
+            "صنجة",
+            "سنجة",
+            "صنج نحاسي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M34",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-triangle.jpg",
+          "a": [
+            "مثلث",
+            "المثلث",
+            "مثلث موسيقي",
+            "ترايانغل",
+            "مثلث معدني",
+            "آلة المثلث",
+            "المثلث الموسيقي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M35",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-daf.jpg",
+          "a": [
+            "دف",
+            "الدف",
+            "طار",
+            "دفوف",
+            "دف عربي",
+            "طبل يدوي",
+            "الطار",
+            "آلة الدف",
+            "دف يدوي"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M40",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/mus-maracas.jpg",
+          "a": [
+            "ماراكاس",
+            "الماراكاس",
+            "مراكس",
+            "شخاشيخ",
+            "ماراكا",
+            "ماراكس",
+            "خشخيشة",
+            "خشخاشات",
+            "الشخاشيخ",
+            "ماركاس"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:M45",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "n": "مهن",
+      "e": "👷",
+      "items": [
+        {
+          "img": "img/job-mechanic.jpg",
+          "a": [
+            "ميكانيكي",
+            "ميكانيك",
+            "فني سيارات",
+            "مصلح سيارات",
+            "ميكانيكي سيارات",
+            "فني ميكانيكا",
+            "عامل ميكانيك",
+            "مصلح",
+            "ميكانيكي السيارات"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer0",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/job-painter.jpg",
+          "a": [
+            "رسام",
+            "فنان",
+            "فنان تشكيلي",
+            "رسامة",
+            "رسام لوحات",
+            "فنانة",
+            "رسام تشكيلي",
+            "الرسام",
+            "فنان رسام"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer1",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/job-pilot.jpg",
+          "a": [
+            "طيار",
+            "قبطان طائرة",
+            "كابتن طيار",
+            "الطيار",
+            "كابتن",
+            "قائد طائرة",
+            "طيارة",
+            "كابتن الطائرة"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer2",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/job-carpenter.jpg",
+          "a": [
+            "نجار",
+            "نجارة",
+            "النجار",
+            "نجّار",
+            "عامل نجارة",
+            "نجار خشب",
+            "نجّارة",
+            "نجار أثاث"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer4",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/job-judge.jpg",
+          "a": [
+            "قاضي",
+            "القاضي",
+            "قاضٍ",
+            "حاكم",
+            "محكمة",
+            "قاضية",
+            "قاضي محكمة",
+            "المحكمة",
+            "قاضى"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer5",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/job-electrician.jpg",
+          "a": [
+            "كهربائي",
+            "فني كهرباء",
+            "مهندس كهرباء",
+            "عامل كهرباء",
+            "مهندس",
+            "عامل أبراج",
+            "فني أبراج",
+            "كهربجي",
+            "الكهربائي",
+            "فني كهربائي",
+            "مهندس كهربائي",
+            "عامل ابراج كهرباء"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer6",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/job-accountant.jpg",
+          "a": [
+            "محاسب",
+            "محاسبة",
+            "المحاسب",
+            "محاسب مالي",
+            "محاسبه",
+            "محاسبات",
+            "مدقق حسابات",
+            "المحاسبة"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer8",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/job-astronaut.jpg",
+          "a": [
+            "رائد فضاء",
+            "رائد الفضاء",
+            "رجل فضاء",
+            "رواد الفضاء",
+            "أسترونوت",
+            "رائد فضائي",
+            "astronaut",
+            "فضائي",
+            "رائد فضاء ناسا"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer9",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/job-doctor.jpg",
+          "a": [
+            "طبيب",
+            "طبيبة",
+            "دكتور",
+            "دكتورة",
+            "الطبيب",
+            "الطبيبة",
+            "دكتور طب",
+            "طبيب عام",
+            "الدكتورة",
+            "الدكتور"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer10",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/job-painterwalls.jpg",
+          "a": [
+            "دهان",
+            "نقاش",
+            "صباغ",
+            "دهّان",
+            "نقّاش",
+            "دهان جدران",
+            "عامل دهان",
+            "مبيّض",
+            "مبيض",
+            "دهان حيطان",
+            "نقاش جدران",
+            "صباغ جدران"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer11",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/job-driver.jpg",
+          "a": [
+            "سائق",
+            "سواق",
+            "سائق شاحنة",
+            "السائق",
+            "سائق سيارة",
+            "سائق فان",
+            "سايق",
+            "سائق باص",
+            "سائق نقل",
+            "سائق سيارة نقل"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer12",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/job-teacher.jpg",
+          "a": [
+            "معلم",
+            "مدرس",
+            "المعلم",
+            "معلمة",
+            "مدرّس",
+            "استاذ",
+            "أستاذ",
+            "المعلمة",
+            "مدرس مدرسة",
+            "أستاذ مدرسة"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:carrer13",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "n": "رياضات",
+      "e": "🏅",
+      "items": [
+        {
+          "img": "img/sport-polo.jpg",
+          "a": [
+            "بولو",
+            "لعبة البولو",
+            "بولو الخيل",
+            "فروسية",
+            "الفروسية",
+            "ركوب الخيل",
+            "خيل",
+            "الخيل",
+            "سباق خيل",
+            "رياضة الخيل"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports0",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-boxing.jpg",
+          "a": [
+            "ملاكمة",
+            "بوكسينغ",
+            "بوكس",
+            "الملاكمة",
+            "ملاكم",
+            "بوكسنج",
+            "ملاكمه"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports1",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-fencing.jpg",
+          "a": [
+            "مبارزة",
+            "سلاح الشيش",
+            "شيش",
+            "مبارزة بالسيف",
+            "سيف",
+            "المبارزة",
+            "سلاح",
+            "مبارز",
+            "مبارزة السيف"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports2",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-wrestling.jpg",
+          "a": [
+            "مصارعة",
+            "المصارعة",
+            "مصارعة حرة",
+            "مصارعة رومانية",
+            "مصارع",
+            "مصارعه",
+            "مصارعة اولمبية"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports4",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-swimming.jpg",
+          "a": [
+            "سباحة",
+            "السباحة",
+            "سباح",
+            "سباحة حرة",
+            "سباحة الحرة",
+            "سباحه",
+            "سباحة أولمبية"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports5",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-climbing.jpg",
+          "a": [
+            "تسلق",
+            "تسلق صخري",
+            "تسلق الجبال",
+            "تسلق الصخور",
+            "التسلق",
+            "تسلق الجدران",
+            "جدار تسلق",
+            "تسلق جدران",
+            "تسلق رياضي"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports6",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-taekwondo.jpg",
+          "a": [
+            "تايكوندو",
+            "التايكوندو",
+            "تايكواندو",
+            "تيكواندو",
+            "فنون قتالية",
+            "تايكوندو كوري",
+            "التايكواندو",
+            "الكاراتيه",
+            "كاراتيه"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports8",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-badminton.jpg",
+          "a": [
+            "ريشة طائرة",
+            "الريشة الطائرة",
+            "بادمنتون",
+            "بادمينتون",
+            "كرة الريشة",
+            "باد منتون",
+            "البادمنتون",
+            "ريشه طايره"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports9",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-volleyball.jpg",
+          "a": [
+            "كرة طائرة",
+            "الكرة الطائرة",
+            "كرة طائرة شاطئية",
+            "فولي",
+            "فولي بول",
+            "كرة الطائرة",
+            "الطائرة",
+            "فوليبول",
+            "كورة طايرة"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports10",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-archery.jpg",
+          "a": [
+            "رماية",
+            "الرماية",
+            "رماية السهام",
+            "سهام",
+            "قوس وسهم",
+            "رمي السهام",
+            "النشان",
+            "رمي بالسهام",
+            "رماية بالقوس"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports11",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-foosball.jpg",
+          "a": [
+            "فوتبول طاولة",
+            "كرة قدم الطاولة",
+            "كرة طاولة قدم",
+            "فوتبول",
+            "بيبي فوت",
+            "طاولة كرة القدم",
+            "كيكر",
+            "لعبة فوتبول",
+            "لعبة الفوتبول",
+            "كرة القدم الطاولة",
+            "فوتبول الطاولة"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports12",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-golf.jpg",
+          "a": [
+            "غولف",
+            "جولف",
+            "الغولف",
+            "الجولف",
+            "لعبة الغولف",
+            "لعبة الجولف"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports13",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-highjump.jpg",
+          "a": [
+            "قفز عالي",
+            "الوثب العالي",
+            "وثب عالي",
+            "القفز العالي",
+            "قفز ارتفاع",
+            "قفز",
+            "وثب",
+            "القفز",
+            "قفز العالي"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports15",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-gymnastics.jpg",
+          "a": [
+            "جمباز",
+            "الجمباز",
+            "جمباز فني",
+            "حلق",
+            "جمباز الحلق",
+            "حلقات",
+            "جمباز الحلقات",
+            "الحلق"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports16",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-tabletennis.jpg",
+          "a": [
+            "تنس طاولة",
+            "تنس الطاولة",
+            "بينغ بونغ",
+            "بنج بونج",
+            "بينج بونج",
+            "كرة الطاولة",
+            "بنغ بونغ",
+            "تنس الطاوله"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports17",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-bowling.jpg",
+          "a": [
+            "بولينغ",
+            "بولنج",
+            "بولينج",
+            "البولينغ",
+            "البولنج",
+            "لعبة البولينغ",
+            "البولينج",
+            "بولنغ"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports18",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-running.jpg",
+          "a": [
+            "جري",
+            "ركض",
+            "سباق جري",
+            "سباق ركض",
+            "العدو",
+            "عدو",
+            "ألعاب قوى",
+            "سباق",
+            "سباق 800 متر",
+            "سباق الجري",
+            "جري سباق",
+            "سباق عدو",
+            "الركض",
+            "الجري"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports19",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-curling.jpg",
+          "a": [
+            "كيرلنغ",
+            "كيرلينغ",
+            "كيرلنج",
+            "الكيرلنغ",
+            "كيرلينج",
+            "الكيرلنج",
+            "كورلنغ",
+            "كورلينغ"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports20",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-billiards.jpg",
+          "a": [
+            "بلياردو",
+            "بلياردوا",
+            "سنوكر",
+            "البلياردو",
+            "البلياردوا",
+            "السنوكر",
+            "بلياردو سنوكر"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports21",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-skijump.jpg",
+          "a": [
+            "قفز بالتزلج",
+            "قفز تزلج",
+            "القفز بالتزلج",
+            "قفز على الجليد",
+            "تزلج قفز",
+            "القفز التزلجي",
+            "تزلج",
+            "القفز على الجليد",
+            "تزلج على الجليد"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports22",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-hurdles.jpg",
+          "a": [
+            "حواجز",
+            "سباق حواجز",
+            "سباق الحواجز",
+            "عدو حواجز",
+            "ركض حواجز",
+            "قفز الحواجز",
+            "القفز على الحواجز"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports23",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-basketball.jpg",
+          "a": [
+            "كرة سلة",
+            "كرة السلة",
+            "سلة",
+            "باسكت بول",
+            "باسكتبول",
+            "باسكت",
+            "كرة سله",
+            "البسكت",
+            "بسكت بول"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports24",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/sport-cricket.jpg",
+          "a": [
+            "كريكيت",
+            "الكريكيت",
+            "كريكت",
+            "لعبة الكريكيت",
+            "كركيت",
+            "الكركيت"
+          ],
+          "credit": "صورة حقيقية (Pexels)",
+          "source": "user-photo:sports25",
+          "difficulty": "easy"
+        }
+      ]
+    }
+  ]
+}

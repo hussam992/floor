@@ -1,17 +1,18 @@
 {
- "name": "the-floor",
- "version": "0.3.0",
- "scripts": {
-  "start": "node server.js",
-  "fetch": "node scripts/fetch-images.js",
-  "commons": "node scripts/fetch-commons.js",
-  "folder": "node scripts/build-from-folder.js"
- },
- "dependencies": {
-  "express": "^4.19.2",
-  "socket.io": "^4.7.5"
- },
- "engines": {
-  "node": ">=18"
- }
+  "name": "alard-game",
+  "version": "3.2.0",
+  "scripts": {
+    "start": "node server.js",
+    "folder": "node scripts/build-from-folder.js",
+    "library": "node scripts/download-library.js",
+    "test": "node --test",
+    "ai:audit": "node scripts/audit-ai.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
 }
