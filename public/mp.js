@@ -124,15 +124,14 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       app.innerHTML = `<div class="top"><span>فئة: ${esc(D.cat)}</span><span>${mySide < 0 ? '👀 مشاهدة' : 'مبارزة'}</span></div>
       <div class="duel"><div>${fimg(D.faces[0], 'pf')}${esc(D.names[0])}<div class="clock" id="c0"></div></div><div>${fimg(D.faces[1], 'pf')}${esc(D.names[1])}<div class="clock" id="c1"></div></div></div>
       <div class="pic" id="pic"></div><div class="msg" id="fl"></div>
-      ${mySide < 0 ? '' : '<div class="mic" id="mic">🎙️</div><div class="msg" id="mst" style="font-size:12px;min-height:16px"></div><div class="msg" id="heard" style="font-size:14px;min-height:20px;opacity:.9"></div><input id="tx" placeholder="اكتب الإجابة (احتياطي)" style="display:none"><button class="r" id="ps">تخطي (−3 ثوانٍ) — أو قل «باس»</button>'}`;
-      if (mySide >= 0) { $('#ps').onclick = () => sk.emit('pass', D.qid); showTx(); }
+      ${mySide < 0 ? '' : '<div class="mic" id="mic">🎙️</div><div class="msg" id="mst" style="font-size:12px;min-height:16px"></div><div class="msg" id="heard" style="font-size:14px;min-height:20px;opacity:.9"></div><button class="r" id="ps">تخطي (−3 ثوانٍ) — أو قل «باس»</button>'}`;
+      if (mySide >= 0) { $('#ps').onclick = () => sk.emit('pass', D.qid); }
     }
     if(D.turn===mySide && D.qid!==activeQuestion){stopRec();activeQuestion=D.qid;startRec();} else if(D.turn!==mySide){stopRec();activeQuestion=null;}
     [0, 1].forEach(i => { const e = $('#c' + i); e.textContent = D.t[i].toFixed(1); e.className = 'clock' + (D.turn == i ? ' on' : '') + (D.t[i] < 10 ? ' low' : ''); });
     const pc = $('#pic'); if (pc.dataset.s != D.item) { pc.dataset.s = D.item; pulse('pic', 'pp'); pc.innerHTML = isImg(D.item) ? `<img src="${esc(D.item)}" alt="">` : D.item; }
     $('#fl').textContent = D.flash; $('#fl').style.color = /الإجابة الصحيحة/.test(D.flash) ? 'var(--gold)' : ''; const m = $('#mic'); if (m) m.className = 'mic' + (D.turn == mySide ? ' on' : '');
   }
-  function showTx() { const x = $('#tx'); if (!x) return; x.style.display = 'block'; x.onkeydown = e => { if (e.key == 'Enter') { sk.emit('ans', {qid:D.qid,txts:[x.value]}); x.value = ''; } }; }
   // ===== محرك الصوت: إعادة تشغيل سريعة، بلا قطع بين الصور، لهجات، وتشخيص لما يسمعه المايك =====
   const DIALECTS = [['ar-SA', 'فصحى / خليجي (السعودية)'], ['ar-AE', 'إماراتي'], ['ar-KW', 'كويتي'], ['ar-QA', 'قطري'], ['ar-JO', 'شامي — أردني'], ['ar-PS', 'شامي — فلسطيني'], ['ar-LB', 'شامي — لبناني'], ['ar-SY', 'شامي — سوري'], ['ar-EG', 'مصري'], ['ar-IQ', 'عراقي'], ['ar-YE', 'يمني'], ['ar-SD', 'سوداني'], ['ar-LY', 'ليبي'], ['ar-TN', 'تونسي'], ['ar-DZ', 'جزائري'], ['ar-MA', 'مغربي']];
   const getLang = () => { try { return localStorage.getItem('fl_lang') || 'ar-SA'; } catch (e) { return 'ar-SA'; } };
@@ -165,20 +164,20 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     testRec = makeRec({ status: (m, k) => setSt('mtst', m, k), text: out => { const e = document.getElementById('mth'); if (e) e.textContent = 'سمعتُ: «' + out[out.length - 1].alts[0] + '»'; } });
   }
   function stopTest() { testOn = false; if (testRec) { testRec.kill(); testRec = null; } }
-  const PASSW = ['باس', 'pass', 'تخطي', 'تخطى', 'سكيب', 'skip', 'التالي', 'next'], isPass = x => { const k = x.trim().toLowerCase().replace(/[\u064B-\u0652]/g, '').split(/\s+/); return k.length <= 2 && k.every(a => PASSW.includes(a)); };
+  const isPass = isVoicePass;
   function startRec() {
-    stopTest(); if (!SR) return showTx();
-    const question=D.qid; let lastKey = '', lastSend = 0;
+    stopTest(); if (!SR) return setSt('mst','المتصفح لا يدعم التعرف على الصوت','err');
+    const question=D.qid; let lastKey = '', lastSend = 0, passSent = false;
     rec = makeRec({
-      status: (m, k) => setSt('mst', m, k), fatal: showTx,
+      status: (m, k) => setSt('mst', m, k), fatal: () => {},
       text: out => {
-        if (!D || mySide < 0 || D.turn!==mySide || D.qid!==question) return;
+        if (!D || mySide < 0 || D.turn!==mySide || D.qid!==question || passSent) return;
         const he = document.getElementById('heard'); if (he) he.textContent = 'سمعتُ: «' + out[out.length - 1].alts[0] + '»';
         let all = [];
         for (const o of out) {
           let alts = o.alts; if (o.idx < skip.idx) continue;
           if (o.idx == skip.idx) alts = alts.map(t => t.slice(skip.len)).filter(t => t.trim().length > 0);   // تجاهل ما قيل سابقاً في نفس الجملة
-          if (o.final && alts.length && isPass(alts[0])) { if (Date.now() - lastPass > 1500) { lastPass = Date.now(); skip = { idx: o.idx, len: o.alts[0].length }; sk.emit('pass', D.qid); } return; }
+          if (alts.length && isPass(alts[0])) { passSent = true; skip = { idx: o.idx, len: o.alts[0].length }; sk.emit('pass', question); return; }
           all = all.concat(alts);
         }
         if (!all.length) return; const key = all.join('|'); if (key == lastKey && Date.now() - lastSend < 400) return;

@@ -2384,16 +2384,6 @@
           "difficulty": "easy"
         },
         {
-          "img": "img/fruit-02.webp",
-          "a": [
-            "دوريان",
-            "دوريون"
-          ],
-          "credit": "Photo by Andromeda99 on Pexels",
-          "source": "pexels-andromeda99-18068868.jpg",
-          "difficulty": "easy"
-        },
-        {
           "img": "img/fruit-03.webp",
           "a": [
             "برتقال",
@@ -2402,19 +2392,6 @@
           ],
           "credit": "Photo by Anna Nekrashevich on Pexels",
           "source": "pexels-anna-nekrashevich-7214901.jpg",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/fruit-04.webp",
-          "a": [
-            "باشن فروت",
-            "فاكهة العاطفة",
-            "باشن",
-            "ماراكوجا",
-            "فاكهة الباشن"
-          ],
-          "credit": "Photo by Any Lane on Pexels",
-          "source": "pexels-any-lane-5945945.jpg",
           "difficulty": "easy"
         },
         {
@@ -2445,19 +2422,6 @@
           ],
           "credit": "Photo by Any Lane on Pexels",
           "source": "pexels-any-lane-5946082.jpg",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/fruit-08.webp",
-          "a": [
-            "فاكهة التنين",
-            "تنين",
-            "دراغون فروت",
-            "بيتايا",
-            "دراجون فروت"
-          ],
-          "credit": "Photo by Baarast Project on Pexels",
-          "source": "pexels-baarast-project-243124132-12337545.jpg",
           "difficulty": "easy"
         },
         {
@@ -2635,28 +2599,6 @@
           "difficulty": "easy"
         },
         {
-          "img": "img/fruit-24.webp",
-          "a": [
-            "ليتشي",
-            "ليشي",
-            "لتشي"
-          ],
-          "credit": "Photo by Pauline Raw on Pexels",
-          "source": "pexels-pauline-raw-131148428-41133182.jpg",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/fruit-25.webp",
-          "a": [
-            "رامبوتان",
-            "رامبوتن",
-            "رمبوتان"
-          ],
-          "credit": "Photo by Ryshy S on Pexels",
-          "source": "pexels-ryshy-s-2149956588-35539330.jpg",
-          "difficulty": "easy"
-        },
-        {
           "img": "img/fruit-26.webp",
           "a": [
             "تين",
@@ -2664,19 +2606,6 @@
           ],
           "credit": "Photo by Solodsha on Pexels",
           "source": "pexels-solodsha-7664087.jpg",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/fruit-27.webp",
-          "a": [
-            "كيفانو",
-            "خيار قرني",
-            "كيوانو",
-            "قثاء قرنية",
-            "ثمرة قرنية"
-          ],
-          "credit": "Photo by Tijana Drndarski on Pexels",
-          "source": "pexels-tijana-drndarski-449691-5490122.jpg",
           "difficulty": "easy"
         },
         {
@@ -2805,36 +2734,6 @@
           "title": "File:Goiaba vermelha.jpg"
         },
         {
-          "img": "img/library-1ffeee88d5b4edb952a23ba7.webp",
-          "a": [
-            "كارامبولا"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Carambola_Starfruit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Carambola_Starfruit.jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "credit": "SMasters",
-          "title": "File:Carambola Starfruit.jpg"
-        },
-        {
-          "img": "img/library-f28c18da4e9e21c26200ae29.webp",
-          "a": [
-            "مانغوستين"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mangosteen_scale_v2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mangosteen_scale_v2.jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "credit": "SMasters",
-          "title": "File:Mangosteen scale v2.jpg"
-        },
-        {
           "img": "img/library-fd8dfe74002ab0cdd318cf7d.webp",
           "a": [
             "توت أسود"
@@ -2878,141 +2777,6 @@
           "licenseUrl": "",
           "credit": "Keith Weller, USDA-ARS",
           "title": "File:Cranberrys beim Ernten.jpeg"
-        },
-        {
-          "img": "img/library-d36ea016f05bc14de9849eaa.webp",
-          "a": [
-            "نبق"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Indian_jujube_%28fruit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Indian_jujube_(fruit).jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "credit": "Augustus Binu  :  flickr",
-          "title": "File:Indian jujube (fruit).jpg"
-        },
-        {
-          "img": "img/library-a6afe734c353b5241a8a13e7.webp",
-          "a": [
-            "بوملي"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Pomelo_fruit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pomelo_fruit.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Ivar Leidus",
-          "title": "File:Pomelo fruit.jpg"
-        },
-        {
-          "img": "img/library-8b72be0a01bd6920a11c81c7.webp",
-          "a": [
-            "جاك فروت"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/1/15/Jackfruit_Flesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jackfruit_Flesh.jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "credit": "Mullookkaaran",
-          "title": "File:Jackfruit Flesh.jpg"
-        },
-        {
-          "img": "img/library-8476d35ef23f724b42b182aa.webp",
-          "a": [
-            "لونجان"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Longan_fruit_flesh_%26_skin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Longan_fruit_flesh_%26_skin.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Zenyrgarden",
-          "title": "File:Longan fruit flesh & skin.jpg"
-        },
-        {
-          "img": "img/library-19f8082fd66319186c0f57d3.webp",
-          "a": [
-            "عنب الثعلب"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Gooseberries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Gooseberries.jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "credit": "neurovelho",
-          "title": "File:Gooseberries.jpg"
-        },
-        {
-          "img": "img/library-5911379528fe8282d04aa14e.webp",
-          "a": [
-            "كشمش أحمر"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Redcurrant_%28Ribes_rubrum%29_fruits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Redcurrant_(Ribes_rubrum)_fruits.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Ivar Leidus",
-          "title": "File:Redcurrant (Ribes rubrum) fruits.jpg"
-        },
-        {
-          "img": "img/library-0e57d8decff947ae338f83cd.webp",
-          "a": [
-            "سالاك"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/9/92/Salak_%28Salacca_zalacca%29%2C_2015-05-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Salak_(Salacca_zalacca),_2015-05-17.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Crisco 1492",
-          "title": "File:Salak (Salacca zalacca), 2015-05-17.jpg"
-        },
-        {
-          "img": "img/library-218b088b73b9268830da85a1.webp",
-          "a": [
-            "خبز الفاكهة"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/5/57/Artocarpus_altilis_%28fruit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Artocarpus_altilis_(fruit).jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "credit": "Hans Hillewaert",
-          "title": "File:Artocarpus altilis (fruit).jpg"
-        },
-        {
-          "img": "img/library-b7aae5a9fa2069db142ac0e2.webp",
-          "a": [
-            "سورسوب"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Soursop_fruit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Soursop_fruit.jpg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "USGov",
-          "title": "File:Soursop fruit.jpg"
         },
         {
           "img": "img/library-20bebe0a99d50a78fe9d4a5f.webp",
@@ -3073,66 +2837,6 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "Rhododendrites",
           "title": "File:Quince (10895s).jpg"
-        },
-        {
-          "img": "img/library-e1f9d5918769c9dff1d9d87a.webp",
-          "a": [
-            "بشملة"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Loquat_fruit_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Loquat_fruit_tree.jpg",
-          "license": "CC0",
-          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "credit": "Sabalo22",
-          "title": "File:Loquat fruit tree.jpg"
-        },
-        {
-          "img": "img/library-22b8128f23b59e722ee3a46d.webp",
-          "a": [
-            "سابوديلا"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/3/32/Sapodilla_fruit_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sapodilla_fruit_image.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "KIRUTHIKA OFF",
-          "title": "File:Sapodilla fruit image.jpg"
-        },
-        {
-          "img": "img/library-704253ccc955e1d2b946a2f1.webp",
-          "a": [
-            "فيجوا"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Acca_sellowiana_Fruit_MHNT_Fronton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Acca_sellowiana_Fruit_MHNT_Fronton.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Didier Descouens",
-          "title": "File:Acca sellowiana Fruit MHNT Fronton.jpg"
-        },
-        {
-          "img": "img/library-70da358d031eb87d4670cbc2.webp",
-          "a": [
-            "كمكوات"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/7/72/Kumquat_from_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kumquat_from_Spain.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Ivar Leidus",
-          "title": "File:Kumquat from Spain.jpg"
         },
         {
           "img": "img/library-d3358eae408a8d57e6379a26.webp",
@@ -4767,28 +4471,6 @@
       "e": "🗼",
       "items": [
         {
-          "img": "img/library-9305a70feffdc1570876a278.webp",
-          "a": [
-            "دار أوبرا سيدني",
-            "أوبرا سيدني",
-            "سيدني أوبرا",
-            "دار الأوبرا",
-            "أوبرا هاوس",
-            "دار الاوبرا",
-            "مسرح سيدني",
-            "دار اوبرا سيدني"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Sydney_%28AU%29%2C_Opera_House_--_2019_--_3054.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_3054.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Dietmar Rabich",
-          "title": "File:Sydney (AU), Opera House -- 2019 -- 3054.jpg"
-        },
-        {
           "img": "img/land-kaaba.webp",
           "a": [
             "الكعبة",
@@ -4889,28 +4571,6 @@
           "title": "File:Lightning striking the Eiffel Tower - NOAA.jpg"
         },
         {
-          "img": "img/library-72dcbb2ad3e8b15c92963667.webp",
-          "a": [
-            "جسر البوابة الذهبية",
-            "البوابة الذهبية",
-            "جسر غولدن غيت",
-            "غولدن غيت",
-            "جولدن جيت",
-            "جسر سان فرانسيسكو",
-            "جسر الغولدن غيت",
-            "قولدن قيت"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/Golden_Gate_bridge_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Golden_Gate_bridge_3.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Sebring12Hrs",
-          "title": "File:Golden Gate bridge 3.jpg"
-        },
-        {
           "img": "img/library-1d2551d714a5447d4b7a27bc.webp",
           "a": [
             "برج خليفة",
@@ -4944,28 +4604,6 @@
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:L20",
           "difficulty": "easy"
-        },
-        {
-          "img": "img/library-9fda47de37acd02e29873947.webp",
-          "a": [
-            "تمثال المسيح الفادي",
-            "المسيح الفادي",
-            "تمثال المسيح",
-            "تمثال المسيح ريو",
-            "تمثال المسيح البرازيل",
-            "المسيح",
-            "تمثال ريو دي جانيرو",
-            "تمثال يسوع"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Lascar_O_Cristo_Redentor_%28Christ_the_Redeemer%29_-_One_of_the_New_Seven_Wonders_of_the_World_%284551129529%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Lascar_O_Cristo_Redentor_(Christ_the_Redeemer)_-_One_of_the_New_Seven_Wonders_of_the_World_(4551129529).jpg",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-          "credit": "Jorge Láscar  from Australia",
-          "title": "File:Lascar O Cristo Redentor (Christ the Redeemer) - One of the New Seven Wonders of the World (4551129529).jpg"
         },
         {
           "img": "img/library-7b6623350f069d26cfd69216.webp",
@@ -5028,49 +4666,6 @@
           "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "Imre Solt",
           "title": "File:Dubai Skyline on 10 January 2008.jpg"
-        },
-        {
-          "img": "img/library-e8ffb65d16624396c400975e.webp",
-          "a": [
-            "هوليوود",
-            "لافتة هوليوود",
-            "هوليوود ساين",
-            "هوليود",
-            "لافتة هوليود",
-            "علامة هوليوود",
-            "شعار هوليوود"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Hollywood_Sign%2C_Los_Angeles%2C_California_%282483471572%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hollywood_Sign,_Los_Angeles,_California_(2483471572).jpg",
-          "license": "CC BY-SA 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-          "credit": "Ken Lund  from Reno, Nevada, USA",
-          "title": "File:Hollywood Sign, Los Angeles, California (2483471572).jpg"
-        },
-        {
-          "img": "img/library-7872e0290203458294484419.webp",
-          "a": [
-            "جسر البرج",
-            "تاور بريدج",
-            "جسر تاور",
-            "جسر لندن",
-            "تاور بردج",
-            "جسر برج لندن",
-            "جسر تاور بريدج",
-            "جسر التايمز"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/5/59/Tower_Bridge_at_Dawn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "credit": "Fuzzypiggy",
-          "title": "File:Tower Bridge at Dawn.jpg"
         }
       ]
     },
