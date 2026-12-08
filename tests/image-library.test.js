@@ -46,3 +46,24 @@ test('Stage 3 replacements preserve the 50 inventions and cover 50 vehicles and 
   assert.equal(flags.find(item => item.a.includes('سوريا')).img, 'img/stage3-flag-sy.webp');
   assert.equal(category('حيوانات').items.find(item => item.a.includes('ثعبان')).img, 'img/stage3-animal-snake.webp');
 });
+
+test('easy food deck has 40 distinct answers and differentiates look-alike food names', () => {
+  const foods = category('أكلات').items;
+  const { matches } = require('../public/answers');
+  assert.equal(foods.length, 40);
+  assert.ok(foods.every(item => item.difficulty === 'easy'));
+  assert.equal(foods.filter(item => item.img.startsWith('img/easy-food-')).length, 10);
+  for (const item of foods) {
+    assert.equal(matches([item.a[0]], item.a), true, item.a[0]);
+    for (const other of foods) {
+      if (item === other) continue;
+      assert.equal(matches([other.a[0]], item.a), false, `${other.a[0]} accepted for ${item.a[0]}`);
+    }
+  }
+  const select = name => foods.find(item => item.a[0] === name).a;
+  assert.equal(matches(['بان كايك'], select('كيك')), false);
+  assert.equal(matches(['كيكة شوكولاتة'], select('شوكولاتة')), false);
+  assert.equal(matches(['كيك شوكولاتة'], select('كيك')), true);
+  assert.equal(matches(['بوظة'], select('آيس كريم')), true);
+  assert.equal(matches(['بوشار'], select('فشار')), true);
+});
