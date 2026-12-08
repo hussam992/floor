@@ -153,7 +153,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       else if (e.error == 'audio-capture') h.status('⚠️ لا يوجد مايكروفون متاح', 'err');
       else if (e.error == 'language-not-supported') h.status('⚠️ اللهجة غير مدعومة في متصفحك، اختر «فصحى / خليجي»', 'err');
     };
-    r.onend = () => { window.floorListening=false; if (alive) setTimeout(() => { if(!alive)return; try { r.start(); } catch (e) {} }, 300); };   // إعادة تشغيل فورية إن أنهى المتصفح الجلسة
+    r.onend = () => { window.floorListening=false; if (alive) setTimeout(() => { if(!alive)return; try { r.start(); } catch (e) {} }, 100); };   // إعادة تشغيل فورية إن أنهى المتصفح الجلسة
     r.kill = () => { window.floorListening=false; alive = false; r.onresult = null; r.onend = null; try { r.abort(); } catch (e) {} };
     try { r.start(); } catch (e) {}
     return r;
@@ -179,10 +179,10 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
           let alts = o.alts; if (o.idx < skip.idx) continue;
           if (o.idx == skip.idx) alts = alts.map(t => t.slice(skip.len)).filter(t => t.trim().length > 0);   // تجاهل ما قيل سابقاً في نفس الجملة
           if (alts.length && isPass(alts[0])) { passSent = true; skip = { idx: o.idx, len: o.alts[0].length }; sk.emit('pass', question); return; }
-          all = all.concat(alts);
+          all = all.concat(alts.map(t=>t.trim().slice(-120)).filter(Boolean));
         }
         if (!all.length) return; const key = all.join('|'); if (key == lastKey && Date.now() - lastSend < 400) return;
-        lastKey = key; lastSend = Date.now(); sk.emit('ans', {qid:question,txts:all.slice(0, 14)});
+        lastKey = key; lastSend = Date.now(); sk.emit('ans', {qid:question,txts:all.slice(-14)});
       } });
   }
   function stopRec() { if (rec) { rec.kill(); rec = null; } }
