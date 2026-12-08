@@ -1,18 +1,17 @@
 // سيرفر لعبة The Floor — Node.js + Socket.IO
 // قواعد: من 2 إلى 20 لاعباً حقيقياً فقط (لا لاعبين آليين). السيرفر هو الحَكَم الوحيد للساعات والإجابات والمربعات.
-const express = require('express'), http = require('http'), fs = require('fs'), path = require('path');
+const express = require('express'), http = require('http'), path = require('path');
 const { Server } = require('socket.io');
 const app = express(), srv = http.createServer(app), io = new Server(srv,{maxHttpBufferSize:16384,connectionStateRecovery:{maxDisconnectionDuration:45000,skipMiddlewares:false},pingInterval:10000,pingTimeout:20000});
 const pub = path.join(__dirname, 'public');
 app.use((req,res,next)=>{if (/^\/(questions\.json|library-report\.json|raw)([./]|$)/i.test(req.path)) return res.sendStatus(404);next();});
 app.use(express.static(pub));
 
-const qFile = path.join(__dirname, 'server/questions.json');
-const Q = JSON.parse(fs.readFileSync(fs.existsSync(qFile) ? qFile : path.join(__dirname, 'server/fallback.json'), 'utf8')).categories;
+const { categories: Q, hasPhotos } = require('./server/catalog').loadCatalog();
 app.get('/api/solo-categories',(req,res)=>res.json(Q.filter(c=>c.items.length).map(c=>({n:c.n,e:c.e,i:c.items.map(x=>[x.img,...x.a])}))));
 app.get('/api/credits',(req,res)=>res.json(Q.flatMap(c=>c.items.filter(x=>x.credit).map(x=>({credit:x.credit})))));
 const CH = require('./server/chars.json');
-console.log('الفئات:', Q.length, fs.existsSync(qFile) ? '(صور حقيقية)' : '(إيموجي احتياطي)');
+console.log('الفئات:', Q.length, hasPhotos ? '(صور حقيقية)' : '(إيموجي احتياطي)');
 
 const MIN_P = 2, MAX_P = 20, DUEL_SECS = +process.env.DUEL_SECS || 45, MAX_DUELS = +process.env.MAX_DUELS || 100;   // سقف المبارزات في المباراة
 const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 };      // مربعات كل لاعب (11 فأكثر: مربع واحد)

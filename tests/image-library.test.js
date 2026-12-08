@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { createHash } = require('node:crypto');
-const { categories } = require('../server/questions.json');
+const { categories } = require('../server/catalog').loadCatalog();
 
 const digest = value => createHash('sha256').update(value).digest('hex');
 const publicDir = path.join(__dirname, '..', 'public');
