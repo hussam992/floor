@@ -493,19 +493,18 @@
           "title": "File:Front view of a resting Canis lupus ssp.jpg"
         },
         {
-          "img": "img/library-99de0c449c97f7942c9e5cfe.webp",
+          "img": "img/stage3-animal-crocodile.webp",
           "a": [
             "تمساح"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/4/42/Saltwater_crocodile_in_Sundarbans_National_Park_November_2024_by_Tisha_Mukherjee_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Saltwater_crocodile_in_Sundarbans_National_Park_November_2024_by_Tisha_Mukherjee_03.jpg",
+          "credit": "Charles J. Sharp — CC BY-SA 4.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Kenyan_crocodile_%28Crocodylus_niloticus_pauciscutatus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kenyan_crocodile_(Crocodylus_niloticus_pauciscutatus).jpg",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Tisha Mukherjee",
-          "title": "File:Saltwater crocodile in Sundarbans National Park November 2024 by Tisha Mukherjee 03.jpg"
+          "title": "File:Kenyan crocodile (Crocodylus niloticus pauciscutatus).jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
         },
         {
           "img": "img/library-50839eb207a12ff518d3d583.webp",
@@ -598,19 +597,18 @@
           "title": "File:Indian giant squirrel in Kuldiha Wildlife Sanctuary March 2025 by Tisha Mukherjee 01.jpg"
         },
         {
-          "img": "img/library-00a9c8e2d67ac52d668480be.webp",
+          "img": "img/stage3-animal-bat.webp",
           "a": [
             "خفاش"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Bat_cave_in_El_Maviri_Sinaloa_-_Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bat_cave_in_El_Maviri_Sinaloa_-_Mexico.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Tomascastelazo",
-          "title": "File:Bat cave in El Maviri Sinaloa - Mexico.jpg"
+          "credit": "Dmitrij Rodionov, DR — CC BY-SA 3.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/Kalong_%28Pteropus_vampyrus%29_sleeping_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kalong_(Pteropus_vampyrus)_sleeping_2.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "title": "File:Kalong (Pteropus vampyrus) sleeping 2.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
         },
         {
           "img": "img/library-0a83b29a11b1fdb947f7e393.webp",
@@ -748,19 +746,18 @@
           "title": "File:Clynotis severus, AF 2.jpg"
         },
         {
-          "img": "img/library-2454d8345e6e5af68daeab00.webp",
+          "img": "img/stage3-animal-turtle.webp",
           "a": [
             "سلحفاة"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Hatchlings_released_at_Turtle_Islands_Wildlife_Sanctuary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hatchlings_released_at_Turtle_Islands_Wildlife_Sanctuary.jpg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "Bangsamoro Ministry of Environment, Natural Resources, and Energy",
-          "title": "File:Hatchlings released at Turtle Islands Wildlife Sanctuary.jpg"
+          "credit": "Charles J. Sharp — CC BY-SA 4.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "title": "File:Green sea turtle (Chelonia mydas) Moorea.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
         },
         {
           "img": "img/library-ca679e74060e4561602501e7.webp",
@@ -778,19 +775,22 @@
           "title": "File:Golden-eyed tree frog (Agalychnis annae) 1.jpg"
         },
         {
-          "img": "img/library-b85be7795a6fb489077a43af.webp",
+          "img": "img/stage3-animal-snake.webp",
           "a": [
-            "ثعبان"
+            "ثعبان",
+            "حية",
+            "أفعى",
+            "افعى",
+            "ثعبان اخضر"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Black-chested_snake-eagle_%28Circaetus_pectoralis%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Black-chested_snake-eagle_(Circaetus_pectoralis).jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Charles J. Sharp",
-          "title": "File:Black-chested snake-eagle (Circaetus pectoralis).jpg"
+          "credit": "Jakub Hałun — CC BY-SA 3.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/f/ff/20130526_Morelia_viridis_4900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:20130526_Morelia_viridis_4900.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "title": "File:20130526 Morelia viridis 4900.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
         },
         {
           "img": "img/library-ced1db1c7d49608378c16483.webp",
@@ -814,254 +814,354 @@
       "e": "🚩",
       "items": [
         {
-          "img": "img/flags-01.webp",
+          "img": "img/stage3-flag-au.webp",
           "a": [
             "استراليا",
             "أستراليا"
           ],
-          "credit": "Photo by Aboodi on Pexels",
-          "source": "pexels-aboodi-13899132 (1).jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/au.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/au.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-03.webp",
+          "img": "img/stage3-flag-kr.webp",
           "a": [
             "كوريا الجنوبية",
             "كوريا",
             "كوريا الجنوبيه"
           ],
-          "credit": "Photo by Aboodi on Pexels",
-          "source": "pexels-aboodi-13966943.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/kr.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/kr.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-04.webp",
+          "img": "img/stage3-flag-ir.webp",
           "a": [
             "ايران",
             "إيران"
           ],
-          "credit": "Photo by Aboodi on Pexels",
-          "source": "pexels-aboodi-13992106.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ir.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ir.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-05.webp",
+          "img": "img/stage3-flag-ae.webp",
           "a": [
             "الامارات",
             "الإمارات",
             "الامارات العربية المتحدة",
             "الإمارات العربية"
           ],
-          "credit": "Photo by Aboodi on Pexels",
-          "source": "pexels-aboodi-18294707.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ae.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ae.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-06.webp",
+          "img": "img/stage3-flag-ps.webp",
           "a": [
             "فلسطين"
           ],
-          "credit": "Photo by Afitab on Pexels",
-          "source": "pexels-afitab-152665775-34178723.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ps.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ps.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-07.webp",
+          "img": "img/stage3-flag-pk.webp",
           "a": [
             "باكستان"
           ],
-          "credit": "Photo by Azhaan Bashmil on Pexels",
-          "source": "pexels-azhaan-bashmil-728761857-30497672.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/pk.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/pk.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-08.webp",
+          "img": "img/stage3-flag-pt.webp",
           "a": [
             "البرتغال",
             "برتغال"
           ],
-          "credit": "Photo by Cruz In Portugal on Pexels",
-          "source": "pexels-cruz-in-portugal-26448162.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/pt.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/pt.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-09.webp",
+          "img": "img/stage3-flag-cn.webp",
           "a": [
             "الصين",
             "صين"
           ],
-          "credit": "Photo by Da Na on Pexels",
-          "source": "pexels-da-na-461418424-28635331.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/cn.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/cn.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-10.webp",
+          "img": "img/stage3-flag-sa.webp",
           "a": [
             "السعودية",
             "المملكة العربية السعودية",
             "سعودية"
           ],
-          "credit": "Photo by Du_ Black on Pexels",
-          "source": "pexels-du_-black-2150658020-36405563.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/sa.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/sa.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-11.webp",
+          "img": "img/stage3-flag-tr.webp",
           "a": [
             "تركيا"
           ],
-          "credit": "Photo by Feyza Ebrar on Pexels",
-          "source": "pexels-feyza-ebrar-930560379-27166613.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/tr.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/tr.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-12.webp",
+          "img": "img/stage3-flag-es.webp",
           "a": [
             "اسبانيا",
             "إسبانيا"
           ],
-          "credit": "Photo by Fotografia Creativa on Pexels",
-          "source": "pexels-fotografia-creativa-2163020948-38731567.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/es.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/es.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-14.webp",
+          "img": "img/stage3-flag-my.webp",
           "a": [
             "ماليزيا"
           ],
-          "credit": "Photo by Hyqall1803 on Pexels",
-          "source": "pexels-hyqall1803-19555394.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/my.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/my.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-15.webp",
+          "img": "img/stage3-flag-it.webp",
           "a": [
             "ايطاليا",
             "إيطاليا"
           ],
-          "credit": "Photo by Jan Van Der Wolf on Pexels",
-          "source": "pexels-jan-van-der-wolf-11680885-17881598 (1).jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/it.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/it.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-17.webp",
+          "img": "img/stage3-flag-ca.webp",
           "a": [
             "كندا"
           ],
-          "credit": "Photo by Jaredvandermeer on Pexels",
-          "source": "pexels-jaredvandermeer-3744699.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ca.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ca.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-18.webp",
+          "img": "img/stage3-flag-br.webp",
           "a": [
             "البرازيل"
           ],
-          "credit": "Photo by Jonathanborba on Pexels",
-          "source": "pexels-jonathanborba-15831911.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/br.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/br.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-19.webp",
+          "img": "img/stage3-flag-ng.webp",
           "a": [
             "نيجيريا"
           ],
-          "credit": "Photo by Lekepov on Pexels",
-          "source": "pexels-lekepov-2044219506-38960393.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ng.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ng.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-21.webp",
+          "img": "img/stage3-flag-fr.webp",
           "a": [
             "فرنسا"
           ],
-          "credit": "Photo by Matreding on Pexels",
-          "source": "pexels-matreding-18111222.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/fr.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/fr.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-22.webp",
+          "img": "img/stage3-flag-jo.webp",
           "a": [
             "الاردن",
             "الأردن"
           ],
-          "credit": "Photo by Mihaela Claudia Puscas on Pexels",
-          "source": "pexels-mihaela-claudia-puscas-836545137-23124608.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/jo.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/jo.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-23.webp",
+          "img": "img/stage3-flag-gb.webp",
           "a": [
             "بريطانيا",
             "المملكة المتحدة",
             "انجلترا",
             "إنجلترا"
           ],
-          "credit": "Photo by Mikebird on Pexels",
-          "source": "pexels-mikebird-12592538.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/gb.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/gb.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-24.webp",
+          "img": "img/stage3-flag-in.webp",
           "a": [
             "الهند"
           ],
-          "credit": "Photo by Ohmyshahs on Pexels",
-          "source": "pexels-ohmyshahs-32441588.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/in.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/in.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-25.webp",
+          "img": "img/stage3-flag-za.webp",
           "a": [
             "جنوب افريقيا",
             "جنوب أفريقيا",
             "جنوب إفريقيا"
           ],
-          "credit": "Photo by Ubuntu Images on Pexels",
-          "source": "pexels-ubuntu-images-140938303-11514758.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/za.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/za.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-26.webp",
+          "img": "img/stage3-flag-ru.webp",
           "a": [
             "روسيا"
           ],
-          "credit": "Photo by Welov on Pexels",
-          "source": "pexels-welov-11875346.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ru.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ru.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-27.webp",
+          "img": "img/stage3-flag-de.webp",
           "a": [
             "المانيا",
             "ألمانيا"
           ],
-          "credit": "Photo by Wolfgang Weiser on Pexels",
-          "source": "pexels-wolfgang-weiser-467045605-37336305.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/de.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/de.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flags-28.webp",
+          "img": "img/stage3-flag-az.webp",
           "a": [
             "اذربيجان",
             "أذربيجان",
             "ازربيجان"
           ],
-          "credit": "Photo by Zulfugarkarimov on Pexels",
-          "source": "pexels-zulfugarkarimov-33237519.jpg",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/az.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/az.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-japan.webp",
+          "img": "img/stage3-flag-jp.webp",
           "a": [
             "اليابان"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:japan",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/jp.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/jp.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-usa.webp",
+          "img": "img/stage3-flag-us.webp",
           "a": [
             "الولايات المتحدة",
             "امريكا",
@@ -1069,464 +1169,544 @@
             "الولايات المتحدة الأمريكية",
             "الولايات المتحدة الامريكية"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:usa",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/us.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/us.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-argentina.webp",
+          "img": "img/stage3-flag-ar.webp",
           "a": [
             "الارجنتين",
             "الأرجنتين"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:argentina",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ar.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ar.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-ethiopia.webp",
+          "img": "img/stage3-flag-et.webp",
           "a": [
             "اثيوبيا",
             "إثيوبيا"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:ethiopia",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/et.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/et.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-kuwait.webp",
+          "img": "img/stage3-flag-kw.webp",
           "a": [
             "الكويت"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:kuwait",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/kw.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/kw.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-qatar.webp",
+          "img": "img/stage3-flag-qa.webp",
           "a": [
             "قطر"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:qatar",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/qa.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/qa.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-thailand.webp",
+          "img": "img/stage3-flag-th.webp",
           "a": [
             "تايلاند",
             "تايلند"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:thailand",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/th.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/th.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-vietnam.webp",
+          "img": "img/stage3-flag-vn.webp",
           "a": [
             "فيتنام"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:vietnam",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/vn.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/vn.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-indonesia.webp",
+          "img": "img/stage3-flag-id.webp",
           "a": [
             "اندونيسيا",
             "إندونيسيا"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:indonesia",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/id.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/id.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-denmark.webp",
+          "img": "img/stage3-flag-dk.webp",
           "a": [
             "الدنمارك",
             "الدنمرك"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:denmark",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/dk.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/dk.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-norway.webp",
+          "img": "img/stage3-flag-no.webp",
           "a": [
             "النرويج"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:norway",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/no.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/no.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-sweden.webp",
+          "img": "img/stage3-flag-se.webp",
           "a": [
             "السويد"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:sweden",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/se.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/se.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-poland.webp",
+          "img": "img/stage3-flag-pl.webp",
           "a": [
             "بولندا",
             "بولاندا"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:poland",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/pl.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/pl.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-greece.webp",
+          "img": "img/stage3-flag-gr.webp",
           "a": [
             "اليونان"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:greece",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/gr.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/gr.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-austria.webp",
+          "img": "img/stage3-flag-at.webp",
           "a": [
             "النمسا"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:austria",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/at.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/at.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-switzerland.webp",
+          "img": "img/stage3-flag-ch.webp",
           "a": [
             "سويسرا"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:switzerland",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/1x1/ch.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/1x1/ch.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-belgium.webp",
+          "img": "img/stage3-flag-be.webp",
           "a": [
             "بلجيكا"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:belgium",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/be.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/be.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-netherlands.webp",
+          "img": "img/stage3-flag-nl.webp",
           "a": [
             "هولندا",
             "هولاندا"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:netherlands",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/nl.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/nl.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-cuba.webp",
+          "img": "img/stage3-flag-cu.webp",
           "a": [
             "كوبا"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:cuba",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/cu.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/cu.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-venezuela.webp",
+          "img": "img/stage3-flag-ve.webp",
           "a": [
             "فنزويلا"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:venezuela",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ve.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ve.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-peru.webp",
+          "img": "img/stage3-flag-pe.webp",
           "a": [
             "بيرو"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:peru",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/pe.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/pe.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-colombia.webp",
+          "img": "img/stage3-flag-co.webp",
           "a": [
             "كولومبيا"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:colombia",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/co.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/co.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-chile.webp",
+          "img": "img/stage3-flag-cl.webp",
           "a": [
             "تشيلي",
             "شيلي"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:chile",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/cl.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/cl.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-bangladesh.webp",
+          "img": "img/stage3-flag-bd.webp",
           "a": [
             "بنغلاديش",
             "بنجلاديش"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:bangladesh",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/bd.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/bd.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-newzealand.webp",
+          "img": "img/stage3-flag-nz.webp",
           "a": [
             "نيوزيلندا",
             "نيوزيلاند"
           ],
-          "credit": "علم مُعاد رسمه بجودة عالية",
-          "source": "flag:newzealand",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/nz.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/nz.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-mexico.webp",
+          "img": "img/stage3-flag-mx.webp",
           "a": [
             "المكسيك",
             "مكسيك"
           ],
-          "credit": "علم من لوحة المستخدم (مُحسَّن)",
-          "source": "flag:mexico",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/mx.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/mx.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-egypt.webp",
+          "img": "img/stage3-flag-eg.webp",
           "a": [
             "مصر"
           ],
-          "credit": "علم من لوحة المستخدم (مُحسَّن)",
-          "source": "flag:egypt",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/eg.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/eg.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/flag-kenya.webp",
+          "img": "img/stage3-flag-ke.webp",
           "a": [
             "كينيا"
           ],
-          "credit": "علم من لوحة المستخدم (مُحسَّن)",
-          "source": "flag:kenya",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ke.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ke.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-4b03abf758e00ab8abb17ec1.webp",
+          "img": "img/stage3-flag-ma.webp",
           "a": [
             "المغرب"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Flag_of_Morocco.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "Denelson83 ,  Zscout370",
-          "title": "File:Flag of Morocco.svg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ma.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ma.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-687154e4696d5c00e05eaf1f.webp",
+          "img": "img/stage3-flag-tn.webp",
           "a": [
             "تونس"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tunisian_Flag_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tunisian_Flag_R01.jpg",
-          "license": "CC BY 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-          "credit": "Marc Ryckaert ( MJJR )",
-          "title": "File:Tunisian Flag R01.jpg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/tn.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/tn.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-170bc6e1edde0c619208a8ea.webp",
+          "img": "img/stage3-flag-dz.webp",
           "a": [
             "الجزائر"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/7/77/Flag_of_Algeria.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "Original:   National Liberation Front of Algeria   Vector:     SKopp",
-          "title": "File:Flag of Algeria.svg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/dz.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/dz.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-a263bf6b9e73cae3e27a3ef6.webp",
+          "img": "img/stage3-flag-ly.webp",
           "a": [
             "ليبيا"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/0/05/Flag_of_Libya.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "Various        The  SVG  code is   valid  .        This   vector image  was created with a  text editor .",
-          "title": "File:Flag of Libya.svg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ly.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ly.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-4a6813af36dca9f58300b402.webp",
+          "img": "img/stage3-flag-sd.webp",
           "a": [
             "السودان"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/Flag_of_Sudan.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "See   File history   below for details.",
-          "title": "File:Flag of Sudan.svg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/sd.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/sd.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-1b0cec03c3282f2e06b2b2c3.webp",
+          "img": "img/stage3-flag-ua.webp",
           "a": [
             "أوكرانيا"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Flag_of_Turkey.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "David Benbennick  (original author)",
-          "title": "File:Flag of Turkey.svg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ua.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ua.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-e78996c675440b2e7caee044.webp",
+          "img": "img/stage3-flag-fi.webp",
           "a": [
             "فنلندا"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Flag_of_Finland.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "Unknown",
-          "title": "File:Flag of Finland.svg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/fi.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/fi.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-ab973f1e8b0061628f531e3e.webp",
+          "img": "img/stage3-flag-ie.webp",
           "a": [
             "أيرلندا"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/7/75/Faded_Irish_flag_in_Coolock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Faded_Irish_flag_in_Coolock.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Finnfrog99",
-          "title": "File:Faded Irish flag in Coolock.jpg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ie.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ie.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-d3e8cb03f0b7f2bb4fcb4622.webp",
+          "img": "img/stage3-flag-iq.webp",
           "a": [
             "العراق"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Flag_of_Iraq.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "See   File history   below for details.",
-          "title": "File:Flag of Iraq.svg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/iq.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/iq.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-56c753ba9776b241c415e9c3.webp",
+          "img": "img/stage3-flag-sy.webp",
           "a": [
             "سوريا"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Flag_of_the_United_Arab_Republic_%281958%E2%80%931971%29%2C_Flag_of_Syria_%281980%E2%80%932024%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Republic_(1958%E2%80%931971),_Flag_of_Syria_(1980%E2%80%932024).svg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "See   File history   below for details. \n \nFor further informations, see also:  en:Syrian Arab Republic  and the  en:United Arab Republic .",
-          "title": "File:Flag of the United Arab Republic (1958–1971), Flag of Syria (1980–2024).svg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/sy.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/sy.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-fb017b9fec887c66de13ca48.webp",
+          "img": "img/stage3-flag-lb.webp",
           "a": [
             "لبنان"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/2/28/Flag_of_Lebanon%2C_1995_%28variant%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon,_1995_(variant).jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Unknown author Unknown author",
-          "title": "File:Flag of Lebanon, 1995 (variant).jpg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/lb.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/lb.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-f2cc9dc81ce94734f716b35f.webp",
+          "img": "img/stage3-flag-om.webp",
           "a": [
             "عمان"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/CGI_Oman_Flag.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:CGI_Oman_Flag.png",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Aerra Carnicom",
-          "title": "File:CGI Oman Flag.png"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/om.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/om.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-d5a66069b5404d73b102d425.webp",
+          "img": "img/stage3-flag-bh.webp",
           "a": [
             "البحرين"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Flag_of_Bahrain.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "Source: Drawn by  SKopp , rewritten by  Zscout370",
-          "title": "File:Flag of Bahrain.svg"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/bh.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/bh.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         },
         {
-          "img": "img/library-6ef53c0e26cfbae06fc8f558.webp",
+          "img": "img/stage3-flag-ye.webp",
           "a": [
             "اليمن"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/7/73/CGI_Yemen_Flag.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:CGI_Yemen_Flag.png",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Aerra Carnicom",
-          "title": "File:CGI Yemen Flag.png"
+          "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+          "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ye.svg",
+          "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/ye.svg",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+          "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
         }
       ]
     },
@@ -2334,19 +2514,18 @@
           "title": "File:Waffle, Baytree Waffle House, Remerton.jpg"
         },
         {
-          "img": "img/library-479e861b15abef522684f61f.webp",
+          "img": "img/stage3-food-donut.webp",
           "a": [
             "دونات"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/Doughnut_%28economic_model%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Doughnut_(economic_model).jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "DoughnutEconomics",
-          "title": "File:Doughnut (economic model).jpg"
+          "credit": "Evan-Amos — Public domain (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Glazed-Donut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Glazed-Donut.jpg",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "title": "File:Glazed-Donut.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
         },
         {
           "img": "img/library-06829d1d78b059874ba76f8d.webp",
@@ -2930,20 +3109,6 @@
           "difficulty": "easy"
         },
         {
-          "img": "img/vehicle-06.webp",
-          "a": [
-            "شاحنة",
-            "قلاب",
-            "شاحنة قلابة",
-            "تريلا",
-            "لوري",
-            "سيارة قلاب"
-          ],
-          "credit": "Photo by Celalkeser on Pexels",
-          "source": "pexels-celalkeser-36506004.jpg",
-          "difficulty": "easy"
-        },
-        {
           "img": "img/vehicle-07.webp",
           "a": [
             "تاكسي",
@@ -3118,20 +3283,6 @@
           ],
           "credit": "Photo by Theshuttervision on Pexels",
           "source": "pexels-theshuttervision-9690057.jpg",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/vehicle-22.webp",
-          "a": [
-            "رافعة",
-            "كرين",
-            "رافعة برجية",
-            "ونش",
-            "رافعة بناء",
-            "رافعه"
-          ],
-          "credit": "Photo by Vadym Alyekseyenko on Pexels",
-          "source": "pexels-vadym-alyekseyenko-137433856-38520017.jpg",
           "difficulty": "easy"
         },
         {
@@ -3511,6 +3662,132 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "credit": "North Shore Rescue",
           "title": "File:Snowmobile training in North Shore Rescue.jpg"
+        },
+        {
+          "img": "img/stage3-vehicle-car.webp",
+          "a": [
+            "سيارة",
+            "سيارة سيدان",
+            "عربية",
+            "سياره"
+          ],
+          "difficulty": "easy",
+          "credit": "Elise240SX — CC BY-SA 4.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/3/38/2020_Toyota_Corolla_SE_Upgrade_Package_Sedan_in_Classic_Silver_Metallic%2C_front_left%2C_2025-04-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Corolla_SE_Upgrade_Package_Sedan_in_Classic_Silver_Metallic,_front_left,_2025-04-20.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "title": "File:2020 Toyota Corolla SE Upgrade Package Sedan in Classic Silver Metallic, front left, 2025-04-20.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/stage3-vehicle-bicycle.webp",
+          "a": [
+            "دراجة هوائية",
+            "دراجة",
+            "بسكليت",
+            "عجلة",
+            "سيكل",
+            "بايسكل"
+          ],
+          "difficulty": "easy",
+          "credit": "Shams948 — CC0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Bicycle_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bicycle_02.jpg",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "title": "File:Bicycle 02.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/stage3-vehicle-train.webp",
+          "a": [
+            "قطار",
+            "قطار ركاب",
+            "ترين"
+          ],
+          "difficulty": "easy",
+          "credit": "Andrey Butko — CC BY-SA 3.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/Locomotive_EPL2T_on_train_station_in_Donetsk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Locomotive_EPL2T_on_train_station_in_Donetsk.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "title": "File:Locomotive EPL2T on train station in Donetsk.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/stage3-vehicle-tractor.webp",
+          "a": [
+            "جرار زراعي",
+            "جرار",
+            "تراكتور",
+            "تركتر",
+            "تركتور"
+          ],
+          "difficulty": "easy",
+          "credit": "USDAgov — Public domain (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/0/00/NRCS_EQIP-_Irrigation_Pivot_in_Middleton%2C_Idaho_%2820260611-NRCS-KLS-0039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:NRCS_EQIP-_Irrigation_Pivot_in_Middleton,_Idaho_(20260611-NRCS-KLS-0039).jpg",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "title": "File:NRCS EQIP- Irrigation Pivot in Middleton, Idaho (20260611-NRCS-KLS-0039).jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/stage3-vehicle-fire-engine.webp",
+          "a": [
+            "سيارة إطفاء",
+            "سيارة اطفاء",
+            "شاحنة إطفاء",
+            "إطفائية",
+            "مطافي",
+            "عربية مطافي"
+          ],
+          "difficulty": "easy",
+          "credit": "Jonik — CC BY-SA 2.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Helsinki_fire_truck_H10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Helsinki_fire_truck_H10.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "title": "File:Helsinki fire truck H10.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/stage3-vehicle-sailboat.webp",
+          "a": [
+            "قارب شراعي",
+            "مركب شراعي",
+            "زورق شراعي",
+            "مركب شراع"
+          ],
+          "difficulty": "easy",
+          "credit": "Ahunt — CC0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Hunter_26_sailboat_Thalassa_Noctis_4213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hunter_26_sailboat_Thalassa_Noctis_4213.jpg",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "title": "File:Hunter 26 sailboat Thalassa Noctis 4213.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/stage3-vehicle-pickup.webp",
+          "a": [
+            "بيك أب",
+            "بيك اب",
+            "بيكب",
+            "وانيت",
+            "سيارة بيك أب",
+            "شاحنة بيك أب",
+            "بيكاب"
+          ],
+          "difficulty": "easy",
+          "credit": "User:Two hundred percent. — CC BY-SA 3.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Toyota_Hilux_%28eighth_generation%29_%28front%29%2C_Serdang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_(eighth_generation)_(front),_Serdang.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "title": "File:Toyota Hilux (eighth generation) (front), Serdang.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
         }
       ]
     },
@@ -3640,7 +3917,7 @@
           "title": "File:Taiwan Traffic-signs No-Parking-Signs-01.jpg"
         },
         {
-          "img": "img/library-e4db7ae2e0472d6ad8179f38.webp",
+          "img": "img/stage3-sign-nobike.webp",
           "a": [
             "ممنوع الدراجات",
             "ممنوع مرور الدراجات",
@@ -3649,14 +3926,9 @@
             "ممنوع دراجات"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/Indonesia_Traffic-signs_Mandatory-road-sign-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Indonesia_Traffic-signs_Mandatory-road-sign-01.jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "credit": "CEphoto, Uwe Aranas",
-          "title": "File:Indonesia Traffic-signs Mandatory-road-sign-01.jpg"
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S9",
+          "imageChanges": "إعادة استخدام رسم اللعبة المطابق وتحويله إلى WebP"
         },
         {
           "img": "img/library-2250b85d3221534450c06f68.webp",
@@ -3728,7 +4000,7 @@
           "title": "File:Japan road sign 213.svg"
         },
         {
-          "img": "img/library-2c572d8b23e5f204f6226cb4.webp",
+          "img": "img/stage3-sign-nopedestrian.webp",
           "a": [
             "ممنوع المشاة",
             "ممنوع عبور المشاة",
@@ -3738,14 +4010,9 @@
             "ممنوع المشي"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Sweden_road_sign_B3-1.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sweden_road_sign_B3-1.svg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "Transportstyrelsen",
-          "title": "File:Sweden road sign B3-1.svg"
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S29",
+          "imageChanges": "إعادة استخدام رسم اللعبة المطابق وتحويله إلى WebP"
         },
         {
           "img": "img/library-482188ec727ea898e0ebc041.webp",
@@ -3840,7 +4107,7 @@
           "title": "File:Indonesia Traffic-signs Parking-sign-01.jpg"
         },
         {
-          "img": "img/library-0edb0d22e10c7dedeca47579.webp",
+          "img": "img/stage3-sign-info.webp",
           "a": [
             "معلومات",
             "معلومات سياحية",
@@ -3852,14 +4119,9 @@
             "معلومه"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Malaysia_Traffic-signs_Regulatory-sign-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Malaysia_Traffic-signs_Regulatory-sign-05.jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "credit": "CEphoto, Uwe Aranas",
-          "title": "File:Malaysia Traffic-signs Regulatory-sign-05.jpg"
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:S48",
+          "imageChanges": "إعادة استخدام رسم اللعبة المطابق وتحويله إلى WebP"
         },
         {
           "img": "img/library-7e369cdaf916358750aa1d90.webp",
@@ -4486,7 +4748,7 @@
           "title": "File:Lightning striking the Eiffel Tower - NOAA.jpg"
         },
         {
-          "img": "img/library-1d2551d714a5447d4b7a27bc.webp",
+          "img": "img/stage3-land-burjkhalifa.webp",
           "a": [
             "برج خليفة",
             "خليفة",
@@ -4495,14 +4757,9 @@
             "برج خلبفة"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Downtown_Dubai_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Downtown_Dubai_2018.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Iwona Rege",
-          "title": "File:Downtown Dubai 2018.jpg"
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L19",
+          "imageChanges": "إعادة استخدام رسم اللعبة المطابق وتحويله إلى WebP"
         },
         {
           "img": "img/land-zayed.webp",
@@ -5191,7 +5448,7 @@
       "e": "🎸",
       "items": [
         {
-          "img": "img/mus-oud.webp",
+          "img": "img/stage3-mus-oud.webp",
           "a": [
             "عود",
             "العود",
@@ -5201,10 +5458,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M0",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-violin.webp",
+          "img": "img/stage3-mus-violin.webp",
           "a": [
             "كمان",
             "الكمان",
@@ -5217,10 +5475,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M1",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-piano.webp",
+          "img": "img/stage3-mus-piano.webp",
           "a": [
             "بيانو",
             "البيانو",
@@ -5230,10 +5489,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M2",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-guitar.webp",
+          "img": "img/stage3-mus-guitar.webp",
           "a": [
             "جيتار",
             "غيتار",
@@ -5248,10 +5508,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M3",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-flute.webp",
+          "img": "img/stage3-mus-flute.webp",
           "a": [
             "فلوت",
             "الفلوت",
@@ -5262,10 +5523,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M5",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-qanun.webp",
+          "img": "img/stage3-mus-qanun.webp",
           "a": [
             "قانون",
             "القانون",
@@ -5275,10 +5537,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M6",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-drums.webp",
+          "img": "img/stage3-mus-drums.webp",
           "a": [
             "طبول",
             "طبل",
@@ -5292,10 +5555,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M7",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-harp.webp",
+          "img": "img/stage3-mus-harp.webp",
           "a": [
             "قيثارة",
             "القيثارة",
@@ -5308,10 +5572,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M8",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-trumpet.webp",
+          "img": "img/stage3-mus-trumpet.webp",
           "a": [
             "بوق",
             "البوق",
@@ -5323,10 +5588,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M9",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-accordion.webp",
+          "img": "img/stage3-mus-accordion.webp",
           "a": [
             "أكورديون",
             "اكورديون",
@@ -5338,10 +5604,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M12",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-tabla.webp",
+          "img": "img/stage3-mus-tabla.webp",
           "a": [
             "طبلة",
             "طبلة هندية",
@@ -5354,10 +5621,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M14",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-harmonica.webp",
+          "img": "img/stage3-mus-harmonica.webp",
           "a": [
             "هارمونيكا",
             "الهارمونيكا",
@@ -5369,10 +5637,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M15",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-xylophone.webp",
+          "img": "img/stage3-mus-xylophone.webp",
           "a": [
             "إكسيليفون",
             "اكسيليفون",
@@ -5386,10 +5655,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M16",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-electricguitar.webp",
+          "img": "img/stage3-mus-electricguitar.webp",
           "a": [
             "جيتار كهربائي",
             "غيتار كهربائي",
@@ -5402,10 +5672,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M18",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-nay.webp",
+          "img": "img/stage3-mus-nay.webp",
           "a": [
             "ناي",
             "الناي",
@@ -5417,10 +5688,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M20",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-saxophone.webp",
+          "img": "img/stage3-mus-saxophone.webp",
           "a": [
             "ساكسفون",
             "الساكسفون",
@@ -5433,10 +5705,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M23",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-cymbals.webp",
+          "img": "img/stage3-mus-cymbals.webp",
           "a": [
             "صاجات",
             "صنج",
@@ -5451,10 +5724,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M34",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-triangle.webp",
+          "img": "img/stage3-mus-triangle.webp",
           "a": [
             "مثلث",
             "المثلث",
@@ -5466,10 +5740,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M35",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-daf.webp",
+          "img": "img/stage3-mus-daf.webp",
           "a": [
             "دف",
             "الدف",
@@ -5483,10 +5758,11 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M40",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         },
         {
-          "img": "img/mus-maracas.webp",
+          "img": "img/stage3-mus-maracas.webp",
           "a": [
             "ماراكاس",
             "الماراكاس",
@@ -5501,7 +5777,8 @@
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:M45",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "imageChanges": "قص الهوامش المحيطة وتحسين حجم الآلة على اللوحة"
         }
       ]
     },

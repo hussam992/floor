@@ -1,0 +1,48 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { createHash } = require('node:crypto');
+const { categories } = require('../server/questions.json');
+
+const digest = value => createHash('sha256').update(value).digest('hex');
+const publicDir = path.join(__dirname, '..', 'public');
+const category = name => categories.find(c => c.n === name);
+
+test('every active question has Arabic answers, credits and a unique valid local WebP header', () => {
+  const hashes = new Map();
+  const usedPaths = new Set();
+  for (const c of categories) {
+    assert.ok(c.items.length > 0, c.n);
+    for (const item of c.items) {
+      assert.match(item.img, /^img\/[\w.-]+\.webp$/u);
+      assert.ok(Array.isArray(item.a) && item.a.some(answer => /\p{Script=Arabic}/u.test(answer)), item.img);
+      assert.ok(item.a.every(answer => typeof answer === 'string' && answer.trim()), item.img);
+      assert.ok(item.credit?.trim(), item.img);
+      assert.ok(!usedPaths.has(item.img), item.img);
+      usedPaths.add(item.img);
+      const file = fs.readFileSync(path.join(publicDir, item.img));
+      assert.equal(file.toString('ascii', 0, 4), 'RIFF', item.img);
+      assert.equal(file.toString('ascii', 8, 12), 'WEBP', item.img);
+      assert.equal(file.readUInt32LE(4) + 8, file.length, 'truncated WebP: ' + item.img);
+      const hash = digest(file);
+      assert.ok(!hashes.has(hash), `${item.img} duplicates ${hashes.get(hash)}`);
+      hashes.set(hash, item.img);
+    }
+  }
+});
+
+test('Stage 3 replacements preserve the 50 inventions and cover 50 vehicles and 66 flags', () => {
+  const inventions = category('اختراعات');
+  assert.equal(inventions.items.length, 50);
+  for (let i = 0; i < 50; i++) {
+    assert.equal(inventions.items[i].img, 'img/inv-new-' + String(i + 1).padStart(2, '0') + '.webp');
+  }
+  assert.equal(category('مركبات').items.length, 50);
+  const flags = category('أعلام').items;
+  assert.equal(flags.length, 66);
+  assert.ok(flags.every(item => /^img\/stage3-flag-[a-z]{2}\.webp$/.test(item.img) && item.license === 'MIT'));
+  assert.equal(flags.find(item => item.a.includes('أوكرانيا')).img, 'img/stage3-flag-ua.webp');
+  assert.equal(flags.find(item => item.a.includes('سوريا')).img, 'img/stage3-flag-sy.webp');
+  assert.equal(category('حيوانات').items.find(item => item.a.includes('ثعبان')).img, 'img/stage3-animal-snake.webp');
+});
