@@ -4364,113 +4364,117 @@
       "e": "🗼",
       "items": [
         {
-          "img": "img/land-kaaba.webp",
+          "img": "img/landmark-clear-kaaba.webp",
           "a": [
             "الكعبة",
-            "كعبة",
+            "كعبة الله",
             "الكعبة المشرفة",
-            "كعبه",
             "بيت الله الحرام",
-            "بيت الله",
-            "الكعبه المشرفه"
+            "مكة الكعبة",
+            "الكعبة الشريفة",
+            "Kaaba"
           ],
+          "difficulty": "easy",
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:L2",
-          "difficulty": "easy"
+          "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
         },
         {
-          "img": "img/library-9235320c9961d1fcbb7b65e7.webp",
+          "img": "img/landmark-clear-bigben.webp",
           "a": [
             "بيغ بن",
             "بيج بن",
+            "بيك بن",
             "بج بن",
-            "برج بيغ بن",
-            "ساعة بيغ بن",
+            "بيغ بين",
+            "بيغ بان",
+            "بغ بن",
             "ساعة لندن",
-            "برج الساعة",
-            "بيغ بين"
+            "برج إليزابيث",
+            "Big Ben",
+            "Elizabeth Tower"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/1/10/Westminster_%2C_Big_Ben_-_St_Stephen%27s_Clock_Tower_-_geograph.org.uk_-_1139799.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Westminster_,_Big_Ben_-_St_Stephen%27s_Clock_Tower_-_geograph.org.uk_-_1139799.jpg",
-          "license": "CC BY-SA 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-          "credit": "Lewis Clarke",
-          "title": "File:Westminster , Big Ben - St Stephen's Clock Tower - geograph.org.uk - 1139799.jpg"
+          "credit": "بيغ بن — East London Man with a Van · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · تحجيم وتحويل WebP",
+          "title": "Elizabeth Tower and Big Ben against a blue sky.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Elizabeth_Tower_and_Big_Ben_against_a_blue_sky.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_Big_Ben_against_a_blue_sky.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
         },
         {
-          "img": "img/library-ae4eff558ae8c7273ba9be8b.webp",
+          "img": "img/landmark-clear-liberty.webp",
           "a": [
             "تمثال الحرية",
-            "تمثال الحريه",
-            "الحرية",
-            "تمثال الحرية نيويورك",
-            "تمثال نيويورك",
-            "الحريه"
+            "تمثال حرية نيويورك",
+            "تمثال الحرية الأمريكي",
+            "Statue of Liberty",
+            "Lady Liberty"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/MH-65-Statue_of_Liberty_120604-G-NB914-114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:MH-65-Statue_of_Liberty_120604-G-NB914-114.jpg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "Petty Officer 3rd Class Cynthia Oldham",
-          "title": "File:MH-65-Statue of Liberty 120604-G-NB914-114.jpg"
+          "credit": "تمثال الحرية — Daniel Schwen · CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) · تحجيم وتحويل WebP",
+          "title": "Statue of Liberty frontal.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/3/34/Statue_of_Liberty_frontal.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_frontal.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
         },
         {
-          "img": "img/library-028a4aaa9f3526559e8c19d2.webp",
+          "img": "img/landmark-clear-colosseum.webp",
           "a": [
             "الكولوسيوم",
-            "كولوسيوم",
             "الكولوسيم",
-            "كولوسيم",
+            "الكولسيوم",
+            "الكولوزيوم",
             "مدرج روما",
-            "كولوسيوم روما",
-            "الكولسيوم"
+            "المدرج الروماني في روما",
+            "مدرج فلافيوس",
+            "ساحة الكولوسيوم",
+            "Colosseum",
+            "Coliseum"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Colosseum_%2896277%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Colosseum_(96277).jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Theactivistuk",
-          "title": "File:Colosseum (96277).jpg"
+          "credit": "الكولوسيوم — David Iliff · CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) · تحجيم وتحويل WebP",
+          "title": "Colosseum in Rome, Italy - April 2007.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
         },
         {
-          "img": "img/library-a042a5727245ef0b3c4bd699.webp",
+          "img": "img/landmark-clear-eiffel.webp",
           "a": [
             "برج إيفل",
-            "برج ايفل",
-            "برج إيفيل",
             "إيفل",
-            "ايفل",
-            "برج باريس",
-            "برج ايفيل",
-            "برج إفيل"
+            "إيفيل",
+            "إيفال",
+            "برج إيفيل",
+            "برج إفيل",
+            "برج إيفال",
+            "Eiffel Tower",
+            "Tour Eiffel"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "Gabriel Loppé",
-          "title": "File:Lightning striking the Eiffel Tower - NOAA.jpg"
+          "credit": "برج إيفل — NYC-Man2026 · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · تحجيم وتحويل WebP",
+          "title": "Eiffel Tower from the Champ de Mars under a clear blue sky, Paris.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Eiffel_Tower_from_the_Champ_de_Mars_under_a_clear_blue_sky%2C_Paris.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_from_the_Champ_de_Mars_under_a_clear_blue_sky,_Paris.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
         },
         {
           "img": "img/stage3-land-burjkhalifa.webp",
           "a": [
             "برج خليفة",
-            "خليفة",
-            "برج دبي",
+            "برج الخَليفة",
             "برج خليفه",
-            "برج خلبفة"
+            "خليفة تاور",
+            "Burj Khalifa",
+            "Khalifa Tower"
           ],
           "difficulty": "easy",
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
@@ -4478,82 +4482,100 @@
           "imageChanges": "إعادة استخدام رسم اللعبة المطابق وتحويله إلى WebP"
         },
         {
-          "img": "img/land-zayed.webp",
+          "img": "img/landmark-clear-zayed.webp",
           "a": [
             "جامع الشيخ زايد",
             "مسجد الشيخ زايد",
-            "الشيخ زايد",
             "جامع زايد",
             "مسجد زايد",
             "جامع الشيخ زايد الكبير",
-            "مسجد الشيخ زايد الكبير",
-            "جامع زايد الكبير"
+            "الجامع الكبير للشيخ زايد",
+            "Sheikh Zayed Grand Mosque"
           ],
+          "difficulty": "easy",
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
           "source": "user-sheet:L20",
-          "difficulty": "easy"
+          "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
         },
         {
-          "img": "img/library-7b6623350f069d26cfd69216.webp",
+          "img": "img/landmark-clear-niagara.webp",
           "a": [
             "شلالات نياغارا",
             "نياغارا",
-            "شلالات نايغارا",
+            "نايغارا",
             "نياجرا",
-            "شلال نياغارا",
-            "شلالات نياجرا",
             "نايجرا",
-            "نايغارا"
+            "نياقارا",
+            "نياغرا",
+            "نايغرا",
+            "Niagara Falls"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/9/90/Niagara_Falls%2C_Ontario_5_%282480298047%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "شلالات نياغارا — Ken Lund · CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/) · تحجيم وتحويل WebP",
+          "title": "Niagara Falls, Ontario 5 (2480298047).jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/9/90/Niagara_Falls%2C_Ontario_5_%282480298047%29.jpg",
           "sourcePage": "https://commons.wikimedia.org/wiki/File:Niagara_Falls,_Ontario_5_(2480298047).jpg",
           "license": "CC BY-SA 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-          "credit": "Ken Lund  from Reno, Nevada, USA",
-          "title": "File:Niagara Falls, Ontario 5 (2480298047).jpg"
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
         },
         {
-          "img": "img/library-aaaf89dc0de787bfab62b2ec.webp",
+          "img": "img/landmark-clear-pisa.webp",
           "a": [
             "برج بيزا المائل",
             "برج بيزا",
-            "بيزا",
-            "برج بيزة",
             "برج بيزه",
-            "البرج المائل"
+            "برج بيزة",
+            "البرج المائل",
+            "برج بيزا المايل",
+            "Leaning Tower of Pisa",
+            "Pisa Tower"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Leaning_Tower_Pisa_Italy_Travel_Photography_%28158291227%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "برج بيزا المائل — Giuseppe Milo · CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) · تحجيم وتحويل WebP",
+          "title": "The Leaning Tower Pisa Italy Travel Photography (158291227).jpeg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Leaning_Tower_Pisa_Italy_Travel_Photography_%28158291227%29.jpeg",
           "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Leaning_Tower_Pisa_Italy_Travel_Photography_(158291227).jpeg",
           "license": "CC BY 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-          "credit": "Giuseppe Milo",
-          "title": "File:The Leaning Tower Pisa Italy Travel Photography (158291227).jpeg"
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
         },
         {
-          "img": "img/library-e47aeb575d6b10a457d22270.webp",
+          "img": "img/landmark-clear-burj-al-arab.webp",
           "a": [
             "برج العرب",
-            "برج العرب دبي",
             "فندق برج العرب",
             "برج الشراع",
             "البرج الشراعي",
-            "فندق الشراع"
+            "فندق الشراع",
+            "Burj Al Arab"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/Dubai_Skyline_on_10_January_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_on_10_January_2008.jpg",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-          "credit": "Imre Solt",
-          "title": "File:Dubai Skyline on 10 January 2008.jpg"
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُكبَّرة 4×)",
+          "source": "user-sheet:L39",
+          "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
+        },
+        {
+          "img": "img/landmark-clear-petra.webp",
+          "a": [
+            "البتراء",
+            "بترا",
+            "بيترا",
+            "الخزنة في البتراء",
+            "خزنة البتراء",
+            "خزنة بترا",
+            "خزنة فرعون",
+            "Petra",
+            "Al Khazneh"
+          ],
+          "difficulty": "easy",
+          "credit": "البتراء — Vyacheslav Argenberg · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · تحجيم وتحويل WebP",
+          "title": "Al-Khazneh (The Treasury), Petra, Jordan.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Al-Khazneh_%28The_Treasury%29%2C_Petra%2C_Jordan.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Al-Khazneh_(The_Treasury),_Petra,_Jordan.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "imageChanges": "إعادة تحجيم الصورة وتحويلها إلى WebP دون تغيير محتواها"
         }
       ]
     },
@@ -5711,6 +5733,302 @@
           "credit": "صورة حقيقية (Pexels)",
           "source": "user-photo:carrer13",
           "difficulty": "easy"
+        },
+        {
+          "img": "img/job-expanded-chef.webp",
+          "a": [
+            "طباخ",
+            "شيف",
+            "طباخة",
+            "طباخ مطعم",
+            "طاه",
+            "طاهي",
+            "طاهية",
+            "الشيف"
+          ],
+          "difficulty": "easy",
+          "credit": "OJjnr — CC0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Failatu_Abdul_Razak_%28Chef_Faila%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Failatu_Abdul_Razak_(Chef_Faila)_2.jpg",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "title": "File:Failatu Abdul Razak (Chef Faila) 2.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-barber.webp",
+          "a": [
+            "حلاق",
+            "حلاق شعر",
+            "مصفف شعر",
+            "الحلاق",
+            "كوافير",
+            "حلاقة شعر"
+          ],
+          "difficulty": "easy",
+          "credit": "Nenad Stojkovic — CC BY 2.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Barber_cutting_hair_with_comb._Back_view_of_man_in_barber_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Barber_cutting_hair_with_comb._Back_view_of_man_in_barber_shop.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "title": "File:Barber cutting hair with comb. Back view of man in barber shop.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-tailor.webp",
+          "a": [
+            "خياط",
+            "خياطة",
+            "ترزي",
+            "الخياط",
+            "خياط ملابس",
+            "خياطة ملابس"
+          ],
+          "difficulty": "easy",
+          "credit": "Apdoull — CC BY-SA 4.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/e/e1/A_tailor_sewing_native_clothes_in_northern_Nigeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:A_tailor_sewing_native_clothes_in_northern_Nigeria.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "title": "File:A tailor sewing native clothes in northern Nigeria.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-baker.webp",
+          "a": [
+            "خباز",
+            "الخباز",
+            "خبازة",
+            "عامل مخبز",
+            "خباز خبز"
+          ],
+          "difficulty": "easy",
+          "credit": "Kamyar Adl — CC BY 2.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Bakery%2C_bakers_and_bread_in_Tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bakery,_bakers_and_bread_in_Tehran.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "title": "File:Bakery, bakers and bread in Tehran.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-firefighter.webp",
+          "a": [
+            "رجل إطفاء",
+            "رجل اطفاء",
+            "إطفائي",
+            "اطفائي",
+            "عامل إطفاء",
+            "رجل مطافي",
+            "رجل المطافي",
+            "رجل الإطفاء"
+          ],
+          "difficulty": "easy",
+          "credit": "Bob Doran — CC BY 2.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Arcata_firefighter_Spraying_water_at_a_fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Arcata_firefighter_Spraying_water_at_a_fire.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "title": "File:Arcata firefighter Spraying water at a fire.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-farmer.webp",
+          "a": [
+            "مزارع",
+            "فلاح",
+            "المزارع",
+            "الفلاح",
+            "فلاحة",
+            "عاملة زراعة",
+            "عامل زراعي"
+          ],
+          "difficulty": "easy",
+          "credit": "Ahmed Flex777 — CC BY-SA 4.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Egyptian_farmer_during_wheat_harvest_season.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Egyptian_farmer_during_wheat_harvest_season.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "title": "File:Egyptian farmer during wheat harvest season.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-fisher.webp",
+          "a": [
+            "صياد سمك",
+            "صياد أسماك",
+            "صياد",
+            "صائد السمك",
+            "صياد بحري",
+            "صياد سمك بالشبكة"
+          ],
+          "difficulty": "easy",
+          "credit": "Siyaulhaque — CC BY-SA 4.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Fisherman_casting_net%2C_vembanad_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Fisherman_casting_net,_vembanad_lake.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "title": "File:Fisherman casting net, vembanad lake.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-photographer.webp",
+          "a": [
+            "مصور",
+            "مصورة",
+            "مصور فوتوغرافي",
+            "مصور صور",
+            "مصور كاميرا",
+            "المصور"
+          ],
+          "difficulty": "easy",
+          "credit": "Bengt Nyman — CC BY 2.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/6/66/Photographers_and_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Photographers_and_camera.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "title": "File:Photographers and camera.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-welder.webp",
+          "a": [
+            "لحام",
+            "لحّام",
+            "عامل لحام",
+            "فني لحام",
+            "لحام حديد",
+            "عامل تلحيم"
+          ],
+          "difficulty": "easy",
+          "credit": "Brian Shore — CC BY 3.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/b/bc/The_Welder_%2823019581%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Welder_(23019581).jpeg",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "title": "File:The Welder (23019581).jpeg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-mail.webp",
+          "a": [
+            "ساعي بريد",
+            "ساعي البريد",
+            "موزع بريد",
+            "عامل بريد",
+            "موزع الرسائل",
+            "موظف بريد",
+            "بوستمان"
+          ],
+          "difficulty": "easy",
+          "credit": "Bobjgalindo — CC BY 4.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Postman_of_the_United_States_Postal_Service_2007_Salt_Lake_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Postman_of_the_United_States_Postal_Service_2007_Salt_Lake_City.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "title": "File:Postman of the United States Postal Service 2007 Salt Lake City.jpg",
+          "imageChanges": "قص الهوامش حول ساعي البريد وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-bricklayer.webp",
+          "a": [
+            "بنّاء",
+            "بناء",
+            "عامل بناء",
+            "عامل طوب",
+            "بنّاء طوب",
+            "عامل مباني",
+            "البنّاء",
+            "عامل يرص الطوب"
+          ],
+          "difficulty": "easy",
+          "credit": "Thatlowdownwoman — CC BY-SA 4.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/6/68/Zambia_-Bricklayer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Zambia_-Bricklayer.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "title": "File:Zambia -Bricklayer.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-scientist.webp",
+          "a": [
+            "عالم مختبر",
+            "عالم",
+            "عالمة",
+            "باحث مخبري",
+            "باحثة مختبر",
+            "فني مختبر",
+            "فني مخبر",
+            "باحث في المختبر"
+          ],
+          "difficulty": "easy",
+          "credit": "Yakuzakorat — CC BY 4.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Scientists_are_working_in_the_lab.11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Scientists_are_working_in_the_lab.11.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "title": "File:Scientists are working in the lab.11.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-surveyor.webp",
+          "a": [
+            "مسّاح",
+            "مساح",
+            "مساح أراضي",
+            "مساح اراضي",
+            "مساح مواقع",
+            "المساح",
+            "فني مساحة"
+          ],
+          "difficulty": "easy",
+          "credit": "Random Guy of the Century — CC BY-SA 3.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Land_Surveyor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Land_Surveyor.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "title": "File:Land Surveyor.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-beekeeper.webp",
+          "a": [
+            "نحال",
+            "نحّال",
+            "مربي نحل",
+            "مربي النحل",
+            "مربية نحل",
+            "مربّي نحل"
+          ],
+          "difficulty": "easy",
+          "credit": "Alabama Extension — CC0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Beekeeper_Inspecting_the_Hive_-_51084099207.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Beekeeper_Inspecting_the_Hive_-_51084099207.jpg",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "title": "File:Beekeeper Inspecting the Hive - 51084099207.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
+        },
+        {
+          "img": "img/job-expanded-journalist.webp",
+          "a": [
+            "مراسل تلفزيوني",
+            "مراسل",
+            "مراسلة",
+            "مراسل صحفي",
+            "مراسل ميداني",
+            "مذيع ميداني",
+            "صحفي تلفزيوني"
+          ],
+          "difficulty": "easy",
+          "credit": "Nancy Wong — CC BY-SA 4.0 (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Television_reporter_doing_standup_close_report.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Television_reporter_doing_standup_close_report.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "title": "File:Television reporter doing standup close report.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
         }
       ]
     },
