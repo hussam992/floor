@@ -143,11 +143,13 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
   function makeRec(h) {
     const r = new SR(); r.lang = getLang(); r.continuous = true; r.interimResults = true; r.maxAlternatives = 10; let alive = true;
     r.onstart = () => { if(!alive)return;window.floorListening=true; skip = { idx: -1, len: 0 }; lastRes = { idx: -1, len: 0 }; h.status('🎙️ أستمع...', 'ok'); };
+    r.onspeechstart = () => { if(alive)h.state?.('speech'); };
+    r.onspeechend = () => { if(alive)h.state?.('processing'); };
     r.onresult = e => {
       if (!alive) return;
       const out = [];
       for (let i = e.resultIndex; i < e.results.length; i++) { const alts = []; for (let a = 0; a < e.results[i].length; a++) alts.push(e.results[i][a].transcript); out.push({ idx: i, alts, final: e.results[i].isFinal }); lastRes = { idx: i, len: alts[0].length }; }
-      if (out.length) h.text(out);
+      if (out.length) { if(out.at(-1).final)h.state?.('listening');h.text(out); }
     };
     r.onerror = e => {
       if(!alive)return;
@@ -161,7 +163,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       try{r.start()}catch{r.kill();h.status('تعذّر تشغيل المايك','err')}
     }
     r.onend = () => { if(!alive)return;window.floorListening=false;h.status('جارٍ تشغيل المايك…','starting');setTimeout(begin,100); };
-    r.kill = () => { alive=false;window.floorListening=false;r.onstart=r.onresult=r.onerror=r.onend=null;try{r.abort()}catch{} };
+    r.kill = () => { alive=false;window.floorListening=false;r.onstart=r.onresult=r.onerror=r.onend=r.onspeechstart=r.onspeechend=null;try{r.abort()}catch{} };
     begin();
     return r;
   }
@@ -177,6 +179,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     stopTest(); if (!SR) return setVoiceMeter('unsupported');
     const question=D.qid; let lastKey = '', lastSend = 0, passSent = false;
     rec = makeRec({
+      state: state=>{if(D&&D.qid===question&&D.turn===mySide)setVoiceMeter(state)},
       status: (m, k) => k==='ok'?setVoiceMeter('listening'):setVoiceMeter(k==='err'?'error':'starting',m),
       text: out => {
         if (!D || mySide < 0 || D.turn!==mySide || D.qid!==question || passSent) return;

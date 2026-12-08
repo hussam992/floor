@@ -110,11 +110,16 @@ button:disabled{opacity:.35}
 /* Keep the recording state visible above the photo, including on short mobile screens. */
 .voice-meter{display:flex;align-items:center;justify-content:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:12px;background:#111d30;color:#e1e9f5;font-size:14px;line-height:1.35;text-align:center}
 .voice-meter svg{width:20px;height:20px;flex:none}
-.voice-meter[data-state="listening"]{color:#6ff2b1;border-color:#35d399;background:#10312b}
+.voice-meter:is([data-state="listening"],[data-state="speech"]){color:#6ff2b1;border-color:#35d399;background:#10312b}
 .voice-meter[data-state="listening"] svg{animation:voicepulse 1s ease-in-out infinite}
-.voice-meter[data-state="starting"]{color:var(--gold)}
+.voice-meter:is([data-state="starting"],[data-state="processing"]){color:var(--gold)}
+.voice-meter .bars{display:flex;align-items:center;gap:3px;height:24px;flex:none}
+.voice-meter .bars i{width:3px;height:7px;border-radius:4px;background:currentColor}
+.voice-meter[data-state="listening"] .bars i{height:11px}
+.voice-meter[data-state="speech"] .bars i{animation:micwave .55s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-85ms)}
+@keyframes micwave{to{height:22px}}
 .voice-meter[data-state="error"],.voice-meter[data-state="unsupported"]{color:#ffadb4}
-@media(prefers-reduced-motion:reduce){.voice-meter svg{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.voice-meter svg,.voice-meter .bars i{animation:none!important}}
 </style>
 </head>
 <body>
@@ -154,8 +159,9 @@ const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])
 const norm=s=>s.replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase().replace(/[^\u0621-\u064Aa-z0-9 ]/g,'').replace(/(^| )ال/g,'$1').trim();
 const isVoicePass = x => FloorAnswers.isPass(x);
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-const voiceMeterHTML='<div class="voice-meter" id="mic" role="status" data-state="idle"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6"/></svg><span id="micStatus">بانتظار دورك</span></div>';
-const voiceLabels={idle:'بانتظار دورك',starting:'جارٍ تشغيل المايك…',listening:'المايك يسمعك الآن',off:'المايك متوقف',unsupported:'المتصفح لا يدعم التعرف على الصوت',error:'المايك غير متاح'};
+const voiceBars=Array.from({length:9},(_,i)=>'<i style="--i:'+i+'"></i>').join('');
+const voiceMeterHTML='<div class="voice-meter" id="mic" role="status" data-state="idle"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6"/></svg><span class="bars" aria-hidden="true">'+voiceBars+'</span><span id="micStatus">بانتظار دورك</span></div>';
+const voiceLabels={idle:'بانتظار دورك',starting:'جارٍ تشغيل المايك…',listening:'أستمع إليك',speech:'أسمع صوتك الآن',processing:'جارٍ معالجة الإجابة…',off:'المايك متوقف',unsupported:'المتصفح لا يدعم التعرف على الصوت',error:'المايك غير متاح'};
 const voiceErrors={'not-allowed':'إذن المايك مرفوض','service-not-allowed':'إذن المايك مرفوض','audio-capture':'ما في مايك متاح','language-not-supported':'اللهجة غير مدعومة','network':'تعذّر الاتصال بخدمة الصوت'};
 function setVoiceMeter(state,label=voiceLabels[state]){
  const meter=$('#mic'),status=$('#micStatus');if(!meter||!status)return;
@@ -281,7 +287,7 @@ function duel(opp,c,pFirst,of){return new Promise(res=>{
  const fin=()=>{if(!live)return;live=false;window.floorListening=false;clearInterval(iv);stopVoice();{const w=t[1]<=0;if(w)W++;w?(FX.win(),confetti()):(FX.lose(),shake());res(w)}};
  const hit=txt=>{if(turn||!live)return false;const now=performance.now();t[turn]-=(now-last)/1000;last=now;if(t[0]<=0){fin();return false}if(FloorAnswers.matches([txt],cur().slice(1))){flash='✅ إجابة صحيحة!';window.floorListening=false;FX.correct();pulse('pic','ok');k++;turn=1;setBot();ui();syncVoice();return true}return false};
  let lastTick=99,last=performance.now(),voiceOn=true,voiceQuestion=-1,retryAt=0,voiceError='';
- const stopVoice=()=>{const old=rec;rec=null;voiceQuestion=-1;window.floorListening=false;if(old){old.onresult=null;old.onend=null;old.onerror=null;old.onstart=null;try{old.abort()}catch{}}};
+ const stopVoice=()=>{const old=rec;rec=null;voiceQuestion=-1;window.floorListening=false;if(old){old.onresult=old.onend=old.onerror=old.onstart=old.onspeechstart=old.onspeechend=null;try{old.abort()}catch{}}};
  const syncVoice=()=>{
  if(!SR){setVoiceMeter('unsupported');return}
  if(!live||turn||!voiceOn){if(rec)stopVoice();if(live)setVoiceMeter(!voiceOn?(voiceError?'error':'off'):'idle',!voiceOn&&voiceError?voiceError:undefined);return}
@@ -289,7 +295,9 @@ function duel(opp,c,pFirst,of){return new Promise(res=>{
  const q=k,r=new SR();rec=r;voiceQuestion=q;r.lang=localStorage.getItem('fl_lang')||'ar-SA';r.continuous=true;r.interimResults=true;r.maxAlternatives=10;
  const current=()=>rec===r&&live&&!turn&&k===q&&voiceOn;
  r.onstart=()=>{if(current()){window.floorListening=true;setVoiceMeter('listening')}};
- r.onresult=e=>{if(!current())return;for(let i=e.resultIndex;i<e.results.length;i++){const result=e.results[i];if(!result.length)continue;const heard=result[0].transcript;$('#heardSolo').textContent='سمعت: '+heard;if(FloorAnswers.voicePass(Array.from(result,x=>x.transcript))){$('#ps').click();return}for(let a=0;a<result.length;a++){if(hit(result[a].transcript))return;}}};
+ r.onspeechstart=()=>{if(current())setVoiceMeter('speech')};
+ r.onspeechend=()=>{if(current())setVoiceMeter('processing')};
+ r.onresult=e=>{if(!current())return;if(e.results[e.results.length-1]?.isFinal)setVoiceMeter('listening');for(let i=e.resultIndex;i<e.results.length;i++){const result=e.results[i];if(!result.length)continue;const heard=result[0].transcript;$('#heardSolo').textContent='سمعت: '+heard;if(FloorAnswers.voicePass(Array.from(result,x=>x.transcript))){$('#ps').click();return}for(let a=0;a<result.length;a++){if(hit(result[a].transcript))return;}}};
  r.onerror=e=>{if(!current())return;if(Object.hasOwn(voiceErrors,e.error)){voiceOn=false;voiceError=voiceErrors[e.error];$('#voiceSolo').setAttribute('aria-pressed','false');stopVoice()}else{retryAt=performance.now()+250;stopVoice()}syncVoice()};
  r.onend=()=>{if(rec===r){stopVoice();retryAt=performance.now()+80;syncVoice()}};
  try{r.start()}catch{stopVoice();retryAt=performance.now()+250}};
