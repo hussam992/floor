@@ -1715,28 +1715,196 @@
       "e": "🍲",
       "items": [
         {
-          "img": "img/food-00.webp",
+          "img": "img/easy-food-burger.webp",
           "a": [
             "برجر",
+            "برغر",
             "همبرغر",
+            "همبرجر",
             "هامبرغر",
-            "برغر"
+            "هامبرجر",
+            "برجر لحم",
+            "هامبورجر"
           ],
-          "credit": "Photo by Ali Dashti on Pexels",
-          "source": "pexels-ali-dashti-506667798-17398037.jpg",
+          "credit": "Hamburger, Closed Top, White Plate, Up Close.jpg — Michael J. Bennett (Wikimedia Commons), CC BY-SA 3.0. المصدر: https://commons.wikimedia.org/wiki/File:Hamburger%2C_Closed_Top%2C_White_Plate%2C_Up_Close.jpg | الرخصة: https://creativecommons.org/licenses/by-sa/3.0/ | تصغير وتحويل إلى WebP.",
+          "source": "https://commons.wikimedia.org/wiki/File:Hamburger%2C_Closed_Top%2C_White_Plate%2C_Up_Close.jpg",
+          "difficulty": "easy",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "img": "img/easy-food-pizza.webp",
+          "a": [
+            "بيتزا",
+            "بتزا",
+            "بيتسا",
+            "بيزا",
+            "بيتزا مارغريتا"
+          ],
+          "difficulty": "easy",
+          "libraryDownloaded": true,
+          "reviewRequired": true,
+          "source": "https://commons.wikimedia.org/wiki/File:Margherita_Pizza.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Vegetarian_Pizza.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "Margherita Pizza.jpg — Robertodan (Wikimedia Commons), CC BY-SA 3.0. المصدر: https://commons.wikimedia.org/wiki/File:Margherita_Pizza.jpg | الرخصة: https://creativecommons.org/licenses/by-sa/3.0/ | قصّ وتصغير وتحويل إلى WebP.",
+          "title": "File:Vegetarian Pizza.jpg"
+        },
+        {
+          "img": "img/easy-food-fries.webp",
+          "a": [
+            "بطاطا مقلية",
+            "بطاطس مقلية",
+            "بطاطا مقليه",
+            "بطاطس مقليه",
+            "بطاطس محمرة",
+            "فرنش فرايز",
+            "فرايز"
+          ],
+          "difficulty": "easy",
+          "libraryDownloaded": true,
+          "reviewRequired": true,
+          "source": "https://commons.wikimedia.org/wiki/File:French_fried_potatoes.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Cajun_fries_from_Popeyes_Louisiana_Kitchen,_Stratford,_Ontario,_2025-08-04.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "French fried potatoes.jpg — S.M. Samee (Wikimedia Commons), CC BY-SA 4.0. المصدر: https://commons.wikimedia.org/wiki/File:French_fried_potatoes.jpg | الرخصة: https://creativecommons.org/licenses/by-sa/4.0/ | تصغير وتحويل إلى WebP.",
+          "title": "File:Cajun fries from Popeyes Louisiana Kitchen, Stratford, Ontario, 2025-08-04.jpg"
+        },
+        {
+          "img": "img/food-14.webp",
+          "a": [
+            "معكرونة",
+            "مكرونة",
+            "باستا",
+            "سباغيتي",
+            "إسباغيتي",
+            "اسباجتي",
+            "سباجيتي"
+          ],
+          "credit": "Photo by Shameel Mukkath on Pexels",
+          "source": "pexels-shameel-mukkath-3421394-5175528.jpg",
           "difficulty": "easy"
         },
         {
-          "img": "img/food-05.webp",
+          "img": "img/easy-food-fried-chicken.webp",
           "a": [
-            "كوسا محشي",
-            "محشي كوسا",
-            "كوسا",
-            "كوسة",
-            "محشي"
+            "دجاج مقلي",
+            "فراخ مقلية",
+            "دجاج مقرمش",
+            "بروستد",
+            "بروست",
+            "فراخ مقليه"
           ],
-          "credit": "Photo by Anthony Rahayel on Pexels",
-          "source": "pexels-anthony-rahayel-125801377-38706545.jpg",
+          "credit": "Fried chicken drumsticks.jpg — Mumujit (Wikimedia Commons), CC BY-SA 4.0. المصدر: https://commons.wikimedia.org/wiki/File:Fried_chicken_drumsticks.jpg | الرخصة: https://creativecommons.org/licenses/by-sa/4.0/ | قصّ وتصغير وتحويل إلى WebP.",
+          "source": "https://commons.wikimedia.org/wiki/File:Fried_chicken_drumsticks.jpg",
+          "difficulty": "easy",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "img": "img/f-shawarma.webp",
+          "a": [
+            "شاورما",
+            "شورما",
+            "شاورمة",
+            "ساندويش شاورما"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A14",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-falafel.webp",
+          "a": [
+            "فلافل",
+            "طعمية",
+            "طعميه"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A04",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-hummus.webp",
+          "a": [
+            "حمص",
+            "حمّص"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A05",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-tabbouleh.webp",
+          "a": [
+            "تبولة",
+            "تبوله"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A08",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-fattoush.webp",
+          "a": [
+            "فتوش",
+            "سلطة فتوش"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A09",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-kabsa.webp",
+          "a": [
+            "كبسة",
+            "كبسه",
+            "أرز كبسة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A00",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-maqluba.webp",
+          "a": [
+            "مقلوبة",
+            "مقلوبه"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A02",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-molokhia.webp",
+          "a": [
+            "ملوخية",
+            "ملوخيه",
+            "ملوخيا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A12",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-musakhan.webp",
+          "a": [
+            "مسخن",
+            "دجاج مسخن"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A13",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-shakshuka.webp",
+          "a": [
+            "شكشوكة",
+            "شكشوكه",
+            "شاكشوكة"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:A20",
           "difficulty": "easy"
         },
         {
@@ -1765,17 +1933,39 @@
           "difficulty": "easy"
         },
         {
-          "img": "img/food-08.webp",
+          "img": "img/f-kofta.webp",
           "a": [
-            "دجاج مقلي",
-            "فراخ مقلية",
-            "دجاج مقرمش",
-            "بروستد",
-            "دجاج",
-            "فراخ"
+            "كفتة",
+            "كفته",
+            "كباب",
+            "كباب كفتة",
+            "سيخ كفتة"
           ],
-          "credit": "Photo by Foturecreative on Pexels",
-          "source": "pexels-foturecreative-33101863.jpg",
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:B11",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-sambousek.webp",
+          "a": [
+            "سمبوسة",
+            "سمبوسك",
+            "سمبوسه",
+            "سمبوسا"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C25",
+          "difficulty": "easy"
+        },
+        {
+          "img": "img/f-lentilsoup.webp",
+          "a": [
+            "عدس",
+            "شوربة عدس",
+            "شوربة العدس"
+          ],
+          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
+          "source": "user-sheet:C27",
           "difficulty": "easy"
         },
         {
@@ -1790,493 +1980,191 @@
           "difficulty": "easy"
         },
         {
-          "img": "img/food-12.webp",
-          "a": [
-            "ملفوف",
-            "محشي ملفوف",
-            "كرنب",
-            "لفائف الملفوف",
-            "محشي كرنب"
-          ],
-          "credit": "Photo by Nour Alhoda on Pexels",
-          "source": "pexels-nour-alhoda-2151678059-32802073.jpg",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/food-14.webp",
-          "a": [
-            "معكرونة",
-            "مكرونة",
-            "سباغيتي",
-            "اسباغيتي",
-            "باستا",
-            "سباجتي"
-          ],
-          "credit": "Photo by Shameel Mukkath on Pexels",
-          "source": "pexels-shameel-mukkath-3421394-5175528.jpg",
-          "difficulty": "easy"
-        },
-        {
           "img": "img/food-15.webp",
           "a": [
             "لحم بعجين",
             "لحمة بعجين",
             "صفيحة",
-            "معجنات"
+            "صفيحه"
           ],
           "credit": "Photo by Shameel Mukkath on Pexels",
           "source": "pexels-shameel-mukkath-3421394-6089825.jpg",
           "difficulty": "easy"
         },
         {
-          "img": "img/f-kabsa.webp",
-          "a": [
-            "كبسة",
-            "كبسه",
-            "أرز كبسة"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A00",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-maqluba.webp",
-          "a": [
-            "مقلوبة",
-            "مقلوبه"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A02",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-falafel.webp",
-          "a": [
-            "فلافل",
-            "طعمية",
-            "طعميه"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A04",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-hummus.webp",
-          "a": [
-            "حمص",
-            "حمّص"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A05",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-mutabbal.webp",
-          "a": [
-            "متبل",
-            "بابا غنوج",
-            "بابا غنوش",
-            "باذنجان مهروس"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A06",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-tabbouleh.webp",
-          "a": [
-            "تبولة",
-            "تبوله"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A08",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-fattoush.webp",
-          "a": [
-            "فتوش",
-            "سلطة فتوش"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A09",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-molokhia.webp",
-          "a": [
-            "ملوخية",
-            "ملوخيه",
-            "ملوخيا"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A12",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-musakhan.webp",
-          "a": [
-            "مسخن",
-            "دجاج مسخن"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A13",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-shawarma.webp",
-          "a": [
-            "شاورما",
-            "شورما",
-            "شاورمة"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A14",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-shakshuka.webp",
-          "a": [
-            "شكشوكة",
-            "شكشوكه",
-            "شاكشوكة"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A20",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-fasolia.webp",
-          "a": [
-            "فاصوليا",
-            "فاصولياء",
-            "فاصوليا بالزيت"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A21",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-sayadieh.webp",
-          "a": [
-            "صيادية",
-            "صياديه",
-            "سمك بالرز",
-            "أرز بالسمك"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A22",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-harees.webp",
-          "a": [
-            "هريسة",
-            "هريس",
-            "هريسه"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A26",
-          "difficulty": "easy"
-        },
-        {
           "img": "img/f-fatayer.webp",
           "a": [
-            "فطاير",
-            "فطيرة",
+            "فطاير سبانخ",
+            "فطائر سبانخ",
+            "فطيرة سبانخ",
             "فطائر",
-            "فطاير سبانخ"
+            "فطاير"
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
           "source": "user-sheet:A27",
           "difficulty": "easy"
         },
         {
-          "img": "img/f-saleeg.webp",
+          "img": "img/library-afdfd4d01060c23ecacafa86.webp",
           "a": [
-            "سليق",
-            "سليج"
+            "تاكو",
+            "تاكوس"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:A28",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "libraryDownloaded": true,
+          "reviewRequired": true,
+          "source": "https://upload.wikimedia.org/wikipedia/commons/7/73/001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "credit": "Larry Miller",
+          "title": "File:001 Tacos de carnitas, carne asada y al pastor.jpg"
         },
         {
-          "img": "img/f-couscous.webp",
+          "img": "img/easy-food-sushi.webp",
           "a": [
-            "كسكس",
-            "كسكسي"
+            "سوشي",
+            "سوشى",
+            "ماكي",
+            "رول سوشي",
+            "سوشي رول"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B01",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "libraryDownloaded": true,
+          "reviewRequired": true,
+          "source": "https://commons.wikimedia.org/wiki/File:Sushi_Roll.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sashimi_of_S%C3%A3o_Paulo.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "Sushi Roll.jpg — FranHogan (Wikimedia Commons), CC BY-SA 4.0. المصدر: https://commons.wikimedia.org/wiki/File:Sushi_Roll.jpg | الرخصة: https://creativecommons.org/licenses/by-sa/4.0/ | تصغير وتحويل إلى WebP.",
+          "title": "File:Sashimi of São Paulo.jpg"
         },
         {
-          "img": "img/f-haneeth.webp",
+          "img": "img/library-f07e1c09880fd9b53f37099e.webp",
           "a": [
-            "حنيذ",
-            "لحم حنيذ"
+            "لازانيا",
+            "لازانياه",
+            "لازانجا"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B02",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "libraryDownloaded": true,
+          "reviewRequired": true,
+          "source": "https://upload.wikimedia.org/wikipedia/commons/0/06/Meaty_Lasagna_8of8_%288736299782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Meaty_Lasagna_8of8_(8736299782).jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "Breville USA",
+          "title": "File:Meaty Lasagna 8of8 (8736299782).jpg"
         },
         {
-          "img": "img/f-madhbi.webp",
+          "img": "img/library-06829d1d78b059874ba76f8d.webp",
           "a": [
-            "مظبي",
-            "دجاج مظبي",
-            "مضبي"
+            "كرواسون",
+            "كروسان",
+            "كرواسان",
+            "كرواسو"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B03",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "libraryDownloaded": true,
+          "reviewRequired": true,
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Croissants_au_beurre_%2818953292873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Croissants_au_beurre_(18953292873).jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "Herry Wibisono ( herryway )",
+          "title": "File:Croissants au beurre (18953292873).jpg"
         },
         {
-          "img": "img/f-mandi.webp",
+          "img": "img/library-22a26a6cc99be728db856b64.webp",
           "a": [
-            "مندي",
-            "لحم مندي",
-            "أرز مندي",
-            "مضغوط"
+            "بان كيك",
+            "بانكيك",
+            "بان كايك"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B04",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "libraryDownloaded": true,
+          "reviewRequired": true,
+          "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "Mae Mu",
+          "title": "File:Foodiesfeed.com pouring-honey-on-pancakes-with-walnuts.jpg"
         },
         {
-          "img": "img/f-osban.webp",
+          "img": "img/easy-food-waffle.webp",
           "a": [
-            "عصبان",
-            "عصبانة"
+            "وافل",
+            "وافلز",
+            "وافل بلجيكي",
+            "ويفل"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B05",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "libraryDownloaded": true,
+          "reviewRequired": true,
+          "source": "https://commons.wikimedia.org/wiki/File:Brussels_waffle.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Waffle,_Baytree_Waffle_House,_Remerton.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "Brussels waffle.jpg — [cipher] (Wikimedia Commons), CC BY-SA 2.0. المصدر: https://commons.wikimedia.org/wiki/File:Brussels_waffle.jpg | الرخصة: https://creativecommons.org/licenses/by-sa/2.0/ | تصغير وتحويل إلى WebP.",
+          "title": "File:Waffle, Baytree Waffle House, Remerton.jpg"
         },
         {
-          "img": "img/f-mahajeb.webp",
+          "img": "img/easy-food-ice-cream.webp",
           "a": [
-            "محاجب",
-            "محجبة"
+            "آيس كريم",
+            "ايس كريم",
+            "آيسكريم",
+            "ايسكريم",
+            "بوظة",
+            "بوظه",
+            "جيلاتي",
+            "مثلجات"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B06",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "libraryDownloaded": true,
+          "reviewRequired": true,
+          "source": "https://commons.wikimedia.org/wiki/File:Ice_cream_in_cones.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "Ice cream in cones.jpg — AlphaLemur (Wikimedia Commons), CC BY-SA 4.0. المصدر: https://commons.wikimedia.org/wiki/File:Ice_cream_in_cones.jpg | الرخصة: https://creativecommons.org/licenses/by-sa/4.0/ | قصّ وتصغير وتحويل إلى WebP.",
+          "title": "File:Apple cake with vanilla ice cream 2.jpg"
         },
         {
-          "img": "img/f-bastilla.webp",
+          "img": "img/easy-food-cake.webp",
           "a": [
-            "بسطيلة",
-            "بسطيله",
-            "باستيلا",
-            "بسطيلا"
+            "كيك",
+            "كيكة",
+            "كعكة",
+            "كيكة شوكولاتة",
+            "تورتة",
+            "تورته",
+            "كيكة عيد ميلاد"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B08",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "libraryDownloaded": true,
+          "reviewRequired": true,
+          "source": "https://commons.wikimedia.org/wiki/File:Chocolate_birthday_cake.jpg",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "Chocolate birthday cake.jpg — Ruth Hartnup from Vancouver, Canada (Wikimedia Commons), CC BY 2.0. المصدر: https://commons.wikimedia.org/wiki/File:Chocolate_birthday_cake.jpg | الرخصة: https://creativecommons.org/licenses/by/2.0/ | تصغير وتحويل إلى WebP.",
+          "title": "File:Piece of chocolate cake on a white plate decorated with chocolate sauce.jpg"
         },
         {
-          "img": "img/f-harira.webp",
+          "img": "img/stage3-food-donut.webp",
           "a": [
-            "حريرة",
-            "حريره",
-            "شوربة حريرة"
+            "دونات"
           ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B09",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-araies.webp",
-          "a": [
-            "عرايس",
-            "عرايس لحمة"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B10",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-kofta.webp",
-          "a": [
-            "كفتة",
-            "كفته",
-            "كباب",
-            "كباب كفتة",
-            "سيخ كفتة"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B11",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-shishbarak.webp",
-          "a": [
-            "شيش برك",
-            "شيشبرك"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B12",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-qursan.webp",
-          "a": [
-            "قرصان",
-            "قرصانة"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B15",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-marqooq.webp",
-          "a": [
-            "مرقوق"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B16",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-masoub.webp",
-          "a": [
-            "معصوب",
-            "معصوب بالموز"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B18",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-mutabbaq.webp",
-          "a": [
-            "مطبق",
-            "مطبّق"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B19",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-maamoul.webp",
-          "a": [
-            "معمول",
-            "معمول بالتمر"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B20",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-basbousa.webp",
-          "a": [
-            "بسبوسة",
-            "بسبوسه",
-            "نمورة",
-            "بسبوسا"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B21",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-luqaimat.webp",
-          "a": [
-            "لقيمات",
-            "لقمة القاضي"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B22",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-balaleet.webp",
-          "a": [
-            "بلاليط",
-            "بالاليط"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B23",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-tharid.webp",
-          "a": [
-            "ثريد",
-            "ثريدة"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B24",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-jalebi.webp",
-          "a": [
-            "زلابية",
-            "زلابيا",
-            "جلابي"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B25",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-ricepudding.webp",
-          "a": [
-            "رز بلبن",
-            "أرز بحليب",
-            "رز بحليب",
-            "ارز بحليب"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B26",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-muhallabia.webp",
-          "a": [
-            "مهلبية",
-            "مهلبيه",
-            "محلبية"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B27",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-halawetjibn.webp",
-          "a": [
-            "حلاوة الجبن",
-            "حلاوة الجبنة",
-            "حلاوه الجبن"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B28",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-kleija.webp",
-          "a": [
-            "كليجا",
-            "كليجة",
-            "كلايجا"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:B29",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-mashawi.webp",
-          "a": [
-            "مشاوي",
-            "مشويات",
-            "مشاوي مشكلة"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:C16",
-          "difficulty": "easy"
+          "difficulty": "easy",
+          "credit": "Evan-Amos — Public domain (Wikimedia Commons)",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Glazed-Donut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Glazed-Donut.jpg",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "title": "File:Glazed-Donut.jpg",
+          "imageChanges": "تصغير وتحويل إلى WebP"
         },
         {
           "img": "img/f-kunafa.webp",
@@ -2301,17 +2189,6 @@
           "difficulty": "easy"
         },
         {
-          "img": "img/f-umali.webp",
-          "a": [
-            "ام علي",
-            "أم علي",
-            "ام على"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:C23",
-          "difficulty": "easy"
-        },
-        {
           "img": "img/f-qatayef.webp",
           "a": [
             "قطايف",
@@ -2322,225 +2199,64 @@
           "difficulty": "easy"
         },
         {
-          "img": "img/f-sambousek.webp",
+          "img": "img/f-basbousa.webp",
           "a": [
-            "سمبوسة",
-            "سمبوسك",
-            "سمبوسه",
-            "سمبوسا"
+            "بسبوسة",
+            "بسبوسه",
+            "نمورة",
+            "بسبوسا"
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:C25",
+          "source": "user-sheet:B21",
           "difficulty": "easy"
         },
         {
-          "img": "img/f-fatteh.webp",
+          "img": "img/f-maamoul.webp",
           "a": [
-            "فتة",
-            "فته",
-            "فتة حمص",
-            "فتة بالحمص"
+            "معمول",
+            "معمول بالتمر"
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:C26",
+          "source": "user-sheet:B20",
           "difficulty": "easy"
         },
         {
-          "img": "img/f-lentilsoup.webp",
+          "img": "img/f-luqaimat.webp",
           "a": [
-            "عدس",
-            "شوربة عدس",
-            "شوربة العدس"
+            "لقيمات",
+            "لقمة القاضي"
           ],
           "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:C27",
+          "source": "user-sheet:B22",
           "difficulty": "easy"
         },
         {
-          "img": "img/f-okra.webp",
           "a": [
-            "بامية",
-            "باميه",
-            "بامية باللحم"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:C28",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/f-tajine.webp",
-          "a": [
-            "طاجن",
-            "طاجين",
-            "طاجن لحم"
-          ],
-          "credit": "صورة مولّدة بالذكاء الاصطناعي (مُحسَّنة الجودة)",
-          "source": "user-sheet:C29",
-          "difficulty": "easy"
-        },
-        {
-          "img": "img/library-92f0993c093f3229f23fc213.webp",
-          "a": [
-            "بيتزا"
+            "فشار",
+            "بوشار",
+            "بوب كورن",
+            "بوبكورن",
+            "ذرة مفرقعة"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Vegetarian_Pizza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Vegetarian_Pizza.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Petar Milošević",
-          "title": "File:Vegetarian Pizza.jpg"
+          "img": "img/easy-food-popcorn.webp",
+          "credit": "Popcorn in a bowl.jpg — Ziongarage (Wikimedia Commons), CC0 1.0. المصدر: https://commons.wikimedia.org/wiki/File:Popcorn_in_a_bowl.jpg | الرخصة: https://creativecommons.org/publicdomain/zero/1.0/ | تصغير وتحويل إلى WebP.",
+          "source": "https://commons.wikimedia.org/wiki/File:Popcorn_in_a_bowl.jpg",
+          "license": "CC0 1.0"
         },
         {
-          "img": "img/library-14e50f96edc2e7e0fb1dfc6e.webp",
           "a": [
-            "سوشي"
+            "شوكولاتة",
+            "شوكولاته",
+            "شوكولا",
+            "شوكلاطة",
+            "لوح شوكولاتة"
           ],
           "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Sashimi_of_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sashimi_of_S%C3%A3o_Paulo.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Wilfredo Rodríguez (Wilfredor)",
-          "title": "File:Sashimi of São Paulo.jpg"
-        },
-        {
-          "img": "img/library-6cf65efbab4f594fc451312d.webp",
-          "a": [
-            "آيس كريم"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Apple_cake_with_vanilla_ice_cream_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg",
-          "license": "CC0",
-          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "credit": "W.carter",
-          "title": "File:Apple cake with vanilla ice cream 2.jpg"
-        },
-        {
-          "img": "img/library-bd289840e55de55017387d9f.webp",
-          "a": [
-            "كيك"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg",
-          "license": "CC0",
-          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "credit": "Daria Yakovleva   Minor edits made by  Subsidiary account",
-          "title": "File:Piece of chocolate cake on a white plate decorated with chocolate sauce.jpg"
-        },
-        {
-          "img": "img/library-afdfd4d01060c23ecacafa86.webp",
-          "a": [
-            "تاكو"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/7/73/001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg",
-          "license": "CC BY-SA 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-          "credit": "Larry Miller",
-          "title": "File:001 Tacos de carnitas, carne asada y al pastor.jpg"
-        },
-        {
-          "img": "img/library-a930d9f7a4c8b09f50a45ad8.webp",
-          "a": [
-            "بطاطا مقلية"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cajun_fries_from_Popeyes_Louisiana_Kitchen%2C_Stratford%2C_Ontario%2C_2025-08-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Cajun_fries_from_Popeyes_Louisiana_Kitchen,_Stratford,_Ontario,_2025-08-04.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Chris Woodrich",
-          "title": "File:Cajun fries from Popeyes Louisiana Kitchen, Stratford, Ontario, 2025-08-04.jpg"
-        },
-        {
-          "img": "img/library-f07e1c09880fd9b53f37099e.webp",
-          "a": [
-            "لازانيا"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/0/06/Meaty_Lasagna_8of8_%288736299782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Meaty_Lasagna_8of8_(8736299782).jpg",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-          "credit": "Breville USA",
-          "title": "File:Meaty Lasagna 8of8 (8736299782).jpg"
-        },
-        {
-          "img": "img/library-22a26a6cc99be728db856b64.webp",
-          "a": [
-            "بان كيك"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
-          "license": "CC0",
-          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "credit": "Mae Mu",
-          "title": "File:Foodiesfeed.com pouring-honey-on-pancakes-with-walnuts.jpg"
-        },
-        {
-          "img": "img/library-a3798bad2e21caecf38dbe00.webp",
-          "a": [
-            "وافل"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Waffle%2C_Baytree_Waffle_House%2C_Remerton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Waffle,_Baytree_Waffle_House,_Remerton.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Michael Rivera",
-          "title": "File:Waffle, Baytree Waffle House, Remerton.jpg"
-        },
-        {
-          "img": "img/stage3-food-donut.webp",
-          "a": [
-            "دونات"
-          ],
-          "difficulty": "easy",
-          "credit": "Evan-Amos — Public domain (Wikimedia Commons)",
-          "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Glazed-Donut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Glazed-Donut.jpg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "title": "File:Glazed-Donut.jpg",
-          "imageChanges": "تصغير وتحويل إلى WebP"
-        },
-        {
-          "img": "img/library-06829d1d78b059874ba76f8d.webp",
-          "a": [
-            "كرواسون"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Croissants_au_beurre_%2818953292873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Croissants_au_beurre_(18953292873).jpg",
-          "license": "CC0",
-          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "credit": "Herry Wibisono ( herryway )",
-          "title": "File:Croissants au beurre (18953292873).jpg"
+          "img": "img/easy-food-chocolate.webp",
+          "credit": "Cooking chocolate, broken bar.jpg — SKopp (Wikimedia Commons), CC BY-SA 3.0. المصدر: https://commons.wikimedia.org/wiki/File:Cooking_chocolate%2C_broken_bar.jpg | الرخصة: https://creativecommons.org/licenses/by-sa/3.0/ | قصّ وتصغير وتحويل إلى WebP.",
+          "source": "https://commons.wikimedia.org/wiki/File:Cooking_chocolate%2C_broken_bar.jpg",
+          "license": "CC BY-SA 3.0"
         }
       ]
     },
