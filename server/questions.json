@@ -3178,21 +3178,6 @@
           "title": "File:Bedford J1 Ambulance 1966.jpg"
         },
         {
-          "img": "img/library-ec21126c23619ccce0b7f679.webp",
-          "a": [
-            "سيارة إطفاء"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bea_Kyle_Standing_Fire_Engine_and_Pickle_1924%2C_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bea_Kyle_Standing_Fire_Engine_and_Pickle_1924,_edited.jpg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "Herbert A. French",
-          "title": "File:Bea Kyle Standing Fire Engine and Pickle 1924, edited.jpg"
-        },
-        {
           "img": "img/library-1980c9cfbbd2a896395a4701.webp",
           "a": [
             "سيارة شرطة"
@@ -3206,21 +3191,6 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "ThibautRe",
           "title": "File:Swedish police car with lights on.jpg"
-        },
-        {
-          "img": "img/library-836c25d2a8f533d529bc5b34.webp",
-          "a": [
-            "قطار"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/e/ed/UBTZ_2TE116UM-022_Cagaan_Had_-_Sumangijn_Zoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:UBTZ_2TE116UM-022_Cagaan_Had_-_Sumangijn_Zoo.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Kabelleger / David Gubler",
-          "title": "File:UBTZ 2TE116UM-022 Cagaan Had - Sumangijn Zoo.jpg"
         },
         {
           "img": "img/library-b85357f0605a2e8ef5f2598a.webp",
@@ -3296,51 +3266,6 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
           "credit": "user:AngMoKio",
           "title": "File:Porsche race car Verschuur amk.jpg"
-        },
-        {
-          "img": "img/library-43de04a0b24eb5405e14f814.webp",
-          "a": [
-            "سيارة رياضية"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/5/52/Porsche_911%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Porsche_911,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3904).jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Matti Blume",
-          "title": "File:Porsche 911, 70 Years Porsche Sports Car, Berlin (1X7A3904).jpg"
-        },
-        {
-          "img": "img/library-73b92866f891d63e35225231.webp",
-          "a": [
-            "سيارة مكشوفة"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/4/49/D%C3%BClmen%2C_Kirchspiel%2C_VW_1303_--_2017_--_2279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_VW_1303_--_2017_--_2279.jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Dietmar Rabich",
-          "title": "File:Dülmen, Kirchspiel, VW 1303 -- 2017 -- 2279.jpg"
-        },
-        {
-          "img": "img/library-94f868f37b263e366de5453f.webp",
-          "a": [
-            "سيارة ليموزين"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/5/52/Udet_U_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Udet_U_8.jpg",
-          "license": "Public domain",
-          "licenseUrl": "",
-          "credit": "Unknown photographer, 1926 or earlier",
-          "title": "File:Udet U 8.jpg"
         },
         {
           "img": "img/library-b428a81b17425256597f63c3.webp",
@@ -3435,7 +3360,12 @@
         {
           "img": "img/library-abe3a2524567f95037d4fc70.webp",
           "a": [
-            "هليكوبتر"
+            "هليكوبتر",
+            "مروحية",
+            "طائرة مروحية",
+            "هيليكوبتر",
+            "هيلكوبتر",
+            "helicopter"
           ],
           "difficulty": "easy",
           "libraryDownloaded": true,
@@ -3491,21 +3421,6 @@
           "licenseUrl": "",
           "credit": "George Chernilevsky",
           "title": "File:Submarine M-296 2016 G2.jpg"
-        },
-        {
-          "img": "img/library-3c5c64a2f2c9b92c095f5abd.webp",
-          "a": [
-            "جرار زراعي"
-          ],
-          "difficulty": "easy",
-          "libraryDownloaded": true,
-          "reviewRequired": true,
-          "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/Tractor_New_Holland_T6.165_plowing_%28Zadobrova%2C_Ljubljana%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tractor_New_Holland_T6.165_plowing_(Zadobrova,_Ljubljana).jpg",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "credit": "Petar Milošević",
-          "title": "File:Tractor New Holland T6.165 plowing (Zadobrova, Ljubljana).jpg"
         },
         {
           "img": "img/library-65639a14999b34dabeb1b1f4.webp",
