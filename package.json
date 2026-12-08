@@ -1,6 +1,6 @@
 {
   "name": "alard-game",
-  "version": "3.2.0",
+  "version": "4.0.0-alpha.1",
   "scripts": {
     "start": "node server.js",
     "folder": "node scripts/build-from-folder.js",

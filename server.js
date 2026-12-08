@@ -9,6 +9,7 @@ app.use(express.static(pub));
 
 const qFile = path.join(__dirname, 'server/questions.json');
 const Q = JSON.parse(fs.readFileSync(fs.existsSync(qFile) ? qFile : path.join(__dirname, 'server/fallback.json'), 'utf8')).categories;
+app.get('/api/solo-categories',(req,res)=>res.json(Q.filter(c=>c.items.length).map(c=>({n:c.n,e:c.e,i:c.items.map(x=>[x.img,...x.a])}))));
 app.get('/api/credits',(req,res)=>res.json(Q.flatMap(c=>c.items.filter(x=>x.credit).map(x=>({credit:x.credit})))));
 const CH = require('./server/chars.json');
 console.log('الفئات:', Q.length, fs.existsSync(qFile) ? '(صور حقيقية)' : '(إيموجي احتياطي)');
