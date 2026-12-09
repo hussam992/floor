@@ -6,9 +6,10 @@ BASE=os.getenv('FLOOR_BASE_URL','http://127.0.0.1:3000')
 MOCK="""
 window.speechSessions=[];
 window.speechStartsHang=0;
+window.speechStartsFlicker=0;
 class FakeSR {
  constructor(){speechSessions.push(this)}
- start(){if(speechStartsHang){if(speechStartsHang>0)speechStartsHang--;return}queueMicrotask(()=>this.onstart?.())}
+ start(){if(speechStartsHang){if(speechStartsHang>0)speechStartsHang--;return}queueMicrotask(()=>{this.onstart?.();if(speechStartsFlicker){if(speechStartsFlicker>0)speechStartsFlicker--;this.onend?.()}else{this.onaudiostart?.()}})}
  abort(){this.killed=true}
 }
 window.SpeechRecognition=window.webkitSpeechRecognition=FakeSR;
@@ -32,7 +33,9 @@ with sync_playwright() as p:
     contexts=[b.new_context(viewport={'width':width,'height':height},is_mobile=True,has_touch=True,service_workers='block') for width,height in [(375,667),(390,844),(360,740)]]
     for cx in contexts: cx.add_init_script(MOCK)
     solo,a,z=[cx.new_page() for cx in contexts]
-    for page in (solo,a,z): page.goto(BASE)
+    for page in (solo,a,z):
+        page.goto(BASE)
+        expect(page.locator('#build')).to_have_text('MIC-2')
     solo.locator('#solo').click();solo.locator('#easy').click()
     solo.locator('#pn').fill('فردي');solo.locator('#pgo').click()
     solo.locator('button[data-i]').first.click();solo.evaluate('speechStartsHang=1');solo.locator('.tile.can').first.click()
@@ -79,9 +82,9 @@ with sync_playwright() as p:
     waiting = z if current==a else a
     state(waiting,'idle')
     current.locator('#mic').click();state(current,'off')
-    current.evaluate('speechStartsHang=-1');current.locator('#mic').click();state(current,'starting');state(current,'error')
+    current.evaluate('speechStartsFlicker=-1');current.locator('#mic').click();state(current,'error')
     expect(current.locator('#micStatus')).to_contain_text('إعادة المحاولة')
-    current.evaluate('speechStartsHang=0');current.locator('#mic').click();state(current,'listening')
+    current.evaluate('speechStartsFlicker=0');current.locator('#mic').click();state(current,'listening')
     speak(current,'جواب خاطئ');expect(current.locator('#heard')).to_contain_text('خاطئ')
     speak(current,'جواب خاطئ باس')
     expect(current.locator('#fl')).to_contain_text('تخطي')
