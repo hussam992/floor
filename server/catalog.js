@@ -20,6 +20,11 @@ function loadCatalog() {
       ...categories.map(category => {
         if (category.n === 'معالم')
           return { ...category, items: [...category.items, ...worldLandmarks].filter(item => !excluded.has(item.img)).concat(items) };
+        if (category.n === 'فواكه') return { ...category, items: category.items.map(card => {
+          if (card.img === 'img/library-a37185be855c6af63a50017c.webp') return { ...card, a: [...card.a,'توت','توت ابيض','توت الشجر'] };
+          if (['img/fruit-01.webp','img/fruit-22.webp'].includes(card.img)) return { ...card, a: card.a.filter(name=>name!=='توت') };
+          return card;
+        }) };
         if (category.n === 'لوحات مرورية') return require('./traffic-easy.json');
         if (category.n === 'آلات موسيقية') return require('./instruments-easy.json');
         if (category.n === 'أعلام') return prepareFlags(category, require('./arab-flags-extra.json'));
