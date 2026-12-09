@@ -132,9 +132,9 @@ button:disabled{opacity:.35}
 </head>
 <body>
 <div id="app"></div>
-<script src="answers.js?v=sign1"></script>
-<script src="voice-input.js?v=sign1"></script>
-<script src="nearby-audio.js?v=sign1"></script>
+<script src="answers.js?v=voice4"></script>
+<script src="voice-input.js?v=voice4"></script>
+<script src="nearby-audio.js?v=voice4"></script>
 <script src="chars.js" onerror="void 0"></script>
 <script>
 const categoryArt = (name) => { if(name==='خرائط البلدان')return '<span aria-hidden="true">🗺️</span>'; if(name==='خضار')return '<span aria-hidden="true">🥕</span>'; if(name==='ألعاب وتسلية')return '<span aria-hidden="true">🧩</span>'; const key = {"حيوانات": "animals", "أعلام": "flags", "أكلات": "food", "طعام": "food", "فواكه": "fruit", "مركبات": "vehicles", "لوحات مرورية": "signs", "معالم": "landmarks", "اختراعات": "inventions", "آلات موسيقية": "music", "موسيقى": "music", "مهن": "jobs", "رياضات": "sports", "رياضة": "sports"}[name]; return typeof key === "string" && /^[a-z]+$/.test(key) ? `<img class="cat-art" src="/icons/categories/${key}.webp" alt="" aria-hidden="true">` : ""; };
@@ -236,7 +236,7 @@ async function doInstall(){if(!deferredInstall)return;deferredInstall.prompt();a
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 function menu(msg){
  app.innerHTML=`<img class="hero-icon" src="icons/icon-192.png" alt="شعار الأرض"><h1>الأرض</h1><p class="sub">لوحة المنافسة والذكاء</p>
- <div class="v3hero">الموسم الأول · ساحة الأبطال · <span id="build">SIGN-1</span></div><button class="y" id="fr">👥 العب مع الأصدقاء</button><button id="solo">⚔️ مغامرة فردية</button><button id="practice">🎯 اختبر نفسك</button><button id="ach">🏅 إنجازاتي</button>${CREDITS.length?'<button id="cr">📷 مصادر الصور</button>':''}<div class="msg">${msg||''}</div>
+ <div class="v3hero">الموسم الأول · ساحة الأبطال · <span id="build">VOICE-4</span></div><button class="y" id="fr">👥 العب مع الأصدقاء</button><button id="solo">⚔️ مغامرة فردية</button><button id="practice">🎯 اختبر نفسك</button><button id="ach">🏅 إنجازاتي</button>${CREDITS.length?'<button id="cr">📷 مصادر الصور</button>':''}<div class="msg">${msg||''}</div>
  <p class="sub" style="font-size:13px">أجب بصوتك عن الصورة المعروضة. التخطي يخصم 3 ثوانٍ. من تنتهي ساعته يخسر مربعاته.</p>${installHtml()}`;
  $('#solo').onclick=chooseLevel;$('#practice').onclick=choosePractice;$('#ach').onclick=()=>{let a=stats();app.innerHTML=`<h1>إنجازاتي</h1><div class="msg">${a.xp} XP · ${a.wins} انتصار · ${a.games} مباراة<br>${a.wins?'🏅 أول انتصار':'🔒 أول انتصار'} · ${a.xp>=100?'🏆 محارب':'🔒 محارب'}</div><button id="bk">رجوع</button>`;$('#bk').onclick=()=>menu()};if($('#cr'))$('#cr').onclick=credits;if($('#inst'))$('#inst').onclick=doInstall;$('#fr').onclick=()=>{return window.MP?MP.open():menu('وضع الأصدقاء يعمل عند تشغيل السيرفر فقط (npm start)')};
 }
@@ -464,6 +464,6 @@ Promise.all([
  fetch('/api/credits').then(r=>r.json()).then(j=>{CREDITS=j}).catch(()=>{})
 ]).then(()=>menu());
 </script>
-<script src="mp.js?v=sign1" onerror="void 0"></script>
+<script src="mp.js?v=voice4" onerror="void 0"></script>
 </body>
 </html>

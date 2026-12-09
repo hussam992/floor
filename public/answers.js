@@ -325,6 +325,59 @@ function nearMatches(transcript, options) {
   }
   return owners.size === 1 && owners.has(options.current);
 }
+// One observed recognizer substitution at a time. Do not fold ف/ق
+// into the general phonetic key: doing so would merge distinct cards.
+function oneFaQafSwap(value) {
+  const candidates = [];
+  for (let i = 0; i < value.length; i++) {
+    const letter = value[i];
+    if (letter === 'ف' || letter === 'ق') {
+      candidates.push(value.slice(0, i) + (letter === 'ف' ? 'ق' : 'ف') + value.slice(i + 1));
+    }
+  }
+  return candidates;
+}
+function recognitionRepair(transcript, options) {
+  if (!options.current) return false;
+  const index = categoryIndex(options);
+  if (!index) return false;
+  const tokens = heardPhrase(transcript);
+  const heard = tokens.join(' ');
+  if (!tokens.length || tokens.length > 5 || knownOtherAnswer(heard, options)
+      || tokens.some(token => !/^[ء-ي]+$/.test(token) || negators.has(token)
+        || prohibition.has(token) || speedNumbers.has(token) || token === 'سرعه')) return false;
+
+  // The phone sometimes turns the isolated "جل" into "أجل". Apply that
+  // repair only for the radish answer, with the normal unique-ending check.
+  if (norm(transcript) === 'اجل' && index.exact.get('فجل')?.has(options.current)) {
+    return partialMatches('جل', options);
+  }
+  const alternatives = oneFaQafSwap(heard);
+  if (!alternatives.length) return false;
+  const key = phoneticKey(heard), owners = new Set(), eligible = new Set();
+  const addOwners = (collection, cards) => {for (const card of cards ?? []) collection.add(card);};
+
+  if (tokens.length === 1 && arabicEnding.test(heard)) {
+    if (shortGeneric.has(key)) return false;
+    addOwners(owners,index.shortEndOwners.get(key));
+    for (const alternate of alternatives) {
+      const edge = phoneticKey(alternate);
+      addOwners(owners,index.shortEndOwners.get(edge));
+      if (!shortGeneric.has(edge)) addOwners(eligible,index.shortEnds.get(edge));
+    }
+  } else {
+    if (tokens.length === 1) {
+      if (genericKey.has(key)) return false;
+      addOwners(owners,index.fragments.get(key));
+    }
+    for (const alternate of alternatives) {
+      if (protectedNearPhrases.has(alternate) || genericKey.has(phoneticKey(alternate))) continue;
+      addOwners(owners,index.exact.get(alternate));
+      addOwners(eligible,index.exact.get(alternate));
+    }
+  }
+  return owners.size === 1 && owners.has(options.current) && eligible.has(options.current);
+}
 function childMatches(transcript, aliases, options) {
   const tokens = heardPhrase(transcript);
   const heard = tokens.join(' ');
@@ -350,7 +403,7 @@ function decideVoice(alternatives, aliases, options = {}) {
   if (matches(alternatives, aliases)) return 'answer';
   if (options.childPronunciation === true && childMatches(alternatives[0], aliases, options)) return 'answer';
   if (best === null && options.final === true
-      && (partialMatches(alternatives[0], options) || nearMatches(alternatives[0], options))) return 'answer';
+      && (partialMatches(alternatives[0], options) || recognitionRepair(alternatives[0], options) || nearMatches(alternatives[0], options))) return 'answer';
   if (best === 'weak' || alternatives.some(t => passKind(t) === 'strong')) return 'pass';
   // When the top transcription explicitly says bus, an alternate باس alone
   // should not cost the player time on an unrelated question.
