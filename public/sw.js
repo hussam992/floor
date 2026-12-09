@@ -1,5 +1,5 @@
 // Service Worker — يُسرّع التحميل ويسمح بتثبيت اللعبة. الاتصال اللحظي (Socket.IO) لا يُخزَّن أبداً.
-const V = 'alard-v4-alpha6-stage3-match1', SHELL = ['/', '/index.html', '/mp.js?v=match1', '/answers.js?v=match1', '/voice-input.js?v=match1', '/nearby-audio.js?v=match1', '/chars.js', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
+const V = 'alard-v4-alpha6-stage3-veg1', SHELL = ['/', '/index.html', '/mp.js?v=veg1', '/answers.js?v=veg1', '/voice-input.js?v=veg1', '/nearby-audio.js?v=veg1', '/chars.js', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

@@ -9,7 +9,7 @@ app.use(express.static(pub));
 
 const { categories: Q, hasPhotos } = require('./server/catalog').loadCatalog();
 app.get('/api/solo-categories',(req,res)=>res.json(Q.filter(c=>c.items.length).map(c=>({n:c.n,e:c.e,i:c.items.map(x=>[x.img,...x.a])}))));
-app.get('/api/credits',(req,res)=>res.json(Q.flatMap(c=>c.items.filter(x=>x.credit).map(x=>({credit:x.credit})))));
+app.get('/api/credits',(req,res)=>res.json(Q.flatMap(c=>c.items.filter(x=>x.credit).map(x=>({credit:x.credit,source:x.source,licenseUrl:x.licenseUrl})))));
 const CH = require('./server/chars.json');
 console.log('الفئات:', Q.length, hasPhotos ? '(صور حقيقية)' : '(إيموجي احتياطي)');
 

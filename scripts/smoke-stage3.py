@@ -35,12 +35,14 @@ with sync_playwright() as p:
     solo,a,z=[cx.new_page() for cx in contexts]
     for page in (solo,a,z):
         page.goto(BASE)
-        expect(page.locator('#build')).to_have_text('MATCH-1')
+        expect(page.locator('#build')).to_have_text('VEG-1')
         page.evaluate("""async()=>{const cats=await (await fetch('/api/solo-categories')).json();
-          window.fixtureAnswers=Object.fromEntries(cats.flatMap(c=>c.i.map(i=>[i[0],i[1]])));}""")
+          window.fixtureAnswers=Object.fromEntries(cats.flatMap(c=>c.i.map(i=>[i[0],i[1]])));
+          window.fixtureCategories=Object.fromEntries(cats.map(c=>[c.n,c.i.length]));}""")
+    assert solo.evaluate("fixtureCategories['خضار']===40 && fixtureCategories['معالم']===30")
     solo.locator('#solo').click();solo.locator('#easy').click()
     solo.locator('#pn').fill('فردي');solo.locator('#pgo').click()
-    solo.locator('button[data-i]').first.click();solo.evaluate('speechStartsHang=1');solo.locator('.tile.can').first.click()
+    solo.get_by_role('button', name='خضار').click();solo.evaluate('speechStartsHang=1');solo.locator('.tile.can').first.click()
     state(solo,'starting');state(solo,'listening')
     assert solo.evaluate('speechSessions.length===2 && speechSessions[0].killed')
     assert solo.locator('#mic').bounding_box()['y'] < solo.locator('#pic').bounding_box()['y']
@@ -69,7 +71,7 @@ with sync_playwright() as p:
     z.locator('#cd').fill(code);z.locator('#jn').click()
     a.locator('#go').click()
     for page in (a,z):
-        for i in range(10): page.locator('button[data-k]').first.click()
+        for i in range(10): page.locator('button[data-k]').filter(has_text='خضار').click()
         page.locator('#ok').click()
     for _ in range(30):
         ready=next((page for page in (a,z) if page.locator('.tile.can').count()),None)
