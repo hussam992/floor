@@ -6,6 +6,10 @@ from playwright.sync_api import sync_playwright, expect
 BASE=os.getenv('FLOOR_BASE_URL','http://127.0.0.1:3000')
 MOCK="""
 window.speechSessions=[];
+window.testVisibility='visible';
+Object.defineProperty(document,'visibilityState',{configurable:true,get:()=>window.testVisibility});
+window.setTestHidden=hidden=>{window.testVisibility=hidden?'hidden':'visible';document.dispatchEvent(new Event('visibilitychange'))};
+window.captureCount=()=>speechSessions.filter(x=>x.capturing&&!x.killed).length;
 window.speechStartsHang=0;
 window.speechStartsFlicker=0;
 window.announcements=[];
@@ -13,7 +17,7 @@ window.SpeechSynthesisUtterance=class {constructor(text){this.text=text}};
 Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>[],speak:u=>{if(u.volume!==0)announcements.push(u)},cancel:()=>{}},configurable:true});
 class FakeSR {
  constructor(){speechSessions.push(this)}
- start(){if(speechStartsHang){if(speechStartsHang>0)speechStartsHang--;return}queueMicrotask(()=>{this.onstart?.();if(speechStartsFlicker){if(speechStartsFlicker>0)speechStartsFlicker--;this.onend?.()}else{this.onaudiostart?.()}})}
+ start(){if(speechStartsHang){if(speechStartsHang>0)speechStartsHang--;return}queueMicrotask(()=>{this.onstart?.();if(speechStartsFlicker){if(speechStartsFlicker>0)speechStartsFlicker--;this.onend?.()}else{this.capturing=true;this.onaudiostart?.()}})}
  abort(){this.killed=true}
 }
 window.SpeechRecognition=window.webkitSpeechRecognition=FakeSR;
@@ -36,7 +40,7 @@ with sync_playwright() as p:
     solo,a,z=[cx.new_page() for cx in contexts]
     for page in (solo,a,z):
         page.goto(BASE)
-        expect(page.locator('#build')).to_have_text('FOOD-2')
+        expect(page.locator('#build')).to_have_text('MIC-BG-1')
         page.evaluate("""async()=>{const cats=await (await fetch('/api/solo-categories')).json();
           window.fixtureAnswers=Object.fromEntries(cats.flatMap(c=>c.i.map(i=>[i[0],i[1]])));
           window.fixtureCategories=Object.fromEntries(cats.map(c=>[c.n,c.i.length]));}""")
@@ -58,6 +62,12 @@ with sync_playwright() as p:
     assert solo.get_by_role('button',name='تشغيل أو إيقاف الميكروفون').count()==1
     solo.locator('#mic').click();state(solo,'off')
     solo.locator('#mic').click();state(solo,'listening')
+    solo.evaluate('setTestHidden(true)');state(solo,'off')
+    assert solo.evaluate('captureCount()')==0
+    hidden_starts=solo.evaluate('speechSessions.length')
+    solo.wait_for_timeout(280)
+    assert solo.evaluate('speechSessions.length')==hidden_starts
+    solo.evaluate('setTestHidden(false)');state(solo,'listening')
     solo.evaluate('speechSessions.at(-1).onspeechstart()');state(solo,'speech')
     expect(solo.locator('#mic .bars i')).to_have_count(9)
     solo.evaluate('speechSessions.at(-1).onspeechend()');state(solo,'processing')
@@ -80,6 +90,14 @@ with sync_playwright() as p:
     a.locator('#mk').click()
     code=a.locator('.top b').first.inner_text()
     z.locator('#cd').fill(code);z.locator('#jn').click()
+    a.locator('#mt2').click()
+    expect(a.locator('#mtst')).to_contain_text('أستمع')
+    a.evaluate("window.dispatchEvent(new Event('pagehide'))")
+    assert a.evaluate('captureCount()')==0
+    starts=a.evaluate('speechSessions.length')
+    a.evaluate("window.dispatchEvent(new Event('pageshow'))")
+    a.wait_for_timeout(250)
+    assert a.evaluate('speechSessions.length')==starts
     a.locator('#go').click()
     for page in (a,z):
         for i in range(10): page.locator('button[data-k]').filter(has_text='لوحات مرورية').click()
@@ -98,6 +116,12 @@ with sync_playwright() as p:
     current=next(page for page in (a,z) if page.locator('#mic').get_attribute('data-state')=='listening')
     waiting = z if current==a else a
     state(waiting,'idle')
+    current.evaluate('setTestHidden(true)');state(current,'off')
+    assert current.evaluate('captureCount()')==0
+    starts=current.evaluate('speechSessions.length')
+    current.wait_for_timeout(400)
+    assert current.evaluate('speechSessions.length')==starts
+    current.evaluate('setTestHidden(false)');state(current,'listening')
     current.locator('#mic').click();state(current,'off')
     current.evaluate('speechStartsFlicker=-1');current.locator('#mic').click();state(current,'error')
     expect(current.locator('#micStatus')).to_contain_text('إعادة المحاولة')
@@ -114,6 +138,10 @@ with sync_playwright() as p:
     count=current.evaluate('speechSessions.length')
     current.locator('#mic').click();state(current,'listening')
     assert current.evaluate('speechSessions.length')==count+1
+    current.evaluate('setTestHidden(true)');state(current,'off')
+    assert current.evaluate('captureCount()')==0
+    current.evaluate('setTestHidden(false)');state(current,'nearby')
+    current.locator('#mic').click();state(current,'listening')
     current.locator('#ps').click();state(current,'nearby')
     assert current.evaluate('announcements.length')==0
     current.locator('#mic').click();state(current,'listening')

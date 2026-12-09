@@ -5,6 +5,9 @@ from playwright.sync_api import sync_playwright, expect
 URL = os.getenv('FLOOR_BASE_URL', 'http://127.0.0.1:3000')
 MOCK = """
 window.skipMicInstances=[];
+window.testVisibility='visible';
+Object.defineProperty(document,'visibilityState',{configurable:true,get:()=>window.testVisibility});
+window.setTestHidden=hidden=>{window.testVisibility=hidden?'hidden':'visible';document.dispatchEvent(new Event('visibilitychange'))};
 window.skipMicBusyUntil=0;
 window.skipMicDeny=false;
 window.skipClockOffset=0;
@@ -44,6 +47,12 @@ with sync_playwright() as p:
     page.locator('#ps').click()
     expect(count).to_have_text('صورة 2 من 40')
     assert page.evaluate('skipMicBusyStarts >= 1')
+    page.evaluate('setTestHidden(true)')
+    attempts=page.evaluate('skipMicInstances.length')
+    assert page.evaluate('skipMicInstances.every(x=>!x.captured)')
+    page.wait_for_timeout(750)
+    assert page.evaluate('skipMicInstances.length')==attempts
+    page.evaluate('setTestHidden(false)')
     expect(mic, 'manual skip should recover without a microphone tap').to_have_attribute('data-state', 'listening', timeout=2500)
     page.evaluate("skipMicSay('تخطي')")
     expect(count).to_have_text('صورة 3 من 40')
@@ -53,6 +62,9 @@ with sync_playwright() as p:
     mic.click()
     attempts = page.evaluate('skipMicInstances.length')
     page.wait_for_timeout(950)
+    expect(mic).to_have_attribute('data-state', 'off')
+    assert page.evaluate('skipMicInstances.length') == attempts
+    page.evaluate('setTestHidden(true);setTestHidden(false)')
     expect(mic).to_have_attribute('data-state', 'off')
     assert page.evaluate('skipMicInstances.length') == attempts
     page.locator('#ps').click()

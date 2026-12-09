@@ -1,0 +1,30 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const {createPageLifecycle} = require('../public/voice-input');
+
+test('visibility and page-cache navigation suspend voice exactly once', () => {
+  const doc = new EventTarget(), win = new EventTarget();
+  doc.visibilityState = 'visible';
+  const page = createPageLifecycle(doc, win);
+  const changes = [], unsubscribe = page.subscribe(active => changes.push(active));
+  const visibility = state => { doc.visibilityState = state; doc.dispatchEvent(new Event('visibilitychange')); };
+  assert.equal(page.isActive(), true);
+  visibility('hidden');
+  win.dispatchEvent(new Event('pagehide'));
+  visibility('visible');
+  assert.equal(page.isActive(), false);
+  assert.deepEqual(changes, [false]);
+  win.dispatchEvent(new Event('pageshow'));
+  assert.equal(page.isActive(), true);
+  assert.deepEqual(changes, [false, true]);
+  win.dispatchEvent(new Event('pagehide'));
+  assert.equal(page.isActive(), false);
+  visibility('hidden');
+  win.dispatchEvent(new Event('pageshow'));
+  assert.equal(page.isActive(), false);
+  visibility('visible');
+  assert.deepEqual(changes, [false, true, false, true]);
+  unsubscribe();
+  visibility('hidden');
+  assert.deepEqual(changes, [false, true, false, true]);
+});

@@ -22,7 +22,7 @@ with sync_playwright() as pw:
     page = b.new_page(viewport={'width':375,'height':667},is_mobile=True,has_touch=True)
     page.add_init_script(MOCK)
     page.goto(BASE)
-    expect(page.locator('#build')).to_have_text('FOOD-2')
+    expect(page.locator('#build')).to_have_text('MIC-BG-1')
     page.get_by_role('button',name='اختبر نفسك').click()
     page.locator('#practiceDuration').select_option('60')
     page.get_by_role('button',name='لوحات مرورية',exact=True).click()

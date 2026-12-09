@@ -132,10 +132,10 @@ button:disabled{opacity:.35}
 </head>
 <body>
 <div id="app"></div>
-<script src="answers.js?v=food2"></script>
-<script src="geo-deck.js?v=food2"></script>
-<script src="voice-input.js?v=food2"></script>
-<script src="nearby-audio.js?v=food2"></script>
+<script src="answers.js?v=micbg1"></script>
+<script src="geo-deck.js?v=micbg1"></script>
+<script src="voice-input.js?v=micbg1"></script>
+<script src="nearby-audio.js?v=micbg1"></script>
 <script src="chars.js" onerror="void 0"></script>
 <script>
 const categoryArt = (name) => { if(name==='خرائط البلدان')return '<span aria-hidden="true">🗺️</span>'; if(name==='خضار')return '<span aria-hidden="true">🥕</span>'; if(name==='ألعاب وتسلية')return '<span aria-hidden="true">🧩</span>'; const key = {"حيوانات": "animals", "أعلام": "flags", "أكلات": "food", "طعام": "food", "فواكه": "fruit", "مركبات": "vehicles", "لوحات مرورية": "signs", "معالم": "landmarks", "اختراعات": "inventions", "آلات موسيقية": "music", "موسيقى": "music", "مهن": "jobs", "رياضات": "sports", "رياضة": "sports"}[name]; return typeof key === "string" && /^[a-z]+$/.test(key) ? `<img class="cat-art" src="/icons/categories/${key}.webp" alt="" aria-hidden="true">` : ""; };
@@ -237,7 +237,7 @@ async function doInstall(){if(!deferredInstall)return;deferredInstall.prompt();a
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 function menu(msg){
  app.innerHTML=`<img class="hero-icon" src="icons/icon-192.png" alt="شعار الأرض"><h1>الأرض</h1><p class="sub">لوحة المنافسة والذكاء</p>
- <div class="v3hero">الموسم الأول · ساحة الأبطال · <span id="build">FOOD-2</span></div><button class="y" id="fr">👥 العب مع الأصدقاء</button><button id="solo">⚔️ مغامرة فردية</button><button id="practice">🎯 اختبر نفسك</button><button id="ach">🏅 إنجازاتي</button>${CREDITS.length?'<button id="cr">📷 مصادر الصور</button>':''}<div class="msg">${msg||''}</div>
+ <div class="v3hero">الموسم الأول · ساحة الأبطال · <span id="build">MIC-BG-1</span></div><button class="y" id="fr">👥 العب مع الأصدقاء</button><button id="solo">⚔️ مغامرة فردية</button><button id="practice">🎯 اختبر نفسك</button><button id="ach">🏅 إنجازاتي</button>${CREDITS.length?'<button id="cr">📷 مصادر الصور</button>':''}<div class="msg">${msg||''}</div>
  <p class="sub" style="font-size:13px">أجب بصوتك عن الصورة المعروضة. التخطي يخصم 3 ثوانٍ. من تنتهي ساعته يخسر مربعاته.</p>${installHtml()}`;
  $('#solo').onclick=chooseLevel;$('#practice').onclick=choosePractice;$('#ach').onclick=()=>{let a=stats();app.innerHTML=`<h1>إنجازاتي</h1><div class="msg">${a.xp} XP · ${a.wins} انتصار · ${a.games} مباراة<br>${a.wins?'🏅 أول انتصار':'🔒 أول انتصار'} · ${a.xp>=100?'🏆 محارب':'🔒 محارب'}</div><button id="bk">رجوع</button>`;$('#bk').onclick=()=>menu()};if($('#cr'))$('#cr').onclick=credits;if($('#inst'))$('#inst').onclick=doInstall;$('#fr').onclick=()=>{return window.MP?MP.open():menu('وضع الأصدقاء يعمل عند تشغيل السيرفر فقط (npm start)')};
 }
@@ -285,7 +285,7 @@ function playPractice(c,duration){
  }
  function finish(title,lastFeedback=''){
   if(!live)return;
-  live=false;clearInterval(timer);stopVoice();
+  live=false;unbindPage();clearInterval(timer);stopVoice();
   const elapsed=Math.min(duration,Math.floor((performance.now()-startedAt)/1000));
   app.innerHTML=`<h1>نتيجة الاختبار</h1><p class="sub">${ESC(c.n)} · ${ESC(title)}</p>
   <div class="top"><b class="practice-summary" id="practiceResult">${correct}</b><span>إجابات صحيحة · ${elapsed} ثانية</span></div>
@@ -320,9 +320,10 @@ function playPractice(c,duration){
  }
  function startVoice(){
   if(!SR){mic.disabled=true;setVoiceMeter('unsupported');return}
+  if(!FloorVoiceInput.pageActive()){setVoiceMeter('off');return}
   if(!live||!voiceOn){setVoiceMeter(voiceError?'error':'off',voiceError||undefined);return}
   const item=deck[index],q=index;
-  const current=()=>rec===session&&live&&voiceOn&&index===q;
+  const current=()=>rec===session&&live&&voiceOn&&index===q&&FloorVoiceInput.pageActive();
   let lang='ar-SA';try{lang=localStorage.getItem('fl_lang')||lang}catch{}
   const session=FloorVoiceInput.createSession({Recognizer:SR,lang,errors:voiceErrors,
    onState:(state,label)=>{
@@ -362,6 +363,10 @@ function playPractice(c,duration){
  mic.onclick=()=>{if(!checkClock())return;stopVoice();voiceOn=!voiceOn;voiceError='';mic.setAttribute('aria-pressed',String(voiceOn));heard.textContent='';startVoice()};
  $('#ps').onclick=()=>advance(false);
  $('#endPractice').onclick=()=>{if(checkClock())finish('أنهيت الاختبار')};
+ const unbindPage=FloorVoiceInput.onPageActivity(active=>{
+  if(!active){stopVoice();mic.setAttribute('aria-pressed','false');setVoiceMeter('off');return}
+  if(checkClock()){mic.setAttribute('aria-pressed',String(voiceOn));startVoice()}
+ });
  timer=setInterval(checkClock,100);
  show();
 }
@@ -428,16 +433,17 @@ function duel(opp,c,pFirst,of){return new Promise(res=>{
  const ui=()=>{if(shownQuestion!==k){shownQuestion=k;$('#heardSolo').textContent=''}[0,1].forEach(i=>{const e=$('#c'+i);e.textContent=Math.max(0,t[i]).toFixed(1);e.className='clock'+(turn==i?' on':'')+(t[i]<10?' low':'')});
   const s=cur()[0],pc=$('#pic'),nx=deck[((ordered?geoIndex:k)+1)%deck.length][0];$('#ps').disabled=!!turn;if(pc.dataset.k!==String(k)){pc.dataset.k=k;pulse('pic','pp');if(/^(img\/|https?:)/.test(nx))new Image().src=nx}
   if(turn){pc.textContent='🤔';pc.dataset.s=''}else if(/^(img\/|https?:)/.test(s)){if(pc.dataset.s!=s){pc.dataset.s=s;pc.innerHTML='<img src="'+s+'" alt="">'}}else pc.textContent=s;$('#fl').textContent=flash};
- const fin=()=>{if(!live)return;live=false;window.floorListening=false;clearInterval(iv);stopVoice();{const w=t[1]<=0;if(w)W++;w?(FX.win(),confetti()):(FX.lose(),shake());res(w)}};
+ const fin=()=>{if(!live)return;live=false;unbindPage();window.floorListening=false;clearInterval(iv);stopVoice();{const w=t[1]<=0;if(w)W++;w?(FX.win(),confetti()):(FX.lose(),shake());res(w)}};
  const hit=()=>{if(turn||!live)return false;const now=performance.now();t[turn]-=(now-last)/1000;last=now;if(t[0]<=0){fin();return false}flash='✅ إجابة صحيحة للصورة السابقة';window.floorListening=false;FX.correct();pulse('pic','ok');k++;turn=1;setBot();ui();syncVoice();return true};
  let lastTick=99,last=performance.now(),voiceOn=true,voiceQuestion=-1,voiceError='';
  const stopVoice=()=>{const old=rec;rec=null;voiceQuestion=-1;window.floorListening=false;if(old)old.kill()};
  const syncVoice=()=>{
  if(!SR){setVoiceMeter('unsupported');return}
+ if(!FloorVoiceInput.pageActive()){if(rec)stopVoice();setVoiceMeter('off');return}
  if(!live||turn||!voiceOn){if(rec)stopVoice();if(live)setVoiceMeter(!voiceOn?(voiceError?'error':'off'):'idle',!voiceOn&&voiceError?voiceError:undefined);return}
  if(rec&&voiceQuestion===k)return;if(rec)stopVoice();
  const q=k,aliases=cur().slice(1);
- const current=()=>rec===session&&live&&!turn&&k===q&&voiceOn;
+ const current=()=>rec===session&&live&&!turn&&k===q&&voiceOn&&FloorVoiceInput.pageActive();
  const session=FloorVoiceInput.createSession({Recognizer:SR,lang:localStorage.getItem('fl_lang')||'ar-SA',errors:voiceErrors,
  onState:(state,label)=>{
  if(!current())return;
@@ -453,6 +459,11 @@ function duel(opp,c,pFirst,of){return new Promise(res=>{
  }});
  rec=session;voiceQuestion=q;session.start();
  };
+ const unbindPage=FloorVoiceInput.onPageActivity(active=>{
+  if(!active){stopVoice();$('#mic')?.setAttribute('aria-pressed','false');setVoiceMeter('off')}
+  else if(live)$('#mic')?.setAttribute('aria-pressed',String(Boolean(SR&&voiceOn)));
+  // The next tick accounts for time spent away before reopening audio.
+ });
  const iv=setInterval(()=>{const now=performance.now();t[turn]-=(now-last)/1000;last=now;if(turn==0&&t[0]<=5&&t[0]>0&&Math.ceil(t[0])!=lastTick){lastTick=Math.ceil(t[0]);FX.tick()}
   if(turn&&Date.now()>=botAt){if(botPass){t[1]-=3;k++;flash=opp+' تخطى الصورة السابقة';FX.pass();setBot()}else{k++;turn=0;flash=opp+' أجاب عن الصورة السابقة';FX.turn()}}
   if(t[0]<=0||t[1]<=0)return fin();syncVoice();ui()},100);
@@ -474,6 +485,6 @@ Promise.all([
  fetch('/api/credits').then(r=>r.json()).then(j=>{CREDITS=j}).catch(()=>{})
 ]).then(()=>menu());
 </script>
-<script src="mp.js?v=food2" onerror="void 0"></script>
+<script src="mp.js?v=micbg1" onerror="void 0"></script>
 </body>
 </html>
