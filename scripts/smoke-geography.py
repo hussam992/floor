@@ -51,11 +51,11 @@ with sync_playwright() as p:
             answerer.emit('ans',{qid:old,txts:[clips.get(d.item)],final:true});
             d=await state;
           }
-          let start=0;
+          let sectionStart=0;
           for(const {key,count} of regions){
-            const same=shown.slice(start,start+count).every((x,i)=>x===previous[start+i]);
+            const same=shown.slice(sectionStart,sectionStart+count).every((x,i)=>x===previous[sectionStart+i]);
             if(round&&same)throw Error('Region did not reshuffle: '+key);
-            start+=count;
+            sectionStart+=count;
           }
           previous.splice(0,previous.length,...shown);
           results.push(label+': '+wanted.length+' in four regions, room '+(round+1));
