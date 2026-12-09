@@ -21,18 +21,32 @@ test('the map roster is 22 Arab League members, 24 European, then 24 other count
   assert.equal(deck.items.find(card => card.iso2==='TR').region,'world');
 });
 
-test('each new map is a distinct 560px lossless WebP downloaded from the credited public-domain locator maps', () => {
+test('each card has a distinct lossless WebP and a credited source and license', () => {
   const digests = new Set();
   for (const card of deck.items) {
-    assert.match(card.img,/^img\/map-locator-[a-z]{2}\.webp$/);
-    assert.equal(card.license,'Public domain');
-    assert.equal(card.author,'acidus99');
-    assert.match(card.licenseUrl,/github\.com\/acidus99\/Locator-Maps\/blob\/[a-f0-9]{40}\/README\.md#licenses$/);
-    assert.match(card.credit,/Locator Maps/);
-    assert.match(card.source,new RegExp('/svgs/'+card.iso2.toLowerCase()+'\\.svg$'));
+    const historical = card.iso2==='PS';
+    if (historical) {
+      assert.equal(card.img,'img/map-locator-ps-historical.webp');
+      assert.match(card.scope,/فلسطين التاريخية.*غرب نهر الأردن/);
+      assert.equal(card.a[0],'فلسطين');
+      assert.ok(card.a.includes('فلسطين التاريخية'));
+      assert.equal(card.license,'CC BY-SA 3.0');
+      assert.equal(card.author,'NordNordWest, Nableezy');
+      assert.equal(card.licenseUrl,'https://creativecommons.org/licenses/by-sa/3.0/');
+      assert.match(card.source,/commons\.wikimedia\.org\/wiki\/File:Mandatory_Palestine_location_map\.svg$/);
+      assert.match(card.credit,/وليست بيانًا لحدود حالية/);
+      assert.equal(card.view,'historical');
+    } else {
+      assert.match(card.img,/^img\/map-locator-[a-z]{2}\.webp$/);
+      assert.equal(card.license,'Public domain');
+      assert.equal(card.author,'acidus99');
+      assert.match(card.licenseUrl,/github\.com\/acidus99\/Locator-Maps\/blob\/[a-f0-9]{40}\/README\.md#licenses$/);
+      assert.match(card.credit,/Locator Maps/);
+      assert.match(card.source,new RegExp('/svgs/'+card.iso2.toLowerCase()+'\\.svg$'));
+      assert.ok(['contextual','regional'].includes(card.view));
+      if (['KW','BH','QA'].includes(card.iso2)) assert.equal(card.view,'regional');
+    }
     assert.match(card.sourceSha256,/^[a-f0-9]{64}$/);
-    assert.ok(['contextual','regional'].includes(card.view));
-    if (['KW','BH','QA','PS'].includes(card.iso2)) assert.equal(card.view,'regional');
     const bytes = fs.readFileSync(path.join(__dirname, '../public',card.img));
     assert.equal(bytes.subarray(0,4).toString(),'RIFF');
     assert.equal(bytes.subarray(8,12).toString(),'WEBP');
@@ -40,8 +54,8 @@ test('each new map is a distinct 560px lossless WebP downloaded from the credite
     assert.equal(bytes.subarray(12,16).toString(),'VP8L');
     assert.equal(bytes[20],0x2f);
     const packed = bytes.readUInt32LE(21);
-    assert.equal((packed & 0x3fff)+1,560);
-    assert.equal(((packed >>> 14) & 0x3fff)+1,560);
+    assert.equal((packed & 0x3fff)+1,historical ? 362 : 560);
+    assert.equal(((packed >>> 14) & 0x3fff)+1,historical ? 672 : 560);
     digests.add(createHash('sha256').update(bytes).digest('hex'));
   }
   assert.equal(digests.size, deck.items.length);

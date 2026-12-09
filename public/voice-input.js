@@ -28,9 +28,15 @@
   }
   // Each attempt owns its recognizer and timers. A browser can accept start()
   // without ever emitting start, end, or error (notably on mobile).
+  // Native audio can remain busy briefly after aborting the question's old
+  // recognizer. Record external session stops so a new question can recover
+  // from this short handover without treating it as a missing microphone.
+  const recentSessionStops = new WeakMap();
+  const handoverErrors = new Set(['audio-capture', 'aborted', 'network', 'handover-busy']);
+  const handoverWindowMs = 1000, handoverDelays = [220, 440];
   function createSession({ Recognizer, lang, errors, onState, onText,
-    timeoutMs = 2000, retryMs = 120, stableMs = 700, schedule = setTimeout, cancel = clearTimeout }) {
-    let stopped = false, current = null, retry = null, failures = 0;
+    timeoutMs = 2000, retryMs = 120, stableMs = 700, schedule = setTimeout, cancel = clearTimeout, now = Date.now }) {
+    let stopped = false, current = null, retry = null, failures = 0, handover = false, handoverRetries = 0;
     const failLabel = 'تعذّر بدء الاستماع — اضغط المايك لإعادة المحاولة';
     function release(attempt, abort = true) {
       current = null;
@@ -44,6 +50,16 @@
     function finish(attempt, error, ended = false) {
       if (stopped || current !== attempt) return;
       release(attempt, !ended);
+      if (handover && !attempt.stable && (!error || handoverErrors.has(error))
+          && handoverRetries < handoverDelays.length) {
+        const wait = handoverDelays[handoverRetries++];
+        failures++;
+        onState('starting');
+        if (!stopped) retry = schedule(begin, wait);
+        return;
+      }
+      // Explicit permissions and unsupported language are terminal even
+      // during handover; never auto-repeat an access denial.
       if (error && Object.hasOwn(errors, error)) {
         onState('error', errors[error]);
         return;
@@ -72,6 +88,7 @@
         if (!active() || attempt.stable) return;
         attempt.stable = true;
         failures = 0;
+        handover = false;
         cancel(attempt.timer);
         cancel(attempt.stabilityTimer);
         listening();
@@ -103,15 +120,50 @@
         r.onend = () => finish(attempt, null, true);
         attempt.timer = schedule(() => finish(attempt), timeoutMs);
         r.start();
-      } catch { finish(attempt); }
+      } catch (error) { finish(attempt, error?.name === 'InvalidStateError' ? 'handover-busy' : null); }
     }
-    return { start: begin, kill() {
-      stopped = true;
-      cancel(retry);
-      if (current) release(current);
-    } };
+    return {
+      start() {
+        if (stopped || current || retry !== null) return;
+        const lastStop = recentSessionStops.get(Recognizer);
+        const age = now() - lastStop;
+        handover = age >= 0 && age <= handoverWindowMs;
+        // Keep the first start synchronous for browsers that require the
+        // player's tap. Only the transient recovery attempts are delayed.
+        begin();
+      },
+      kill() {
+        stopped = true;
+        cancel(retry);
+        if (current) {
+          if (current.rec) recentSessionStops.set(Recognizer, now());
+          release(current);
+        }
+      }
+    };
   }
-  const api = { read, createSession };
+  // Some recognizers prepend the answer they just emitted for the
+  // preceding card, even on the new session. Filter it only when it is a
+  // complete leading phrase and isn't a legitimate prefix of the new card.
+  function cleanPracticeResult(output, prior, current, normalize) {
+    if (!prior.length) return output;
+    const currentKeys = current.map(normalize);
+    const eligible = new Set(prior.map(normalize).filter(key =>
+      key.replace(/ /g,'').length >= 4 && !currentKeys.some(value => value === key || value.startsWith(key+' '))));
+    if (!eligible.size) return output;
+    const width = Math.max(...[...eligible].map(key=>key.split(' ').length));
+    const strip = value => {
+      const tokens = value.trim().split(/\s+/);
+      for (let n = Math.min(width,tokens.length); n > 0; n--) {
+        if (eligible.has(normalize(tokens.slice(0,n).join(' ')))) return tokens.slice(n).join(' ');
+      }
+      return value;
+    };
+    const candidates = [...new Set(output.candidates.map(strip).filter(Boolean))];
+    if (!candidates.length) return null;
+    return {...output,latest:strip(output.latest)||candidates[0],candidates};
+  }
+  const api = { read, createSession, cleanPracticeResult };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.FloorVoiceInput = api;
 })();

@@ -186,22 +186,26 @@
       "view": "regional"
     },
     {
-      "img": "img/map-locator-ps.webp",
+      "img": "img/map-locator-ps-historical.webp",
       "a": [
         "فلسطين",
         "دولة فلسطين",
-        "Palestine"
+        "Palestine",
+        "فلسطين التاريخية",
+        "Historical Palestine",
+        "Mandatory Palestine"
       ],
       "region": "arab",
       "iso2": "PS",
       "difficulty": "easy",
-      "credit": "فلسطين · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
-      "author": "acidus99",
-      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ps.svg",
-      "license": "Public domain",
-      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
-      "sourceSha256": "9f991cd3a6e4f68f240f7a4f309fe5840419c7cd67e270876356c2250805a046",
-      "view": "regional"
+      "credit": "فلسطين التاريخية (فترة الانتداب البريطاني، غرب نهر الأردن) · Wikimedia Commons: NordNordWest, Nableezy · CC BY-SA 3.0 · عُدّلت الألوان وأزيلت حدود التقسيمات الداخلية؛ الخريطة تاريخية وليست بيانًا لحدود حالية.",
+      "author": "NordNordWest, Nableezy",
+      "source": "https://commons.wikimedia.org/wiki/File:Mandatory_Palestine_location_map.svg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceSha256": "d8a77a4c71354d058e08c7d49759b9d4c427d1d34a51fd3e19b1a1e8f5be904b",
+      "view": "historical",
+      "scope": "فلسطين التاريخية (فترة الانتداب البريطاني، غرب نهر الأردن)"
     },
     {
       "img": "img/map-locator-lb.webp",
