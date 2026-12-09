@@ -29,15 +29,16 @@
   // Each attempt owns its recognizer and timers. A browser can accept start()
   // without ever emitting start, end, or error (notably on mobile).
   function createSession({ Recognizer, lang, errors, onState, onText,
-    timeoutMs = 2000, retryMs = 120, schedule = setTimeout, cancel = clearTimeout }) {
+    timeoutMs = 2000, retryMs = 120, stableMs = 700, schedule = setTimeout, cancel = clearTimeout }) {
     let stopped = false, current = null, retry = null, failures = 0;
     const failLabel = 'تعذّر بدء الاستماع — اضغط المايك لإعادة المحاولة';
     function release(attempt, abort = true) {
       current = null;
       cancel(attempt.timer);
+      cancel(attempt.stabilityTimer);
       const r = attempt.rec;
       if (!r) return;
-      r.onstart = r.onend = r.onerror = r.onresult = r.onspeechstart = r.onspeechend = null;
+      r.onstart = r.onaudiostart = r.onend = r.onerror = r.onresult = r.onspeechstart = r.onspeechend = null;
       if (abort) try { r.abort(); } catch {}
     }
     function finish(attempt, error, ended = false) {
@@ -47,7 +48,7 @@
         onState('error', errors[error]);
         return;
       }
-      if (!attempt.started && ++failures > 1) {
+      if (!attempt.stable && ++failures > 1) {
         onState('error', failLabel);
         return;
       }
@@ -59,27 +60,41 @@
       retry = null;
       onState('starting');
       if (stopped) return;
-      const attempt = { started: false, timer: null, rec: null };
+      const attempt = { signaled: false, listening: false, stable: false, timer: null, stabilityTimer: null, rec: null };
       current = attempt;
       const active = () => !stopped && current === attempt;
-      const started = () => {
-        if (!active() || attempt.started) return;
-        attempt.started = true;
+      const listening = () => {
+        if (!active() || attempt.listening) return;
+        attempt.listening = true;
+        onState('listening');
+      };
+      const stable = () => {
+        if (!active() || attempt.stable) return;
+        attempt.stable = true;
         failures = 0;
         cancel(attempt.timer);
-        onState('listening');
+        cancel(attempt.stabilityTimer);
+        listening();
+      };
+      const signaled = () => {
+        if (!active() || attempt.signaled || attempt.stable) return;
+        attempt.signaled = true;
+        // Some mobile engines emit start immediately followed by end. Do not
+        // reset the startup budget until the session settles or carries speech.
+        attempt.stabilityTimer = schedule(stable, stableMs);
       };
       try {
         const r = attempt.rec = new Recognizer();
-        r.lang = lang; r.continuous = true; r.interimResults = true; r.maxAlternatives = 10;
-        r.onstart = started;
-        r.onspeechstart = () => { if (active()) { started(); if (active()) onState('speech'); } };
-        r.onspeechend = () => { if (active()) onState('processing'); };
+        r.lang = lang; r.continuous = failures === 0; r.interimResults = true; r.maxAlternatives = 10;
+        r.onstart = signaled;
+        r.onaudiostart = () => { signaled(); if (active()) listening(); };
+        r.onspeechstart = () => { if (active()) { stable(); if (active()) onState('speech'); } };
+        r.onspeechend = () => { if (active() && attempt.listening) onState('processing'); };
         r.onresult = event => {
           if (!active()) return;
           const output = read(event);
           if (!output) return;
-          started();
+          stable();
           if (!active()) return;
           if (output.final) onState('listening');
           if (active()) onText(output);

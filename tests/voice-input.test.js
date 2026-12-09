@@ -88,3 +88,34 @@ test('canceling while a retry is queued stops it, and permission denial does not
   assert.equal(second.instances.length, 1);
   assert.deepEqual(second.events.at(-1), ['error', 'permission denied']);
 });
+
+
+test('immediate start/end flicker does not reset retry and uses a one-shot fallback', () => {
+  const { session, events, instances, advance } = fakeSession();
+  session.start();
+  assert.equal(instances[0].continuous, true);
+  instances[0].onstart();
+  advance(20);
+  instances[0].onend();
+  advance(120);
+  assert.equal(instances[1].continuous, false);
+  instances[1].onstart();
+  advance(20);
+  instances[1].onend();
+  advance(6000);
+  assert.equal(instances.length, 2);
+  assert.equal(events.at(-1)[0], 'error');
+});
+
+test('ordinary end after stable listening starts a fresh continuous session', () => {
+  const { session, events, instances, advance } = fakeSession();
+  session.start();
+  instances[0].onstart();
+  advance(700);
+  assert.equal(events.at(-1)[0], 'listening');
+  instances[0].onend();
+  advance(120);
+  assert.equal(instances.length, 2);
+  assert.equal(instances[1].continuous, true);
+  assert.equal(events.at(-1)[0], 'starting');
+});
