@@ -126,16 +126,18 @@ button:disabled{opacity:.35}
 .voice-meter[data-state="error"],.voice-meter[data-state="unsupported"]{color:#ffadb4}
 @media(prefers-reduced-motion:reduce){.voice-meter svg,.voice-meter .bars i{animation:none!important}}
 .practice-cats{grid-template-columns:repeat(2,minmax(0,1fr))}.practice-cats button{min-width:0;overflow-wrap:anywhere}.practice-summary{font-size:clamp(24px,7vw,34px)}
+.practice-clock{display:flex;justify-content:center;align-items:center;gap:10px;padding:6px 12px;border-radius:12px;background:#10312b;border:1px solid var(--green);color:#6ff2b1;font-size:15px;font-weight:700}.practice-clock strong{font-size:clamp(24px,7vw,34px);font-variant-numeric:tabular-nums}.practice-clock.low{background:#431d28;border-color:var(--red);color:#ffb9c0}
+.practice-stats{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:13px;text-align:center}.practice-stats b{font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
 <div id="app"></div>
-<script src="answers.js?v=hero1"></script>
-<script src="voice-input.js?v=hero1"></script>
-<script src="nearby-audio.js?v=hero1"></script>
+<script src="answers.js?v=geo1"></script>
+<script src="voice-input.js?v=geo1"></script>
+<script src="nearby-audio.js?v=geo1"></script>
 <script src="chars.js" onerror="void 0"></script>
 <script>
-const categoryArt = (name) => { if(name==='خضار')return '<span aria-hidden="true">🥕</span>'; if(name==='أبطال ومقاتلون')return '<span aria-hidden="true">🦸</span>'; const key = {"حيوانات": "animals", "أعلام": "flags", "أكلات": "food", "طعام": "food", "فواكه": "fruit", "مركبات": "vehicles", "لوحات مرورية": "signs", "معالم": "landmarks", "اختراعات": "inventions", "آلات موسيقية": "music", "موسيقى": "music", "مهن": "jobs", "رياضات": "sports", "رياضة": "sports"}[name]; return typeof key === "string" && /^[a-z]+$/.test(key) ? `<img class="cat-art" src="/icons/categories/${key}.webp" alt="" aria-hidden="true">` : ""; };
+const categoryArt = (name) => { if(name==='خرائط البلدان')return '<span aria-hidden="true">🗺️</span>'; if(name==='خضار')return '<span aria-hidden="true">🥕</span>'; if(name==='أبطال ومقاتلون')return '<span aria-hidden="true">🦸</span>'; const key = {"حيوانات": "animals", "أعلام": "flags", "أكلات": "food", "طعام": "food", "فواكه": "fruit", "مركبات": "vehicles", "لوحات مرورية": "signs", "معالم": "landmarks", "اختراعات": "inventions", "آلات موسيقية": "music", "موسيقى": "music", "مهن": "jobs", "رياضات": "sports", "رياضة": "sports"}[name]; return typeof key === "string" && /^[a-z]+$/.test(key) ? `<img class="cat-art" src="/icons/categories/${key}.webp" alt="" aria-hidden="true">` : ""; };
 let CATS=[
 {n:'حيوانات',e:'🐘',i:[['🐘','فيل'],['🦁','اسد','ليث'],['🐪','جمل','ناقة'],['🐧','بطريق'],['🦒','زرافة'],['🐒','قرد']]},
 {n:'فواكه',e:'🍎',i:[['🍎','تفاح','تفاحة'],['🍌','موز','موزة'],['🍉','بطيخ','جبس'],['🍇','عنب'],['🍓','فراولة','فريز'],['🍍','اناناس']]},
@@ -234,48 +236,79 @@ async function doInstall(){if(!deferredInstall)return;deferredInstall.prompt();a
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 function menu(msg){
  app.innerHTML=`<img class="hero-icon" src="icons/icon-192.png" alt="شعار الأرض"><h1>الأرض</h1><p class="sub">لوحة المنافسة والذكاء</p>
- <div class="v3hero">الموسم الأول · ساحة الأبطال · <span id="build">HERO-1</span></div><button class="y" id="fr">👥 العب مع الأصدقاء</button><button id="solo">⚔️ مغامرة فردية</button><button id="practice">🎯 اختبر نفسك</button><button id="ach">🏅 إنجازاتي</button>${CREDITS.length?'<button id="cr">📷 مصادر الصور</button>':''}<div class="msg">${msg||''}</div>
+ <div class="v3hero">الموسم الأول · ساحة الأبطال · <span id="build">GEO-1</span></div><button class="y" id="fr">👥 العب مع الأصدقاء</button><button id="solo">⚔️ مغامرة فردية</button><button id="practice">🎯 اختبر نفسك</button><button id="ach">🏅 إنجازاتي</button>${CREDITS.length?'<button id="cr">📷 مصادر الصور</button>':''}<div class="msg">${msg||''}</div>
  <p class="sub" style="font-size:13px">أجب بصوتك عن الصورة المعروضة. التخطي يخصم 3 ثوانٍ. من تنتهي ساعته يخسر مربعاته.</p>${installHtml()}`;
  $('#solo').onclick=chooseLevel;$('#practice').onclick=choosePractice;$('#ach').onclick=()=>{let a=stats();app.innerHTML=`<h1>إنجازاتي</h1><div class="msg">${a.xp} XP · ${a.wins} انتصار · ${a.games} مباراة<br>${a.wins?'🏅 أول انتصار':'🔒 أول انتصار'} · ${a.xp>=100?'🏆 محارب':'🔒 محارب'}</div><button id="bk">رجوع</button>`;$('#bk').onclick=()=>menu()};if($('#cr'))$('#cr').onclick=credits;if($('#inst'))$('#inst').onclick=doInstall;$('#fr').onclick=()=>{return window.MP?MP.open():menu('وضع الأصدقاء يعمل عند تشغيل السيرفر فقط (npm start)')};
 }
 function pickCat(cb){app.innerHTML=`<h1 style="font-size:26px">اختر فئتك المفضلة</h1><p class="sub">ستدافع عن هذه الفئة أمام الخصوم</p><div class="grid" style="grid-template-columns:repeat(2,1fr)">${CATS.map((c,i)=>`<button data-i="${i}" style="font-size:18px">${categoryArt(c.n)} ${c.n}</button>`).join('')}</div><button id="bk" style="background:#333">رجوع</button>`;document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>cb(+b.dataset.i));$('#bk').onclick=()=>menu()}
 const practiceCategoryArt=c=>categoryArt(c.n)||`<span aria-hidden="true">${ESC(c.e||'')}</span>`;
+const practiceDurations=[15,25,40,60];
+let practiceDuration=25;
+try{
+ const saved=Number(localStorage.getItem('fl_practice_seconds'));
+ if(practiceDurations.includes(saved))practiceDuration=saved;
+}catch{}
 function choosePractice(){
  const cards=CATS.filter(c=>c.i.length);
- app.innerHTML=`<h1>🎯 اختبر نفسك</h1><p class="sub">اختر مجالاً وأجب بصوتك عن صور من نفس المجال. حتى ١٠ صور، بدون خصم أو مؤقّت.</p>
+ app.innerHTML=`<h1>🎯 اختبر نفسك</h1><p class="sub">اختر مجالاً وأجب عن أكبر عدد من الصور قبل انتهاء الوقت. كم إجابة صحيحة بتقدر تجيب ورا بعض؟</p>
+ <div class="voice-settings"><label for="practiceDuration">وقت الاختبار</label><select id="practiceDuration">${practiceDurations.map(s=>`<option value="${s}"${s===practiceDuration?' selected':''}>${s} ثانية</option>`).join('')}</select></div>
  <div class="grid practice-cats">${cards.map((c,i)=>`<button data-practice-cat="${i}">${practiceCategoryArt(c)} ${ESC(c.n)}</button>`).join('')}</div><button id="bk">رجوع</button>`;
- document.querySelectorAll('[data-practice-cat]').forEach(b=>b.onclick=()=>playPractice(cards[+b.dataset.practiceCat]));
+ $('#practiceDuration').onchange=e=>{
+  const seconds=Number(e.target.value);
+  if(!practiceDurations.includes(seconds))return;
+  practiceDuration=seconds;try{localStorage.setItem('fl_practice_seconds',String(seconds))}catch{}
+ };
+ document.querySelectorAll('[data-practice-cat]').forEach(b=>b.onclick=()=>playPractice(cards[+b.dataset.practiceCat],practiceDuration));
  $('#bk').onclick=()=>menu();
 }
-function playPractice(c){
- const deck=shuffle(c.i).slice(0,10);
+function playPractice(c,duration){
+ const ordered=c.n==='أعلام'||c.n==='خرائط البلدان';
+ const deck=ordered?c.i.slice():shuffle(c.i);
  if(!deck.length)return choosePractice();
- let index=0,correct=0,skipped=0,rec=null,live=true,voiceOn=Boolean(SR),voiceError='';
- app.innerHTML=`<div class="top"><b>${practiceCategoryArt(c)} ${ESC(c.n)}</b><span id="practiceCount"></span><span id="practiceScore"></span></div>
+ let index=0,correct=0,skipped=0,streak=0,best=0,rec=null,live=true,voiceOn=Boolean(SR),voiceError='',timer=null,lastWrong='';
+ app.innerHTML=`<div class="top"><b>${practiceCategoryArt(c)} ${ESC(c.n)}</b><span id="practiceCount"></span></div>
+ <div class="practice-clock"><strong id="practiceClock" role="timer" aria-label="الثواني المتبقية" dir="ltr">${duration}</strong> <span>ثانية متبقية</span></div>
+ <div class="practice-stats"><span>صحيحة: <b id="practiceScore">0</b></span><span>ورا بعض: <b id="practiceStreak">0</b></span><span>أفضل سلسلة: <b id="practiceBest">0</b></span></div>
  ${voiceMeterHTML}<div class="pic" id="pic"></div><div class="msg duel-feedback" id="fl" role="status"></div>
  <div class="voice-context" id="heardSolo" role="status"></div><button class="r" id="ps">تخطّي الصورة</button><button id="endPractice">إنهاء الاختبار</button>`;
- const mic=$('#mic'),pic=$('#pic'),feedback=$('#fl'),heard=$('#heardSolo'),count=$('#practiceCount'),score=$('#practiceScore');
+ const mic=$('#mic'),pic=$('#pic'),feedback=$('#fl'),heard=$('#heardSolo'),count=$('#practiceCount'),score=$('#practiceScore'),
+  streakView=$('#practiceStreak'),bestView=$('#practiceBest'),clock=$('#practiceClock');
+ const startedAt=performance.now(),deadline=startedAt+duration*1000;
  function stopVoice(){
   const old=rec;rec=null;window.floorListening=false;if(old)old.kill();
  }
- function finish(lastFeedback=''){
+ function finish(title,lastFeedback=''){
   if(!live)return;
-  live=false;stopVoice();
-  const remaining=deck.length-index;
-  app.innerHTML=`<h1>نتيجة الاختبار</h1><p class="sub">${ESC(c.n)}</p>
-  <div class="top"><b class="practice-summary" id="practiceResult">${correct} / ${deck.length}</b><span>إجابات صحيحة</span></div>
-  <div class="msg">تخطّيت: ${skipped}${remaining?' · لم تُجَب: '+remaining:''}</div>
+  live=false;clearInterval(timer);stopVoice();
+  const elapsed=Math.min(duration,Math.floor((performance.now()-startedAt)/1000));
+  app.innerHTML=`<h1>نتيجة الاختبار</h1><p class="sub">${ESC(c.n)} · ${ESC(title)}</p>
+  <div class="top"><b class="practice-summary" id="practiceResult">${correct}</b><span>إجابات صحيحة · ${elapsed} ثانية</span></div>
+  <div class="msg">أفضل سلسلة: <b id="practiceResultBest">${best}</b> · تخطّيت: ${skipped}</div>
   ${lastFeedback?`<div class="msg" id="practiceLast">${ESC(lastFeedback)}</div>`:''}
   <button class="y" id="practiceReplay">أعد الاختبار بنفس المجال</button><button id="practiceChange">اختر مجالاً آخر</button><button id="practiceMenu">القائمة الرئيسية</button>`;
-  $('#practiceReplay').onclick=()=>playPractice(c);
+  $('#practiceReplay').onclick=()=>playPractice(c,duration);
   $('#practiceChange').onclick=choosePractice;
   $('#practiceMenu').onclick=()=>menu();
  }
+ function checkClock(){
+  if(!live)return false;
+  const remaining=deadline-performance.now();
+  if(remaining<=0){finish('انتهى الوقت');return false}
+  const seconds=String(Math.ceil(remaining/1000));
+  if(clock.textContent!==seconds)clock.textContent=seconds;
+  clock.parentElement.classList.toggle('low',remaining<=5000);
+  return true;
+ }
+ function renderScore(){
+  score.textContent=String(correct);streakView.textContent=String(streak);bestView.textContent=String(best);
+ }
  function advance(hit){
-  if(!live)return;
+  if(!checkClock())return;
   const note=hit?'✅ إجابة صحيحة!':'تم التخطي — الإجابة الصحيحة: '+deck[index][1];
-  stopVoice();if(hit){correct++;FX.correct()}else{skipped++;FX.pass()}
-  if(++index===deck.length)return finish(note);
+  stopVoice();
+  if(hit){correct++;streak++;best=Math.max(best,streak);FX.correct()}
+  else{skipped++;streak=0;FX.pass()}
+  if(++index===deck.length)return finish('أجبت أو تخطّيت كل الصور',note);
   show(note);
  }
  function startVoice(){
@@ -292,18 +325,21 @@ function playPractice(c){
     setVoiceMeter(state,label);
    },
    onText:out=>{
-    if(!current())return;
+    if(!current()||!checkClock())return;
     heard.textContent='سمعت: '+out.latest;
     const decision=FloorAnswers.decideVoice(out.candidates,item.slice(1),{childPronunciation:true,final:out.final,cards:c.i,current:item,getAliases:card=>card.slice(1)});
     if(decision==='pass')advance(false);
     else if(decision==='answer')advance(true);
-    else if(out.final)feedback.textContent='جرّب مرة ثانية، أو احكِ «تخطّي».';
+    else if(out.final&&lastWrong!==out.latest){
+     lastWrong=out.latest;streak=0;renderScore();
+     feedback.textContent='جرّب مرة ثانية، أو احكِ «تخطّي».';
+    }
    }
   });
   rec=session;session.start();
  }
  function show(note=''){
-  count.textContent='صورة '+(index+1)+' من '+deck.length;score.textContent='صح: '+correct;
+  lastWrong='';count.textContent='صورة '+(index+1)+' من '+deck.length;renderScore();
   heard.textContent='';feedback.textContent=note;
   const src=deck[index][0],next=deck[index+1]?.[0];
   if(/^(img\/|https?:\/\/)/.test(src)){
@@ -314,14 +350,16 @@ function playPractice(c){
   startVoice();
  }
  mic.setAttribute('aria-pressed',String(voiceOn));
- mic.onclick=()=>{stopVoice();voiceOn=!voiceOn;voiceError='';mic.setAttribute('aria-pressed',String(voiceOn));heard.textContent='';startVoice()};
+ mic.onclick=()=>{if(!checkClock())return;stopVoice();voiceOn=!voiceOn;voiceError='';mic.setAttribute('aria-pressed',String(voiceOn));heard.textContent='';startVoice()};
  $('#ps').onclick=()=>advance(false);
- $('#endPractice').onclick=()=>finish();
+ $('#endPractice').onclick=()=>{if(checkClock())finish('أنهيت الاختبار')};
+ timer=setInterval(checkClock,100);
  show();
 }
 function chooseLevel(){app.innerHTML=`<h1>مستوى الصعوبة</h1><button id="easy">سهل</button><button id="normal">متوسط</button><button id="hard">صعب</button><div class="voice-settings"><label for="slang">اللهجة</label><select id="slang">${['ar-SA','ar-JO','ar-PS','ar-EG','ar-AE','ar-IQ','ar-MA','ar-DZ','ar-TN','ar-LB','ar-SY'].map(l=>`<option ${l===(localStorage.getItem('fl_lang')||'ar-SA')?'selected':''}>${l}</option>`).join('')}</select></div><button id="bk">رجوع</button>`;$('#slang').onchange=e=>localStorage.setItem('fl_lang',e.target.value);Object.keys(levels).forEach(k=>$("#"+k).onclick=()=>{level=k;start()});$("#bk").onclick=()=>menu()}
 function start(){profile(()=>pickCat(start2))}
-function start2(ci){FX.intro();
+const soloGeoOffsets=new Map();
+function start2(ci){FX.intro();soloGeoOffsets.clear();
  cat=shuffle(Array.from({length:20},(_,i)=>CATS[i%CATS.length]));own=[...Array(20).keys()];P=Math.floor(Math.random()*20);
  {const rest=shuffle([...CH.keys()].filter(i=>i!=ME.face));faces=[];names=[];for(let o=0;o<20;o++){const f=o==P?ME.face:rest.pop();faces[o]=f;names[o]=o==P?ME.name:NAMES[f%NAMES.length]}}cat[P]=CATS[ci];W=0;window.__prev=null;board('اختر خصماً مجاوراً لمربعاتك (المضيئة)');
 }
@@ -360,16 +398,25 @@ function end(w,by){reward(w);if(w)setTimeout(confetti,300);
  $('#ag').onclick=start;$('#mn').onclick=()=>menu();
 }
 function duel(opp,c,pFirst,of){return new Promise(res=>{
- let t=[45,45],turn=pFirst?0:1,deck=shuffle(c.i),k=0,botAt=0,botPass=false,rec=null,live=true,flash='';
+ const ordered=c.ordered===true;
+ let geoMark=-1,geoIndex=0;
+ let t=[45,45],turn=pFirst?0:1,deck=ordered?c.i:shuffle(c.i),k=0,botAt=0,botPass=false,rec=null,live=true,flash='';
  const setBot=()=>{botAt=Date.now()+levels[level][0]+Math.random()*levels[level][1];botPass=Math.random()<levels[level][2]};if(turn)setBot();
- const cur=()=>deck[k%deck.length];
+ const cur=()=>{
+  if(!ordered)return deck[k%deck.length];
+  if(!turn&&geoMark!==k){
+   geoMark=k;geoIndex=soloGeoOffsets.get(c.n)||0;
+   soloGeoOffsets.set(c.n,(geoIndex+1)%deck.length);
+  }
+  return deck[geoIndex];
+ };
  app.innerHTML=`<div class="top"><span>فئة: ${categoryArt(c.n)} ${c.n}</span><span>خصمك: ${opp}</span></div>
  <div class="duel"><div>${fimg(faces[P],'pf')}${ESC(ME.name)}<div class="clock" id="c0"></div></div><div>${fimg(of,'pf')}${ESC(opp)}<div class="clock" id="c1"></div></div></div>
  ${voiceMeterHTML}<div class="pic" id="pic"></div><div class="msg duel-feedback" id="fl"></div>
  <div class="voice-context" id="heardSolo" role="status"></div><button class="r" id="ps">تخطي (−3 ثوانٍ)</button>`;
  let shownQuestion=-1;
  const ui=()=>{if(shownQuestion!==k){shownQuestion=k;$('#heardSolo').textContent=''}[0,1].forEach(i=>{const e=$('#c'+i);e.textContent=Math.max(0,t[i]).toFixed(1);e.className='clock'+(turn==i?' on':'')+(t[i]<10?' low':'')});
-  const s=cur()[0],pc=$('#pic'),nx=deck[(k+1)%deck.length][0];$('#ps').disabled=!!turn;if(pc.dataset.k!==String(k)){pc.dataset.k=k;pulse('pic','pp');if(/^(img\/|https?:)/.test(nx))new Image().src=nx}
+  const s=cur()[0],pc=$('#pic'),nx=deck[((ordered?geoIndex:k)+1)%deck.length][0];$('#ps').disabled=!!turn;if(pc.dataset.k!==String(k)){pc.dataset.k=k;pulse('pic','pp');if(/^(img\/|https?:)/.test(nx))new Image().src=nx}
   if(turn){pc.textContent='🤔';pc.dataset.s=''}else if(/^(img\/|https?:)/.test(s)){if(pc.dataset.s!=s){pc.dataset.s=s;pc.innerHTML='<img src="'+s+'" alt="">'}}else pc.textContent=s;$('#fl').textContent=flash};
  const fin=()=>{if(!live)return;live=false;window.floorListening=false;clearInterval(iv);stopVoice();{const w=t[1]<=0;if(w)W++;w?(FX.win(),confetti()):(FX.lose(),shake());res(w)}};
  const hit=()=>{if(turn||!live)return false;const now=performance.now();t[turn]-=(now-last)/1000;last=now;if(t[0]<=0){fin();return false}flash='✅ إجابة صحيحة!';window.floorListening=false;FX.correct();pulse('pic','ok');k++;turn=1;setBot();ui();syncVoice();return true};
@@ -417,6 +464,6 @@ Promise.all([
  fetch('/api/credits').then(r=>r.json()).then(j=>{CREDITS=j}).catch(()=>{})
 ]).then(()=>menu());
 </script>
-<script src="mp.js?v=hero1" onerror="void 0"></script>
+<script src="mp.js?v=geo1" onerror="void 0"></script>
 </body>
 </html>

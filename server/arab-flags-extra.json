@@ -1,0 +1,64 @@
+[
+  {
+    "img": "img/stage3-flag-mr.webp",
+    "a": [
+      "موريتانيا",
+      "موريطانيا",
+      "موريتانيه"
+    ],
+    "difficulty": "easy",
+    "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+    "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/mr.svg",
+    "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/mr.svg",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+    "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
+  },
+  {
+    "img": "img/stage3-flag-so.webp",
+    "a": [
+      "الصومال",
+      "صومال",
+      "الصومال الفيدرالية"
+    ],
+    "difficulty": "easy",
+    "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+    "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/so.svg",
+    "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/so.svg",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+    "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
+  },
+  {
+    "img": "img/stage3-flag-dj.webp",
+    "a": [
+      "جيبوتي",
+      "دجيبوتي",
+      "جمهورية جيبوتي"
+    ],
+    "difficulty": "easy",
+    "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+    "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/dj.svg",
+    "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/dj.svg",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+    "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
+  },
+  {
+    "img": "img/stage3-flag-km.webp",
+    "a": [
+      "جزر القمر",
+      "جزر قمر",
+      "اتحاد جزر القمر",
+      "كوموروس",
+      "كومورو"
+    ],
+    "difficulty": "easy",
+    "credit": "Panayiotis Lipiridis / flag-icons (MIT)",
+    "source": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/km.svg",
+    "sourcePage": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/flags/4x3/km.svg",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/lipis/flag-icons/blob/4612960fd030e9e37648ec0f0cd19a663e27831e/LICENSE",
+    "imageChanges": "تحويل متجه إلى WebP على لوحة موحّدة"
+  }
+]

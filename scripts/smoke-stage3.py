@@ -36,7 +36,7 @@ with sync_playwright() as p:
     solo,a,z=[cx.new_page() for cx in contexts]
     for page in (solo,a,z):
         page.goto(BASE)
-        expect(page.locator('#build')).to_have_text('HERO-1')
+        expect(page.locator('#build')).to_have_text('GEO-1')
         page.evaluate("""async()=>{const cats=await (await fetch('/api/solo-categories')).json();
           window.fixtureAnswers=Object.fromEntries(cats.flatMap(c=>c.i.map(i=>[i[0],i[1]])));
           window.fixtureCategories=Object.fromEntries(cats.map(c=>[c.n,c.i.length]));}""")
