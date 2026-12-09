@@ -35,7 +35,7 @@ with sync_playwright() as p:
     solo,a,z=[cx.new_page() for cx in contexts]
     for page in (solo,a,z):
         page.goto(BASE)
-        expect(page.locator('#build')).to_have_text('VOICE-3')
+        expect(page.locator('#build')).to_have_text('MATCH-1')
         page.evaluate("""async()=>{const cats=await (await fetch('/api/solo-categories')).json();
           window.fixtureAnswers=Object.fromEntries(cats.flatMap(c=>c.i.map(i=>[i[0],i[1]])));}""")
     solo.locator('#solo').click();solo.locator('#easy').click()
@@ -52,15 +52,13 @@ with sync_playwright() as p:
     solo.evaluate('speechSessions.at(-1).onspeechend()');state(solo,'processing')
     speak(solo,'سؤال مستحيل تماما');expect(solo.locator('#heardSolo')).to_contain_text('مستحيل')
     solo.evaluate('()=>{const on=speechSessions.at(-1).onresult; window.stale=()=>on({resultIndex:0,results:[[{transcript:"باس"}]]});}')
-    skipped_solo=answer(solo)
     speak(solo,'سؤال مستحيل تماما باس')
     expect(solo.locator('#fl')).to_contain_text('تم التخطي')
     expect(solo.locator('#heardSolo')).to_be_empty()
     solo.evaluate('stale()')
     expect(solo.locator('#heardSolo')).to_be_empty()
-    state(solo,'narrating')
-    assert solo.evaluate('announcements.map(u=>u.text)')==[skipped_solo]
-    solo.evaluate('announcements[0].onend()');state(solo,'listening')
+    assert solo.evaluate('announcements.length')==0
+    state(solo,'listening')
     speak(solo,answer(solo))
     expect(solo.locator('#fl')).to_contain_text('إجابة صحيحة')
     expect(solo.locator('#heardSolo')).to_be_empty()
@@ -91,20 +89,18 @@ with sync_playwright() as p:
     expect(current.locator('#micStatus')).to_contain_text('إعادة المحاولة')
     current.evaluate('speechStartsFlicker=0');current.locator('#mic').click();state(current,'listening')
     speak(current,'جواب خاطئ');expect(current.locator('#heard')).to_contain_text('خاطئ')
-    skipped_mp=answer(current)
     speak(current,'جواب خاطئ باس')
     expect(current.locator('#fl')).to_contain_text('تخطي')
     expect(current.locator('#heard')).to_be_empty()
-    state(current,'narrating')
-    assert current.evaluate('announcements.map(u=>u.text)')==[skipped_mp]
+    assert current.evaluate('announcements.length')==0
     assert waiting.evaluate('announcements.length')==0
-    current.evaluate('announcements[0].onend()');state(current,'listening')
+    state(current,'listening')
     current.locator('#nearby').click();state(current,'nearby')
     count=current.evaluate('speechSessions.length')
     current.locator('#mic').click();state(current,'listening')
     assert current.evaluate('speechSessions.length')==count+1
-    current.locator('#ps').click();state(current,'narrating')
-    current.evaluate('announcements.at(-1).onend()');state(current,'nearby')
+    current.locator('#ps').click();state(current,'nearby')
+    assert current.evaluate('announcements.length')==0
     current.locator('#mic').click();state(current,'listening')
     speak(current,answer(current))
     expect(current.locator('#fl')).to_contain_text('✅')
@@ -113,4 +109,4 @@ with sync_playwright() as p:
     state(current,'idle')
     waiting.evaluate("speechSessions.at(-1).onerror({error:'not-allowed'})")
     state(waiting,'error')
-    print('Stage 3 Chromium: solo and two real Socket.IO room clients; mic toggle, speech/processing, wrong → voice skip, correct answer, stale callback rejected, transcript reset, microphone denied; startup hangs recover or show a retryable error; spoken skips gate the mic; nearby mode opens only on tap.')
+    print('Stage 3 Chromium: solo and two real Socket.IO room clients; mic toggle, speech/processing, wrong → voice skip, correct answer, stale callback rejected, transcript reset, microphone denied; startup hangs recover or show a retryable error; skip answers stay silent; nearby mode opens only on tap; unique final answer fragments and dialect tolerance enabled.')

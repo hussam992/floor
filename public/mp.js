@@ -37,21 +37,16 @@ window.MP = (() => {
     sk.on('duel', d => {
       const changed = D?.qid !== d.qid || D?.turn !== d.turn;
       D = d; prog = false;
-      const skip = d.lastSkip;
-      if (skip?.id === d.qid && skip.player === me && heardSkip !== skip.id) {
-        heardSkip = skip.id; stopRec(); activeQuestion = null;
-        if (!FX.muted()) narrator.play(skip.answer, getLang());
-      }
       if (changed) nearby.close();
       drawDuel();
       if (D.id != fx.id) { fx = { id: D.id, turn: D.turn, flash: '', tk: 99 }; }
-      if (D.flash !== fx.flash) { fx.flash = D.flash; if (/✅/.test(D.flash)) { FX.correct(); pulse('pic', 'ok'); } else if (/تخطي/.test(D.flash) && !narrator.isBusy()) FX.pass(); }
+      if (D.flash !== fx.flash) { fx.flash = D.flash; if (/✅/.test(D.flash)) { FX.correct(); pulse('pic', 'ok'); } else if (/تخطي/.test(D.flash)) FX.pass(); }
       if (D.turn !== fx.turn) { fx.turn = D.turn; FX.turn(); }
       const mi = D.sides.indexOf(me); if (mi >= 0 && D.turn == mi && D.t[mi] <= 5 && D.t[mi] > 0 && Math.ceil(D.t[mi]) !== fx.tk) { fx.tk = Math.ceil(D.t[mi]); FX.tick(); }
     });
-    sk.on('duelEnd', d => { D = null; narrator.stop(); nearby.close(); window.floorToast(d.text);  if (d.winner == me) { wins++; FX.win(); confetti(); } else if (d.loser == me) { FX.lose(); shake(); } stopRec(); pick = null; msg = d.text; });
+    sk.on('duelEnd', d => { D = null;  nearby.close(); window.floorToast(d.text);  if (d.winner == me) { wins++; FX.win(); confetti(); } else if (d.loser == me) { FX.lose(); shake(); } stopRec(); pick = null; msg = d.text; });
     sk.on('over', d => { stopRec(); if (S && d.winner == S.names[me]) { FX.win(); confetti(); } app.innerHTML = `<h1>${d.winner == (S && S.names[me]) ? '🏆 أنت البطل!' : '🏆 البطل: ' + esc(d.winner)}</h1>${fimg(d.face, 'pf')}${d.reason == 'limit' ? `<div class="msg" style="font-size:14px">انتهت المبارزات (${d.max}) — الفوز لصاحب أكثر المربعات: ${d.squares}${d.tie ? ' (تعادل في المربعات فحُسم بعدد الانتصارات/القرعة)' : ''}</div>` : ''}${S ? progressHTML(S.own, S.names, me, wins, S.faces, S.cols) : ''}<button class="y" id="ag">القائمة الرئيسية</button>`; $('#ag').onclick = () => {sk.disconnect();sk=null;menu();}; });
-    sk.on('disconnect', () => {stopRec();narrator.stop();nearby.close();activeQuestion=null;setVoiceMeter('error','انقطع الاتصال');netStatus('انقطع الاتصال — نحاول الاستعادة…');});
+    sk.on('disconnect', () => {stopRec();nearby.close();activeQuestion=null;setVoiceMeter('error','انقطع الاتصال');netStatus('انقطع الاتصال — نحاول الاستعادة…');});
     sk.on('connect',()=>{netStatus('متصل',true);if(!sk.recovered && (L||S||D)){L=S=D=pick=null;prog=false;menu('تعذر استعادة الجلسة، انضم مجدداً');} });
     sk.io.on('reconnect_attempt',()=>netStatus('جارٍ إعادة الاتصال…')); 
   }
@@ -125,16 +120,11 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     $('#pg').onclick = () => { prog = true; app.innerHTML = progressHTML(S.own, S.names, me, wins, S.faces, S.cols) + '<button id="bk">رجوع</button>'; $('#bk').onclick = () => { prog = false; drawBoard(); }; };
     document.querySelectorAll('.tile.can').forEach(c => c.onclick = () => { sk.emit('pick', +c.dataset.i); pick = null; msg = ''; });
   }
-  let activeQuestion=null, shownQuestion=null, voiceOn=true, voiceError='', heardSkip='';
+  let activeQuestion=null, shownQuestion=null, voiceOn=true, voiceError='';
   const nearby=FloorNearbyAudio.createGate({onChange:()=>{
     stopRec();activeQuestion=null;
     if(D&&$('#mic')&&sk?.connected)drawDuel();
   }});
-  const narrator=FloorAnswerNarrator.createNarrator({synthesis:window.speechSynthesis,
-    Utterance:window.SpeechSynthesisUtterance,onBusy:busy=>{
-      if(busy){stopRec();activeQuestion=null;}
-      else if(D&&$('#mic')&&sk?.connected)drawDuel();
-    }});
   try { nearby.setEnabled(localStorage.getItem('fl_nearby')==='1'); } catch {}
   const nearbyButton=()=>`<button type="button" id="nearby" aria-pressed="${nearby.isEnabled()}" title="الميكروفون يستمع لفترة قصيرة عند الضغط عليه">لعب جنب بعض: ${nearby.isEnabled()?'شغّال':'متوقف'}</button>`;
   function bindNearbyButton(){
@@ -161,7 +151,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       if (mySide >= 0) {
         const mic=$('#mic');mic.disabled=!SR;mic.setAttribute('aria-pressed',String(Boolean(SR&&voiceOn)));
         mic.onclick=()=>{
-          if(!D||D.turn!==mySide||narrator.isBusy())return;
+          if(!D||D.turn!==mySide)return;
           $('#heard').textContent='';
           if(nearby.isEnabled()){
             if(voiceOn&&nearby.isOpen()){nearby.close();return;}
@@ -175,15 +165,14 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       }
     }
     if(shownQuestion!==D.qid){shownQuestion=D.qid;const heard=$('#heard');if(heard)heard.textContent=''}
-    const isMyTurn=mySide>=0&&D.turn===mySide, speaking=narrator.isBusy();
-    const canListen=Boolean(SR&&isMyTurn&&voiceOn&&!speaking&&nearby.canListen());
+    const isMyTurn=mySide>=0&&D.turn===mySide;
+    const canListen=Boolean(SR&&isMyTurn&&voiceOn&&nearby.canListen());
     $('#mic')?.setAttribute('aria-pressed',String(canListen));
     if(canListen){
       if(D.qid!==activeQuestion){stopRec();activeQuestion=D.qid;startRec();}
     }else{
       stopRec();activeQuestion=null;
       if(!SR)setVoiceMeter('unsupported');
-      else if(speaking)setVoiceMeter('narrating');
       else if(!isMyTurn)setVoiceMeter('idle');
       else if(!voiceOn)setVoiceMeter(voiceError?'error':'off',voiceError||undefined);
       else setVoiceMeter('nearby');
@@ -221,7 +210,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
   function startRec() {
     stopTest(); if (!SR) return setVoiceMeter('unsupported');
     const question=D.qid;let lastKey='';
-    const current=()=>D&&mySide>=0&&D.turn===mySide&&D.qid===question&&voiceOn&&!narrator.isBusy()&&nearby.canListen();
+    const current=()=>D&&mySide>=0&&D.turn===mySide&&D.qid===question&&voiceOn&&nearby.canListen();
     rec = makeRec({
       state: state=>{if(current())setVoiceMeter(state)},
       status: (m,k)=>{
@@ -234,8 +223,8 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       text: out=>{
         if(!current()||!sk.connected)return;
         const heard=$('#heard');if(heard)heard.textContent='سمعتُ: «'+out.latest+'»';
-        const key=JSON.stringify(out.candidates);if(key===lastKey)return;
-        lastKey=key;sk.emit('ans',{qid:question,txts:out.candidates});
+        const key=JSON.stringify([out.final,out.candidates]);if(key===lastKey)return;
+        lastKey=key;sk.emit('ans',{qid:question,txts:out.candidates,final:out.final});
       }
     });
   }

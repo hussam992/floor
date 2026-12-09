@@ -170,13 +170,90 @@ function matches(alternatives, aliases) {
   const compiled = compileAnswers(aliases);
   return alternatives.some(transcript => matchUtterance(transcript, compiled));
 }
-function decideVoice(alternatives, aliases) {
+// Optional accessibility match, after the normal matcher. Restrict it to the
+// best full hypothesis and two explicit letter pairs, never general fuzzy matching.
+const childPairs = new Set(['سث', 'ثس', 'زذ', 'ذز']);
+const categoryIndexes = new WeakMap();
+const phoneticKey = value => value.replace(/ث/g, 'س').replace(/ذ/g, 'ز');
+const arabicWord = /^[ء-ي]{3,}$/;
+const genericTokens = new Set(['صوره','لون','دوله','بلد','مدينه','برج','جسر','نهر','بحر','جبل','قلعه',
+  'مدرسه','بيت','بناء','مبنى','سياره','شاحنه','طياره','طائره','عجله','دراجه','حيوان','طير','طائر','فاكهه',
+  'اكل','طعام','اله','اداه','ممنوع','اشاره','علامه','لوحه','بدايه','نهايه','طريق','سرعه','يمين','يسار',
+  'كره','ملعب','كبير','صغير','جديد','قديم','كهربائي','موسيقي'].map(norm));
+const genericKey = new Set([...genericTokens].map(phoneticKey));
+function categoryIndex(options = {}) {
+  const { cards, getAliases } = options;
+  if (!Array.isArray(cards) || typeof getAliases !== 'function') return null;
+  let index = categoryIndexes.get(cards);
+  if (index) return index;
+  const exact = new Map(), fragments = new Map();
+  const add = (map, key, card) => {
+    if (!map.has(key)) map.set(key, new Set());
+    map.get(key).add(card);
+  };
+  for (const card of cards) {
+    for (const alias of compileAnswers(getAliases(card)).valid) {
+      add(exact, alias, card);
+      const addFragment = segment => {
+        const key = phoneticKey(segment);
+        if (arabicWord.test(segment) && !genericKey.has(key)) add(fragments, key, card);
+      };
+      const tokens = words(alias);
+      for (const token of tokens) {
+        if (!arabicWord.test(token) || genericTokens.has(token)) continue;
+        addFragment(token); // A distinctive word from a compound, first or later.
+        for (let n = 3; n < token.length; n++) {
+          addFragment(token.slice(0, n));
+          if (token.length >= 6) addFragment(token.slice(-n));
+        }
+      }
+    }
+  }
+  index = { exact, fragments };
+  categoryIndexes.set(cards, index);
+  return index;
+}
+function heardPhrase(transcript) {
+  const tokens = words(norm(transcript));
+  while (tokens.length > 1 && fillers.has(tokens[0])) tokens.shift();
+  return tokens;
+}
+function knownOtherAnswer(value, options) {
+  return [...(categoryIndex(options)?.exact.get(value) ?? [])].some(card => card !== options.current);
+}
+function partialMatches(transcript, options) {
+  if (!options.current || isPass(transcript)) return false;
+  const tokens = heardPhrase(transcript);
+  if (tokens.length !== 1 || !arabicWord.test(tokens[0]) || negators.has(tokens[0])
+      || genericKey.has(phoneticKey(tokens[0])) || knownOtherAnswer(tokens[0], options)) return false;
+  const owners = categoryIndex(options)?.fragments.get(phoneticKey(tokens[0]));
+  return owners?.size === 1 && owners.has(options.current);
+}
+function childMatches(transcript, aliases, options) {
+  const tokens = heardPhrase(transcript);
+  const heard = tokens.join(' ');
+  if (!/^[ء-ي][ء-ي 0-9]*$/.test(heard) || [...heard.replace(/[^ء-ي]/g, '')].length < 3
+      || tokens.some(token => negators.has(token)) || knownOtherAnswer(heard, options)) return false;
+  for (const alias of compileAnswers(aliases).valid) {
+    if (alias.length !== heard.length) continue;
+    let swaps = 0;
+    for (let i = 0; i < heard.length; i++) {
+      if (heard[i] === alias[i]) continue;
+      if (!childPairs.has(heard[i] + alias[i]) || ++swaps > 2) { swaps = 0; break; }
+    }
+    if (swaps) return true;
+  }
+  return false;
+}
+function decideVoice(alternatives, aliases, options = {}) {
   if (!Array.isArray(alternatives) || !alternatives.length) return null;
   // An explicit skip in the top hypothesis is intentional. For باس vs باص,
   // prefer an actual matching answer in the batch; otherwise allow the skip.
   const best = passKind(alternatives[0]);
   if (best === 'strong') return 'pass';
   if (matches(alternatives, aliases)) return 'answer';
+  if (options.childPronunciation === true && childMatches(alternatives[0], aliases, options)) return 'answer';
+  if (best === null && options.final === true && partialMatches(alternatives[0], options)) return 'answer';
   if (best === 'weak' || alternatives.some(t => passKind(t) === 'strong')) return 'pass';
   // When the top transcription explicitly says bus, an alternate باس alone
   // should not cost the player time on an unrelated question.

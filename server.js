@@ -70,20 +70,21 @@ io.on('connection', s => {
   });
   const side = R => { const D = R && R.D; if (!D) return -1; return R.pl[D.c].sid == s.id ? 0 : R.pl[D.d].sid == s.id ? 1 : -1; };
   s.on('ans', payload => {
-    const {qid,txts}=payload||{};
+    const {qid,txts,final}=payload||{};
     const R = room(s), D = R && R.D; if (!D || side(R) != D.turn || !Array.isArray(txts) || txts.length>14 || qid !== `${D.id}:${D.k}` || !txts.every(t=>typeof t==='string'&&t.length<=120)) return;
     if(!charge(R))return;
     const cur = D.deck[D.k % D.deck.length];
-    const decision=decideVoice(txts,cur.a);
+    const decision=decideVoice(txts,cur.a,{childPronunciation:true,final:final===true,
+      cards:D.cat.items,current:cur,getAliases:card=>card.a});
     if(decision==='pass')return passTurn(R,D);
     if(decision==='answer') {
-      markSeen(R,D); D.flash = '✅ ' + R.pl[D.sides[D.turn]].name + ': ' + cur.a[0]; D.k++; D.lastSkip = null; D.turn ^= 1; emit(R);
+      markSeen(R,D); D.flash = '✅ ' + R.pl[D.sides[D.turn]].name + ': ' + cur.a[0]; D.k++; D.turn ^= 1; emit(R);
     }
   });
   function passTurn(R,D){
     const it = D.deck[D.k % D.deck.length];
     markSeen(R,D); D.t[D.turn] -= 3; if(D.t[D.turn]<=0)return endDuel(R,D.turn);
-    D.k++;D.lastSkip = { id: `${D.id}:${D.k}`, player: D.sides[D.turn], answer: it.a[0] };
+    D.k++;
     D.flash = `⏭️ تخطي −3 ثوانٍ — الإجابة الصحيحة: ${it.a[0]}`;emit(R);
   }
   s.on('pass', qid => {
@@ -188,7 +189,7 @@ function startDuel(R, c, cell) {
   emit(R);
 }
 function charge(R){const D=R.D;if(!D)return false;const now=performance.now();D.t[D.turn]-=(now-D.last)/1000;D.last=now;if(D.t[D.turn]<=0){endDuel(R,D.turn);return false;}return true;}
-const emit = R => { const D = R.D; if (D) io.to(R.code).emit('duel', { id: D.id, qid: `${D.id}:${D.k}`, sides: D.sides, names: D.sides.map(i => R.pl[i].name), faces: D.sides.map(i => R.pl[i].face), t: D.t.map(x => Math.max(0, +x.toFixed(1))), turn: D.turn, item: D.deck[D.k % D.deck.length].img, cat: D.cat.e + ' ' + D.cat.n, flash: D.flash, lastSkip: D.lastSkip || null }); };
+const emit = R => { const D = R.D; if (D) io.to(R.code).emit('duel', { id: D.id, qid: `${D.id}:${D.k}`, sides: D.sides, names: D.sides.map(i => R.pl[i].name), faces: D.sides.map(i => R.pl[i].face), t: D.t.map(x => Math.max(0, +x.toFixed(1))), turn: D.turn, item: D.deck[D.k % D.deck.length].img, cat: D.cat.e + ' ' + D.cat.n, flash: D.flash }); };
 function endDuel(R, loserSide) { const D = R.D; clearInterval(D.iv); R.D = null; finish(R, D.c, D.cell, loserSide == 1, loserSide == 1 && R.pl[D.d].dc); }
 // الفائز يأخذ المربع المتنازع عليه فقط. إذا نزلت مربعات الخاسر عن نصف عدد مربعاته الابتدائي يُقصى وتنتقل كل مربعاته للفائز.
 function finish(R, c, cell, challengerWon, forfeit) {
