@@ -1,0 +1,141 @@
+{
+  "removed": [
+    "img/landmark-world-machu.webp",
+    "img/landmark-world-sagrada.webp",
+    "img/landmark-world-acropolis.webp",
+    "img/landmark-world-stonehenge.webp",
+    "img/landmark-world-chichen.webp",
+    "img/landmark-world-moai.webp",
+    "img/landmark-world-brandenburg.webp",
+    "img/landmark-world-angkor.webp"
+  ],
+  "items": [
+    {
+      "img": "img/landmark-easy-nabawi.webp",
+      "a": [
+        "المسجد النبوي",
+        "مسجد النبي",
+        "الحرم النبوي",
+        "القبة الخضراء",
+        "الجامع النبوي"
+      ],
+      "alt": "Green dome, Masjid e Nabawi, Medina, KSA.jpg",
+      "difficulty": "easy",
+      "credit": "Syed Wali Peeran — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_dome,_Masjid_e_Nabawi,_Medina,_KSA.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/landmark-easy-dome-rock.webp",
+      "a": [
+        "قبة الصخرة",
+        "مسجد قبة الصخرة",
+        "قبه الصخره",
+        "القبة الذهبية بالقدس"
+      ],
+      "alt": "Jerusalem DomeoftheRock J65 (cropped).JPG",
+      "difficulty": "easy",
+      "credit": "Ludvig14 — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_DomeoftheRock_J65_(cropped).JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/landmark-easy-mecca-clock.webp",
+      "a": [
+        "ساعة مكة",
+        "برج الساعة بمكة",
+        "ساعة مكه",
+        "برج ساعة مكة",
+        "أبراج البيت"
+      ],
+      "alt": "Abraj al bait Clock 4.jpg",
+      "difficulty": "easy",
+      "credit": "King Eliot — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Abraj_al_bait_Clock_4.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/landmark-easy-raouche.webp",
+      "a": [
+        "صخرة الروشة",
+        "صخور الروشة",
+        "الروشة",
+        "صخرة الروشه",
+        "صخرة بيروت"
+      ],
+      "alt": "Beirut-Rouche rock view1.jpg",
+      "difficulty": "easy",
+      "credit": "Oussama Tahmaz — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beirut-Rouche_rock_view1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/landmark-easy-hollywood.webp",
+      "a": [
+        "لافتة هوليوود",
+        "هوليوود",
+        "يافطة هوليوود",
+        "لوحة هوليوود",
+        "Hollywood Sign"
+      ],
+      "alt": "Hollywood sign (8485145044).jpg",
+      "difficulty": "easy",
+      "credit": "Gnaphron — Wikimedia Commons — CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "img": "img/landmark-easy-london-eye.webp",
+      "a": [
+        "عين لندن",
+        "عجلة لندن",
+        "دولاب لندن",
+        "لندن آي",
+        "London Eye"
+      ],
+      "alt": "London-Eye-2009.JPG",
+      "difficulty": "easy",
+      "credit": "Khamtran — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:London-Eye-2009.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "img": "img/landmark-easy-kuwait-towers.webp",
+      "a": [
+        "أبراج الكويت",
+        "ابراج الكويت",
+        "الأبراج الكويتية",
+        "Kuwait Towers"
+      ],
+      "alt": "Kuwait City - Kuwait Towers - 20210925230711.jpg",
+      "difficulty": "easy",
+      "credit": "Saa3eed — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuwait_City_-_Kuwait_Towers_-_20210925230711.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/landmark-easy-petronas.webp",
+      "a": [
+        "برجا بتروناس",
+        "أبراج بتروناس",
+        "برجي بتروناس",
+        "برجا ماليزيا",
+        "برجا كوالالمبور",
+        "Petronas Towers"
+      ],
+      "alt": "Petronas Twin Towers byD.jpg",
+      "difficulty": "easy",
+      "credit": "Alexander Vonbun — Wikimedia Commons — CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Petronas_Twin_Towers_byD.jpg",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    }
+  ]
+}

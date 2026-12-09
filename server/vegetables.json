@@ -1,0 +1,550 @@
+{
+  "n": "خضار",
+  "e": "🥕",
+  "items": [
+    {
+      "img": "img/vegetable-potato.webp",
+      "a": [
+        "بطاطا",
+        "بطاطس",
+        "بطاطه"
+      ],
+      "alt": "Patates.jpg",
+      "difficulty": "easy",
+      "credit": "Scott Bauer, USDA ARS — Wikimedia Commons — Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "img": "img/vegetable-tomato.webp",
+      "a": [
+        "بندورة",
+        "طماطم",
+        "بندوره"
+      ],
+      "alt": "Tomato je.jpg",
+      "difficulty": "easy",
+      "credit": "Softeis — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "img": "img/vegetable-cucumber.webp",
+      "a": [
+        "خيار",
+        "خيارة"
+      ],
+      "alt": "Cucumber picture.jpg",
+      "difficulty": "easy",
+      "credit": "Mgmoscatello — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cucumber_picture.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "img": "img/vegetable-carrot.webp",
+      "a": [
+        "جزر",
+        "جزرة"
+      ],
+      "alt": "Vegetable-Carrot-Bundle-wStalks.jpg",
+      "difficulty": "easy",
+      "credit": "Evan-Amos — Wikimedia Commons — Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "img": "img/vegetable-onion.webp",
+      "a": [
+        "بصل",
+        "بصلة"
+      ],
+      "alt": "Mixed onions.jpg",
+      "difficulty": "easy",
+      "credit": "Colin — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "img": "img/vegetable-garlic.webp",
+      "a": [
+        "ثوم",
+        "توم"
+      ],
+      "alt": "Garlic bulbs and cloves.jpg",
+      "difficulty": "easy",
+      "credit": "Ivar Leidus — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/vegetable-radish.webp",
+      "a": [
+        "فجل",
+        "فجل احمر"
+      ],
+      "alt": "Radish 3371103037 4ab07db0bf o.jpg",
+      "difficulty": "easy",
+      "credit": "Self, en:User:Jengod — Wikimedia Commons — Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Radish_3371103037_4ab07db0bf_o.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "img": "img/vegetable-beet.webp",
+      "a": [
+        "شمندر",
+        "بنجر",
+        "شوندر"
+      ],
+      "alt": "Detroitdarkredbeets.png",
+      "difficulty": "medium",
+      "credit": "BriannaWalther — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Detroitdarkredbeets.png",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "img": "img/vegetable-turnip.webp",
+      "a": [
+        "لفت",
+        "شلغم"
+      ],
+      "alt": "Turnip 2622027.jpg",
+      "difficulty": "medium",
+      "credit": "thebittenword.com — Wikimedia Commons — CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Turnip_2622027.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "img": "img/vegetable-eggplant.webp",
+      "a": [
+        "باذنجان",
+        "بتنجان",
+        "بيدجان"
+      ],
+      "alt": "Solanum melongena 24 08 2012 (1).JPG",
+      "difficulty": "easy",
+      "credit": "Joydeep — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "img": "img/vegetable-zucchini.webp",
+      "a": [
+        "كوسا",
+        "كوسة"
+      ],
+      "alt": "Slicing Courgette.JPG",
+      "difficulty": "easy",
+      "credit": "Mmm Daffodils — Wikimedia Commons — Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Slicing_Courgette.JPG",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "img": "img/vegetable-pumpkin.webp",
+      "a": [
+        "يقطين",
+        "قرع",
+        "قرع عسلي"
+      ],
+      "alt": "FrenchMarketPumpkinsB.jpg",
+      "difficulty": "easy",
+      "credit": "Infrogmation of New Orleans — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "img": "img/vegetable-broccoli.webp",
+      "a": [
+        "بروكلي",
+        "بروكولي"
+      ],
+      "alt": "Fire-Tuscarora Organic Growers - Broccoli head.jpg",
+      "difficulty": "easy",
+      "credit": "U.S. Department of Agriculture — Wikimedia Commons — Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Fire-Tuscarora_Organic_Growers_-_Broccoli_head.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "img": "img/vegetable-cauliflower.webp",
+      "a": [
+        "زهرة",
+        "قرنبيط",
+        "شفلور"
+      ],
+      "alt": "Chou-fleur 02.jpg",
+      "difficulty": "easy",
+      "credit": "Coyau — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "img": "img/vegetable-cabbage.webp",
+      "a": [
+        "ملفوف",
+        "كرنب",
+        "ملفوف أخضر"
+      ],
+      "alt": "Freshly picked Cabbage head 01.jpg",
+      "difficulty": "easy",
+      "credit": "TSELANELEDIMO — Wikimedia Commons — CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Freshly_picked_Cabbage_head_01.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "img": "img/vegetable-lettuce.webp",
+      "a": [
+        "خس",
+        "خسة",
+        "خس أخضر"
+      ],
+      "alt": "Iceberg lettuce.jpg",
+      "difficulty": "easy",
+      "credit": "The original uploader was Ellmist at English Wikipedia . Later versions were uploaded by Minesweeper at en.wikipedia . — Wikimedia Commons — Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceberg_lettuce.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "img": "img/vegetable-spinach.webp",
+      "a": [
+        "سبانخ",
+        "سبينخ"
+      ],
+      "alt": "Fresh Spinach leaves.jpg",
+      "difficulty": "easy",
+      "credit": "Charipearl — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_Spinach_leaves.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/vegetable-celery.webp",
+      "a": [
+        "كرفس",
+        "كرافس"
+      ],
+      "alt": "Celery 1.jpg",
+      "difficulty": "easy",
+      "credit": "Lombroso — Wikimedia Commons — Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Celery_1.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "img": "img/vegetable-leek.webp",
+      "a": [
+        "كراث",
+        "كرّاث"
+      ],
+      "alt": "Leek on white background - 0947.jpg",
+      "difficulty": "medium",
+      "credit": "Amada44 — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Leek_on_white_background_-_0947.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/vegetable-scallion.webp",
+      "a": [
+        "بصل أخضر",
+        "بصل اخضر",
+        "بصل ربيعي"
+      ],
+      "alt": "CSA-Red-Spring-Onions.jpg",
+      "difficulty": "medium",
+      "credit": "Evan-Amos — Wikimedia Commons — Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:CSA-Red-Spring-Onions.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "img": "img/vegetable-okra.webp",
+      "a": [
+        "بامية",
+        "باميا"
+      ],
+      "alt": "Bucket of raw okra pods.jpg",
+      "difficulty": "easy",
+      "credit": "Bill Tarpenning — Wikimedia Commons — Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Bucket_of_raw_okra_pods.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "img": "img/vegetable-green-bean.webp",
+      "a": [
+        "فاصوليا خضراء",
+        "فاصوليا خضرا",
+        "لوبيا خضرا"
+      ],
+      "alt": "Green beans in Turkey.jpg",
+      "difficulty": "easy",
+      "credit": "E4024 — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_beans_in_Turkey.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/vegetable-pea.webp",
+      "a": [
+        "بازيلا",
+        "بسلة",
+        "بازيلاء"
+      ],
+      "alt": "Pisum sativum Early Onward (garden pea), harvested pods (SaatPilot).jpg",
+      "difficulty": "easy",
+      "credit": "Steffen Bauer (www.saatpilot.de) — Wikimedia Commons — CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pisum_sativum_Early_Onward_(garden_pea),_harvested_pods_(SaatPilot).jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "img": "img/vegetable-corn.webp",
+      "a": [
+        "ذرة",
+        "درة",
+        "ذرة صفراء",
+        "عرنوس ذرة"
+      ],
+      "alt": "YellowCorn.jpg",
+      "difficulty": "easy",
+      "credit": "Jonathunder — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:YellowCorn.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "img": "img/vegetable-bell-pepper.webp",
+      "a": [
+        "فلفل رومي",
+        "فلفل حلو",
+        "فليفلة حلوة"
+      ],
+      "alt": "Green-Yellow-Red-Pepper-2009.jpg",
+      "difficulty": "easy",
+      "credit": "Kham Tran - www.khamtran.com — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "img": "img/vegetable-chili.webp",
+      "a": [
+        "فلفل حار",
+        "شطة",
+        "فلفل حر",
+        "فليفلة حارة"
+      ],
+      "alt": "Madame Jeanette and other chillies.jpg",
+      "difficulty": "easy",
+      "credit": "Takeaway — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Madame_Jeanette_and_other_chillies.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/vegetable-sweet-potato.webp",
+      "a": [
+        "بطاطا حلوة",
+        "بطاطس حلوة"
+      ],
+      "alt": "Ipomoea batatas 006.JPG",
+      "difficulty": "easy",
+      "credit": "Llez — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "img": "img/vegetable-asparagus.webp",
+      "a": [
+        "هليون",
+        "اسبارجس",
+        "اسبراجوس"
+      ],
+      "alt": "Fresh asparagus spears on plate.jpg",
+      "difficulty": "medium",
+      "credit": "Nutrition, Food Safety & Health — Wikimedia Commons — CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_asparagus_spears_on_plate.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "img": "img/vegetable-artichoke.webp",
+      "a": [
+        "خرشوف",
+        "أرضي شوكي",
+        "ارضي شوكي"
+      ],
+      "alt": "Artichoke J1.jpg",
+      "difficulty": "medium",
+      "credit": "Jamain — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Artichoke_J1.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "img": "img/vegetable-mushroom.webp",
+      "a": [
+        "فطر",
+        "مشروم",
+        "عيش الغراب",
+        "فطر أبيض"
+      ],
+      "alt": "ChampignonMushroom.jpg",
+      "difficulty": "easy",
+      "credit": "chris_73 — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "img": "img/vegetable-parsley.webp",
+      "a": [
+        "بقدونس",
+        "معدنوس"
+      ],
+      "alt": "Liat Portal for Foodie Disorder - Parsley.jpg",
+      "difficulty": "medium",
+      "credit": "HaJunkiyada — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Parsley.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/vegetable-coriander.webp",
+      "a": [
+        "كزبرة",
+        "كسبرة"
+      ],
+      "alt": "Koriander (Coriandrum sativum) Frische Bündel, beim Türken in MA--Josef Schlaghecken.jpg",
+      "difficulty": "medium",
+      "credit": "Schlaghecken Josef — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Koriander_(Coriandrum_sativum)_Frische_B%C3%BCndel,_beim_T%C3%BCrken_in_MA--Josef_Schlaghecken.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/vegetable-mint.webp",
+      "a": [
+        "نعناع",
+        "نعنع"
+      ],
+      "alt": "Minze.jpg",
+      "difficulty": "easy",
+      "credit": "Simon Eugster --Simon 13:07, 2 July 2006 (UTC) — Wikimedia Commons — CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Minze.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "img": "img/vegetable-dill.webp",
+      "a": [
+        "شبت",
+        "شبث"
+      ],
+      "alt": "Fresh Dill Leaves.JPG",
+      "difficulty": "medium",
+      "credit": "Miansari66 — Wikimedia Commons — Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_Dill_Leaves.JPG",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "img": "img/vegetable-watercress.webp",
+      "a": [
+        "رشاد مائي",
+        "جرجير مائي",
+        "جرجير الماء"
+      ],
+      "alt": "Watercress (2).JPG",
+      "difficulty": "medium",
+      "credit": "Masparasol — Wikimedia Commons — CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Watercress_(2).JPG",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "img": "img/vegetable-chard.webp",
+      "a": [
+        "سلق",
+        "سلق سويسري"
+      ],
+      "alt": "Chard (Beta vulgaris var cicla).jpg",
+      "difficulty": "medium",
+      "credit": "Neelix at English Wikipedia — Wikimedia Commons — Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Chard_(Beta_vulgaris_var_cicla).jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "img": "img/vegetable-fennel.webp",
+      "a": [
+        "شمر",
+        "شمرة",
+        "بسباس"
+      ],
+      "alt": "Fennel bulb.jpg",
+      "difficulty": "medium",
+      "credit": "Tiia Monto — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fennel_bulb.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/vegetable-fava.webp",
+      "a": [
+        "فول أخضر",
+        "فول اخضر",
+        "باقلاء خضراء",
+        "فول"
+      ],
+      "alt": "Dicke Bohne Samen neben den Hülsen, Josef Schlaghecken.jpg",
+      "difficulty": "easy",
+      "credit": "Schlaghecken Josef — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dicke_Bohne_Samen_neben_den_H%C3%BClsen,_Josef_Schlaghecken.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "img": "img/vegetable-brussels.webp",
+      "a": [
+        "كرنب بروكسل",
+        "ملفوف بروكسل"
+      ],
+      "alt": "Brussels sprout closeup.jpg",
+      "difficulty": "medium",
+      "credit": "Eric Hunt — Wikimedia Commons — CC BY 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Brussels_sprout_closeup.jpg",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "img": "img/vegetable-basil.webp",
+      "a": [
+        "ريحان",
+        "حبق"
+      ],
+      "alt": "Ocimum basilicum 8zz.jpg",
+      "difficulty": "medium",
+      "credit": "Photo by David J. Stang — Wikimedia Commons — CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_8zz.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ]
+}

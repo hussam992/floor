@@ -9,8 +9,8 @@ const card = (name, aliases) => cards(name).find(item => item.a.some(value => al
 test('expanded professions and landmarks retain distinct canonical spoken answers', () => {
   assert.ok(cards('مهن').length >= 24);
   assert.equal(cards('معالم').length, 30);
-  assert.equal(cards('معالم').filter(item=>item.img.startsWith('img/landmark-world-') && item.license && item.licenseUrl).length,19);
-  assert.ok(cards('معالم').every(item=>/^img\/landmark-(clear|world)-/.test(item.img)));
+  assert.equal(cards('معالم').filter(item=>item.img.startsWith('img/landmark-easy-') && item.license && item.licenseUrl).length,8);
+  assert.ok(cards('معالم').every(item=>/^img\/landmark-(clear|world|easy)-/.test(item.img)));
   for (const category of ['مهن', 'معالم']) {
     const deck = cards(category);
     for (const item of deck) {
@@ -33,7 +33,9 @@ test('familiar landmark names work without accepting a generic building or a cit
     [['أبو الهول'],['تمثال أبو الهول','أبو هول'],['تمثال','أهرامات الجيزة']],
     [['سور الصين العظيم'],['سور الصين','جدار الصين العظيم'],['الصين','سور']],
     [['تاج محل'],['تاج المحل','ضريح تاج محل'],['الهند','تاج']],
-    [['أنغكور وات'],['أنكور وات','معبد أنغكور'],['معبد','كمبوديا']],
+    [['المسجد النبوي'],['الحرم النبوي','القبة الخضراء'],['مسجد','المدينة']],
+    [['قبة الصخرة'],['قبه الصخره','القبة الذهبية بالقدس'],['مسجد','القدس','المسجد النبوي']],
+    [['ساعة مكة'],['برج الساعة بمكة','ساعة مكه'],['ساعة','مكة','بيغ بن']],
     [['جسر البرج'],['تاور بريدج','جسر برج لندن'],['لندن','جسر البوابة الذهبية']],
     [['الكولوسيوم'],['كولوزيوم روما','الكوليسيوم','مدرج روما القديم'],['روما','مدرج']],
     [['برج خليفة','برج خليفه'],['برج خليفه'],['برج','دبي']],
@@ -47,9 +49,12 @@ test('familiar landmark names work without accepting a generic building or a cit
   }
 });
 
-test('the landmark add-on leaves every base category and existing landmark unchanged', () => {
+test('the easier landmark and vegetable add-ons leave all other categories intact', () => {
   const base = require('../server/questions.json').categories;
-  assert.deepEqual(categories.filter(c=>c.n !== 'معالم'), base.filter(c=>c.n !== 'معالم'));
+  assert.deepEqual(categories.filter(c=>!['معالم','خضار'].includes(c.n)), base.filter(c=>c.n !== 'معالم'));
+  const {removed}=require('../server/landmarks-easy.json');
+  assert.equal(removed.length,8);
+  assert.ok(removed.every(p=>!cards('معالم').some(x=>x.img===p)));
   assert.deepEqual(cards('معالم').slice(0, 11), base.find(c=>c.n === 'معالم').items);
   for (const item of cards('معالم')) {
     for (const alias of item.a) assert.equal(decideVoice([alias],item.a),'answer',alias);

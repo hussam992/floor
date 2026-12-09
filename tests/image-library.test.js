@@ -67,3 +67,18 @@ test('easy food deck has 40 distinct answers and differentiates look-alike food 
   assert.equal(matches(['بوظة'], select('آيس كريم')), true);
   assert.equal(matches(['بوشار'], select('فشار')), true);
 });
+
+test('vegetables deck has 40 licensed photos and keeps look-alike answers separate', () => {
+  const deck=category('خضار').items;
+  const {decideVoice,matches}=require('../public/answers');
+  assert.equal(deck.length,40);
+  for(const item of deck){
+    assert.match(item.source,/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+    assert.match(item.licenseUrl,/^https:\/\/creativecommons\.org\//);
+    for(const alias of item.a)assert.equal(decideVoice([alias],item.a),'answer',alias);
+    for(const other of deck){
+      if(other===item)continue;
+      for(const alias of other.a) assert.equal(matches([alias],item.a),false,`${alias} accepted for ${item.a[0]}`);
+    }
+  }
+});
