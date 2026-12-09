@@ -76,3 +76,57 @@ for (const path of ['../server/questions.json', '../public/questions.json']) {
     });
   }
 }
+
+test('opt-in child mode accepts the two letter pairs in both directions and whole phrases', () => {
+  const mode={childPronunciation:true};
+  for(const [heard, answer] of [
+    ['أثد','أسد'], ['مسلس','مثلث'], ['زهب','ذهب'], ['هذا زهب','ذهب'],
+    ['كأث العالم','كأس العالم'], ['الذرافة','الزرافة'],
+  ]) {
+    assert.equal(decideVoice([heard],[answer]),null,heard);
+    assert.equal(decideVoice([heard],[answer],mode),'answer',heard);
+  }
+});
+test('child matching never accepts partial, negated, extra words or lower hypotheses', () => {
+  const mode={childPronunciation:true};
+  for(const [batch,answer] of [
+    [['أثد'],'أسد البحر'], [['مش أثد'],'أسد'], [['أثد البحر'],'أسد'],
+    [['غلط','أثد'],'أسد'], [['ثن'],'سن'], [['سراسه'],'ذراعة'],
+    [['سروس'],'ثروثث'],
+  ]) assert.equal(decideVoice(batch,[answer],mode),null,batch.join('|'));
+  assert.equal(decideVoice(['أثد تخطي'],['أسد'],mode),'pass');
+  assert.equal(decideVoice(['باص'],['أسد'],mode),null);
+});
+test('a known answer from another image takes precedence over a child sound-alike', () => {
+  const target={a:['ذهب']}, other={a:['زهب']};
+  assert.equal(decideVoice(['زهب'],target.a,{childPronunciation:true,cards:[target,other],
+    current:target,getAliases:card=>card.a}),null);
+  assert.equal(decideVoice(['زهب'],other.a,{childPronunciation:true,cards:[target,other],
+    current:other,getAliases:card=>card.a}),'answer');
+});
+
+function onCard(phrases,current,final=true){
+  return {childPronunciation:true,final,cards:phrases,current,getAliases:card=>card.a};
+}
+test('complete snippets start at three letters, after final recognition only',()=>{
+  const apple={a:['تفاح']},orange={a:['برتقال']},razor={a:['ماكينة حلاقة']};
+  const cards=[apple,orange,razor];
+  assert.equal(decideVoice(['برت'],orange.a,onCard(cards,orange)),'answer');
+  assert.equal(decideVoice(['قال'],orange.a,onCard(cards,orange)),'answer');
+  assert.equal(decideVoice(['حلاقة'],razor.a,onCard(cards,razor)),'answer');
+  assert.equal(decideVoice(['بر'],orange.a,onCard(cards,orange)),null);
+  assert.equal(decideVoice(['برت'],orange.a,onCard(cards,orange,false)),null);
+  assert.equal(decideVoice(['برتقال'],orange.a,onCard(cards,orange,false)),'answer');
+});
+test('shortcuts cannot pick between rival cards, skip, or admit generic and negative fragments',()=>{
+  const eiffel={a:['برج إيفل']},pisa={a:['برج بيزا']},car={a:['سيارة إسعاف']},fire={a:['سيارة إطفاء']};
+  const sea={a:['بحر قزوين']},anotherSea={a:['بحر الشمال']};
+  const cards=[eiffel,pisa,car,fire,sea,anotherSea];
+  for(const [spoken,target] of [['برج',eiffel],['سيار',car],['بحر',sea],['مش إيف',eiffel],['باص',car],['شيء إيف',eiffel]]) {
+    assert.equal(decideVoice([spoken],target.a,onCard(cards,target)),null,spoken);
+  }
+  const b={a:['برتقالي']}, a={a:['برتقال']}, pair=[a,b];
+  assert.equal(decideVoice(['برت'],a.a,onCard(pair,a)),null);
+  assert.equal(decideVoice(['برتقال'],b.a,onCard(pair,b)),null);
+  assert.equal(decideVoice(['باس'],eiffel.a,onCard(cards,eiffel)),'pass');
+});
