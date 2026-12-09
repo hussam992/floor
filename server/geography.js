@@ -1,32 +1,32 @@
-// Guaranteed sequence for the two geography decks. Keep the starting region
-// consistent; moving to a different room or starting a fresh game resets it.
+// Geographic sections are ordered for both decks. Arab League membership
+// takes priority over continent so an Arab African country occurs only once.
 const ARAB = 'sa jo ps eg ae iq sy lb kw qa om bh ye ma dz tn ly sd mr so dj km'.split(' ');
 const EUROPE = 'fr gb it es de gr pt nl ch at be pl se no dk fi ie ua ru'.split(' ');
-const GEO = new Set(['أعلام', 'خرائط البلدان']);
+const AFRICA = new Set('dz ao bj bw bf bi cv cm cf td km cg cd dj eg gq er sz et ga gm gh gn gw ci ke ls lr ly mg mw ml mr mu ma mz na ne ng rw st sn sc sl so za ss sd tz tg tn ug zm zw'.split(' '));
+const REGIONS = ['arab','europe','africa','world'];
+const codeOfFlag = ({img}) => img.match(/-([a-z]{2})\.webp$/)?.[1];
 
+function assignRegion(code, originalRegion) {
+  if (ARAB.includes(code)) return 'arab';
+  if (originalRegion === 'europe' || EUROPE.includes(code)) return 'europe';
+  return AFRICA.has(code) ? 'africa' : 'world';
+}
+
+function group(category, items) {
+  const ordered = items.sort((a,b)=>REGIONS.indexOf(a.region)-REGIONS.indexOf(b.region));
+  const regions = REGIONS.map(key=>({key,count:ordered.filter(card=>card.region===key).length}));
+  return {...category, ordered:true, regions, items:ordered};
+}
 function prepareFlags(category, additions) {
-  const codeOf = ({img}) => img.match(/-([a-z]{2})\.webp$/)?.[1];
-  const rank = (code, group) => {
-    const i = group.indexOf(code);
-    return i < 0 ? 100 : i;
-  };
-  const items = [...category.items, ...additions].map(card => {
-    const code = codeOf(card);
-    return {...card, region:ARAB.includes(code) ? 'arab' : EUROPE.includes(code) ? 'europe' : 'world'};
-  });
-  items.sort((a,b)=>(rank(codeOf(a),ARAB)-rank(codeOf(b),ARAB))||(rank(codeOf(a),EUROPE)-rank(codeOf(b),EUROPE)));
-  return {...category, ordered:true, items};
+  return group(category, [...category.items, ...additions].map(card=>({...card,region:assignRegion(codeOfFlag(card))})));
 }
-
 function prepareMaps(category) {
-  const group = {arab:0, europe:1, world:2};
-  return {...category, ordered:true, items:[...category.items].sort((a,b)=>group[a.region]-group[b.region])};
+  return group(category,category.items.map(card=>({...card,region:assignRegion(card.iso2.toLowerCase(),card.region)})));
 }
-
 function rotateDeck(items, offset=0) {
   if (!items.length) return [];
   const at=offset%items.length;
   return items.slice(at).concat(items.slice(0,at));
 }
 
-module.exports={ARAB, GEO, prepareFlags, prepareMaps, rotateDeck};
+module.exports={ARAB, REGIONS, prepareFlags, prepareMaps, rotateDeck};

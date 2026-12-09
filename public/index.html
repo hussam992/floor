@@ -132,9 +132,10 @@ button:disabled{opacity:.35}
 </head>
 <body>
 <div id="app"></div>
-<script src="answers.js?v=voice4"></script>
-<script src="voice-input.js?v=voice4"></script>
-<script src="nearby-audio.js?v=voice4"></script>
+<script src="answers.js?v=geo2"></script>
+<script src="geo-deck.js?v=geo2"></script>
+<script src="voice-input.js?v=geo2"></script>
+<script src="nearby-audio.js?v=geo2"></script>
 <script src="chars.js" onerror="void 0"></script>
 <script>
 const categoryArt = (name) => { if(name==='خرائط البلدان')return '<span aria-hidden="true">🗺️</span>'; if(name==='خضار')return '<span aria-hidden="true">🥕</span>'; if(name==='ألعاب وتسلية')return '<span aria-hidden="true">🧩</span>'; const key = {"حيوانات": "animals", "أعلام": "flags", "أكلات": "food", "طعام": "food", "فواكه": "fruit", "مركبات": "vehicles", "لوحات مرورية": "signs", "معالم": "landmarks", "اختراعات": "inventions", "آلات موسيقية": "music", "موسيقى": "music", "مهن": "jobs", "رياضات": "sports", "رياضة": "sports"}[name]; return typeof key === "string" && /^[a-z]+$/.test(key) ? `<img class="cat-art" src="/icons/categories/${key}.webp" alt="" aria-hidden="true">` : ""; };
@@ -236,7 +237,7 @@ async function doInstall(){if(!deferredInstall)return;deferredInstall.prompt();a
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 function menu(msg){
  app.innerHTML=`<img class="hero-icon" src="icons/icon-192.png" alt="شعار الأرض"><h1>الأرض</h1><p class="sub">لوحة المنافسة والذكاء</p>
- <div class="v3hero">الموسم الأول · ساحة الأبطال · <span id="build">VOICE-4</span></div><button class="y" id="fr">👥 العب مع الأصدقاء</button><button id="solo">⚔️ مغامرة فردية</button><button id="practice">🎯 اختبر نفسك</button><button id="ach">🏅 إنجازاتي</button>${CREDITS.length?'<button id="cr">📷 مصادر الصور</button>':''}<div class="msg">${msg||''}</div>
+ <div class="v3hero">الموسم الأول · ساحة الأبطال · <span id="build">GEO-2</span></div><button class="y" id="fr">👥 العب مع الأصدقاء</button><button id="solo">⚔️ مغامرة فردية</button><button id="practice">🎯 اختبر نفسك</button><button id="ach">🏅 إنجازاتي</button>${CREDITS.length?'<button id="cr">📷 مصادر الصور</button>':''}<div class="msg">${msg||''}</div>
  <p class="sub" style="font-size:13px">أجب بصوتك عن الصورة المعروضة. التخطي يخصم 3 ثوانٍ. من تنتهي ساعته يخسر مربعاته.</p>${installHtml()}`;
  $('#solo').onclick=chooseLevel;$('#practice').onclick=choosePractice;$('#ach').onclick=()=>{let a=stats();app.innerHTML=`<h1>إنجازاتي</h1><div class="msg">${a.xp} XP · ${a.wins} انتصار · ${a.games} مباراة<br>${a.wins?'🏅 أول انتصار':'🔒 أول انتصار'} · ${a.xp>=100?'🏆 محارب':'🔒 محارب'}</div><button id="bk">رجوع</button>`;$('#bk').onclick=()=>menu()};if($('#cr'))$('#cr').onclick=credits;if($('#inst'))$('#inst').onclick=doInstall;$('#fr').onclick=()=>{return window.MP?MP.open():menu('وضع الأصدقاء يعمل عند تشغيل السيرفر فقط (npm start)')};
 }
@@ -261,9 +262,14 @@ function choosePractice(){
  document.querySelectorAll('[data-practice-cat]').forEach(b=>b.onclick=()=>playPractice(cards[+b.dataset.practiceCat],practiceDuration));
  $('#bk').onclick=()=>menu();
 }
+const previousGeoOrders=new Map();
+function geographyOrder(category){
+ const deck=FloorGeoDeck.shuffleSections(category.i,category.regions,previousGeoOrders.get(category.n));
+ previousGeoOrders.set(category.n,deck);
+ return deck;
+}
 function playPractice(c,duration){
- const ordered=c.n==='أعلام'||c.n==='خرائط البلدان';
- const deck=ordered?c.i.slice():shuffle(c.i);
+ const deck=c.ordered?geographyOrder(c):shuffle(c.i);
  if(!deck.length)return choosePractice();
  let index=0,correct=0,skipped=0,streak=0,best=0,rec=null,live=true,voiceOn=Boolean(SR),voiceError='',timer=null,lastWrong='';
  app.innerHTML=`<div class="top"><b>${practiceCategoryArt(c)} ${ESC(c.n)}</b><span id="practiceCount"></span></div>
@@ -358,8 +364,8 @@ function playPractice(c,duration){
 }
 function chooseLevel(){app.innerHTML=`<h1>مستوى الصعوبة</h1><button id="easy">سهل</button><button id="normal">متوسط</button><button id="hard">صعب</button><div class="voice-settings"><label for="slang">اللهجة</label><select id="slang">${['ar-SA','ar-JO','ar-PS','ar-EG','ar-AE','ar-IQ','ar-MA','ar-DZ','ar-TN','ar-LB','ar-SY'].map(l=>`<option ${l===(localStorage.getItem('fl_lang')||'ar-SA')?'selected':''}>${l}</option>`).join('')}</select></div><button id="bk">رجوع</button>`;$('#slang').onchange=e=>localStorage.setItem('fl_lang',e.target.value);Object.keys(levels).forEach(k=>$("#"+k).onclick=()=>{level=k;start()});$("#bk").onclick=()=>menu()}
 function start(){profile(()=>pickCat(start2))}
-const soloGeoOffsets=new Map();
-function start2(ci){FX.intro();soloGeoOffsets.clear();
+const soloGeoOffsets=new Map(),soloGeoDecks=new Map();
+function start2(ci){FX.intro();soloGeoOffsets.clear();soloGeoDecks.clear();
  cat=shuffle(Array.from({length:20},(_,i)=>CATS[i%CATS.length]));own=[...Array(20).keys()];P=Math.floor(Math.random()*20);
  {const rest=shuffle([...CH.keys()].filter(i=>i!=ME.face));faces=[];names=[];for(let o=0;o<20;o++){const f=o==P?ME.face:rest.pop();faces[o]=f;names[o]=o==P?ME.name:NAMES[f%NAMES.length]}}cat[P]=CATS[ci];W=0;window.__prev=null;board('اختر خصماً مجاوراً لمربعاتك (المضيئة)');
 }
@@ -399,8 +405,9 @@ function end(w,by){reward(w);if(w)setTimeout(confetti,300);
 }
 function duel(opp,c,pFirst,of){return new Promise(res=>{
  const ordered=c.ordered===true;
+ if(ordered&&!soloGeoDecks.has(c.n))soloGeoDecks.set(c.n,geographyOrder(c));
  let geoMark=-1,geoIndex=0;
- let t=[45,45],turn=pFirst?0:1,deck=ordered?c.i:shuffle(c.i),k=0,botAt=0,botPass=false,rec=null,live=true,flash='';
+ let t=[45,45],turn=pFirst?0:1,deck=ordered?soloGeoDecks.get(c.n):shuffle(c.i),k=0,botAt=0,botPass=false,rec=null,live=true,flash='';
  const setBot=()=>{botAt=Date.now()+levels[level][0]+Math.random()*levels[level][1];botPass=Math.random()<levels[level][2]};if(turn)setBot();
  const cur=()=>{
   if(!ordered)return deck[k%deck.length];
@@ -464,6 +471,6 @@ Promise.all([
  fetch('/api/credits').then(r=>r.json()).then(j=>{CREDITS=j}).catch(()=>{})
 ]).then(()=>menu());
 </script>
-<script src="mp.js?v=voice4" onerror="void 0"></script>
+<script src="mp.js?v=geo2" onerror="void 0"></script>
 </body>
 </html>

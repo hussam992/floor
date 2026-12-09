@@ -8,8 +8,10 @@ app.use((req,res,next)=>{if (/^\/(questions\.json|library-report\.json|raw)([./]
 app.use(express.static(pub));
 
 const { rotateDeck } = require('./server/geography');
+const { shuffleSections } = require('./public/geo-deck');
+const lastGeography = new Map();
 const { categories: Q, hasPhotos } = require('./server/catalog').loadCatalog();
-app.get('/api/solo-categories',(req,res)=>res.json(Q.filter(c=>c.items.length).map(c=>({n:c.n,e:c.e,...(c.ordered&&{ordered:true}),i:c.items.map(x=>[x.img,...x.a])}))));
+app.get('/api/solo-categories',(req,res)=>res.json(Q.filter(c=>c.items.length).map(c=>({n:c.n,e:c.e,...(c.ordered&&{ordered:true,regions:c.regions}),i:c.items.map(x=>[x.img,...x.a])}))));
 app.get('/api/credits',(req,res)=>res.json(Q.flatMap(c=>c.items.filter(x=>x.credit).map(x=>({credit:x.credit,source:x.source,licenseUrl:x.licenseUrl})))));
 const CH = require('./server/chars.json');
 console.log('الفئات:', Q.length, hasPhotos ? '(صور حقيقية)' : '(إيموجي احتياطي)');
@@ -182,7 +184,13 @@ function nextDeck(R,cat){
   const category=Q[cat],all=category.items;
   if(category.ordered){
     R.geoOffsets ||= new Map();
-    return rotateDeck(all,R.geoOffsets.get(cat)||0);
+    R.geography ||= new Map();
+    if(!R.geography.has(cat)){
+      const batch=shuffleSections(all,category.regions,lastGeography.get(cat));
+      R.geography.set(cat,batch);
+      lastGeography.set(cat,batch);
+    }
+    return rotateDeck(R.geography.get(cat),R.geoOffsets.get(cat)||0);
   }
   R.seen ||= new Map();
   let seen=R.seen.get(cat)||new Set(),fresh=shuffle(all.filter(x=>!seen.has(x.img)));
