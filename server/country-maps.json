@@ -1,10 +1,10 @@
 {
   "n": "خرائط البلدان",
   "e": "🗺️",
-  "sourceNotes": "محاكاة مبسطة من بيانات Natural Earth 5.1.2 للتعرّف على الشكل فقط، لا تمثّل موقفًا من الحدود. تُعرض بعض المناطق البعيدة خارج الإطار أو في مربعات جانبية.",
+  "sourceNotes": "صور خرائط موقع من مجموعة Locator Maps المنشورة، ضمن النطاق العام. استُخدم تقريب للبلد والسواحل والبلدان المجاورة، مع إبراز البلد وإزالة التسميات. الخرائط للتعرّف على الموقع؛ لا تشمل كل الأقاليم البعيدة ولا تعبّر عن موقف من الحدود.",
   "items": [
     {
-      "img": "img/map-country-sau.webp",
+      "img": "img/map-locator-sa.webp",
       "a": [
         "السعودية",
         "المملكة العربية السعودية",
@@ -13,13 +13,16 @@
       "region": "arab",
       "iso2": "SA",
       "difficulty": "easy",
-      "credit": "السعودية · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "السعودية · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/sa.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "d00a70f585b7e66646e3d4d6a563bab33850cab33f33c1c8c20f5f2fc5e3d975",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-egy.webp",
+      "img": "img/map-locator-eg.webp",
       "a": [
         "مصر",
         "جمهورية مصر العربية",
@@ -28,13 +31,16 @@
       "region": "arab",
       "iso2": "EG",
       "difficulty": "easy",
-      "credit": "مصر · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "مصر · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/eg.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "633d59645fd5945d3d5c1354076472f50f2fceb2548aa2f474c55ef560da0c7e",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-are.webp",
+      "img": "img/map-locator-ae.webp",
       "a": [
         "الإمارات",
         "الإمارات العربية المتحدة",
@@ -45,13 +51,16 @@
       "region": "arab",
       "iso2": "AE",
       "difficulty": "easy",
-      "credit": "الإمارات · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "الإمارات · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ae.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "14e4d4c459b8f2318f24a2a82e2055e5582657f8f904b69d985534cc68aecb3a",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-qat.webp",
+      "img": "img/map-locator-qa.webp",
       "a": [
         "قطر",
         "دولة قطر",
@@ -60,13 +69,16 @@
       "region": "arab",
       "iso2": "QA",
       "difficulty": "normal",
-      "credit": "قطر · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "قطر · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/qa.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "eb6709ce1b7fa7c2a42dbe12344992ded2c19a3b8aaf4b21ac84d0227e6d828c",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-kwt.webp",
+      "img": "img/map-locator-kw.webp",
       "a": [
         "الكويت",
         "دولة الكويت",
@@ -75,13 +87,16 @@
       "region": "arab",
       "iso2": "KW",
       "difficulty": "normal",
-      "credit": "الكويت · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "الكويت · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/kw.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "5424e314a8cc0584ee3029dc733077e9484a92dfee4bc0bd27f38d3a42bdd53b",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-bhr.webp",
+      "img": "img/map-locator-bh.webp",
       "a": [
         "البحرين",
         "مملكة البحرين",
@@ -90,13 +105,16 @@
       "region": "arab",
       "iso2": "BH",
       "difficulty": "normal",
-      "credit": "البحرين · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "البحرين · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/bh.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "c3c508aab0731696ca88eba1a53434dd8833cf8dcfec912888342ef922138f2c",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-omn.webp",
+      "img": "img/map-locator-om.webp",
       "a": [
         "عُمان",
         "سلطنة عمان",
@@ -105,13 +123,16 @@
       "region": "arab",
       "iso2": "OM",
       "difficulty": "easy",
-      "credit": "عُمان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "عُمان · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/om.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "41b54780af94fd23581b996111ae58a225f3f1452d0d28ae2b8d89851dea0505",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-yem.webp",
+      "img": "img/map-locator-ye.webp",
       "a": [
         "اليمن",
         "الجمهورية اليمنية",
@@ -120,13 +141,16 @@
       "region": "arab",
       "iso2": "YE",
       "difficulty": "easy",
-      "credit": "اليمن · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "اليمن · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ye.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "13a11b69f5c9337864820db11b1150375362d0722602af52a894ddee2b9ead22",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-irq.webp",
+      "img": "img/map-locator-iq.webp",
       "a": [
         "العراق",
         "جمهورية العراق",
@@ -135,13 +159,16 @@
       "region": "arab",
       "iso2": "IQ",
       "difficulty": "easy",
-      "credit": "العراق · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "العراق · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/iq.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "a0aada32fa8309a76f268e0caac0ccf4b5777efbdd30dd6bfb438e778f9c4011",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-jor.webp",
+      "img": "img/map-locator-jo.webp",
       "a": [
         "الأردن",
         "المملكة الأردنية الهاشمية",
@@ -150,13 +177,16 @@
       "region": "arab",
       "iso2": "JO",
       "difficulty": "easy",
-      "credit": "الأردن · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "الأردن · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/jo.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "baaa07b7b6dda649c30cf442cade2185265da3fefbf5bc261307aa109678228c",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-pse.webp",
+      "img": "img/map-locator-ps.webp",
       "a": [
         "فلسطين",
         "دولة فلسطين",
@@ -165,13 +195,16 @@
       "region": "arab",
       "iso2": "PS",
       "difficulty": "easy",
-      "credit": "فلسطين · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "فلسطين · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ps.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "9f991cd3a6e4f68f240f7a4f309fe5840419c7cd67e270876356c2250805a046",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-lbn.webp",
+      "img": "img/map-locator-lb.webp",
       "a": [
         "لبنان",
         "الجمهورية اللبنانية",
@@ -180,13 +213,16 @@
       "region": "arab",
       "iso2": "LB",
       "difficulty": "normal",
-      "credit": "لبنان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "لبنان · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/lb.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "dcf4072d6e23ac8ec1848bcb3e6e458acfbf8f565030a016eca1bc7eeeb82b3d",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-syr.webp",
+      "img": "img/map-locator-sy.webp",
       "a": [
         "سوريا",
         "سورية",
@@ -196,13 +232,16 @@
       "region": "arab",
       "iso2": "SY",
       "difficulty": "easy",
-      "credit": "سوريا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "سوريا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/sy.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "96dcc53744c84d7f2af8f233268e52317c6288dd978b1592d273965c7909bf88",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-mar.webp",
+      "img": "img/map-locator-ma.webp",
       "a": [
         "المغرب",
         "المملكة المغربية",
@@ -211,13 +250,16 @@
       "region": "arab",
       "iso2": "MA",
       "difficulty": "easy",
-      "credit": "المغرب · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "المغرب · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ma.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "1710a3e6ce86b5e0077cc1b79ab64f9bdcce2ca121913bc0a1d263185b2ff8a3",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-dza.webp",
+      "img": "img/map-locator-dz.webp",
       "a": [
         "الجزائر",
         "الجمهورية الجزائرية",
@@ -226,13 +268,16 @@
       "region": "arab",
       "iso2": "DZ",
       "difficulty": "easy",
-      "credit": "الجزائر · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "الجزائر · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/dz.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "677e4c8a6ad4c96cf13bdeacbc1c3f58430f172dc9ce8e8c43e46b8247bb30ac",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-tun.webp",
+      "img": "img/map-locator-tn.webp",
       "a": [
         "تونس",
         "الجمهورية التونسية",
@@ -241,13 +286,16 @@
       "region": "arab",
       "iso2": "TN",
       "difficulty": "easy",
-      "credit": "تونس · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "تونس · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/tn.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "dd057c4a7a76e3a63a96dea733b6f1a436d5b83657d720468c05ac7c41b613e6",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-lby.webp",
+      "img": "img/map-locator-ly.webp",
       "a": [
         "ليبيا",
         "Lybia",
@@ -256,13 +304,16 @@
       "region": "arab",
       "iso2": "LY",
       "difficulty": "easy",
-      "credit": "ليبيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "ليبيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ly.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "3330937c2e19ed98f4929580bc1b4c8e0a3bd658339ad091fce3e1de39ba5e4b",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-sdn.webp",
+      "img": "img/map-locator-sd.webp",
       "a": [
         "السودان",
         "جمهورية السودان",
@@ -271,13 +322,16 @@
       "region": "arab",
       "iso2": "SD",
       "difficulty": "easy",
-      "credit": "السودان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "السودان · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/sd.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "829061fdfe8d83df8fde02343136c77a8eeceebcc4c14eb6dccfeadb0fddb530",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-mrt.webp",
+      "img": "img/map-locator-mr.webp",
       "a": [
         "موريتانيا",
         "مورطانيا",
@@ -287,13 +341,16 @@
       "region": "arab",
       "iso2": "MR",
       "difficulty": "normal",
-      "credit": "موريتانيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "موريتانيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/mr.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "04fbdf2ec0bfbb37739023241232d25ce605d74ab2f2fe10e778dedf32b3b69f",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-som.webp",
+      "img": "img/map-locator-so.webp",
       "a": [
         "الصومال",
         "جمهورية الصومال",
@@ -302,13 +359,16 @@
       "region": "arab",
       "iso2": "SO",
       "difficulty": "easy",
-      "credit": "الصومال · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "الصومال · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/so.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "fd83d959872c10004a0c5b86aef909731baca26d2942ba23db02eee6c7a740ac",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-dji.webp",
+      "img": "img/map-locator-dj.webp",
       "a": [
         "جيبوتي",
         "جيبوتى",
@@ -317,13 +377,16 @@
       "region": "arab",
       "iso2": "DJ",
       "difficulty": "normal",
-      "credit": "جيبوتي · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "جيبوتي · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/dj.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "e8714537e081e66c31b99403bfecdf67ed3614808783c6283e7fddb950a07278",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-com.webp",
+      "img": "img/map-locator-km.webp",
       "a": [
         "جزر القمر",
         "اتحاد جزر القمر",
@@ -333,13 +396,16 @@
       "region": "arab",
       "iso2": "KM",
       "difficulty": "normal",
-      "credit": "جزر القمر · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "جزر القمر · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/km.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "8affc03d337c636c5ed8e21a274ccae74367b50ceb9742cb059a8eba035310c1",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-fra.webp",
+      "img": "img/map-locator-fr.webp",
       "a": [
         "فرنسا",
         "France"
@@ -347,13 +413,16 @@
       "region": "europe",
       "iso2": "FR",
       "difficulty": "easy",
-      "credit": "فرنسا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "فرنسا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/fr.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "f4a883a2868aec9bfddbdaf8cc9343d1ab3779c4d78487c1615825d13d8135f9",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-ita.webp",
+      "img": "img/map-locator-it.webp",
       "a": [
         "إيطاليا",
         "ايطاليا",
@@ -362,13 +431,16 @@
       "region": "europe",
       "iso2": "IT",
       "difficulty": "easy",
-      "credit": "إيطاليا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "إيطاليا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/it.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "4e006a79c84c72871eb174b27e27e66abf44100880c50a20abe42a8f03a47298",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-esp.webp",
+      "img": "img/map-locator-es.webp",
       "a": [
         "إسبانيا",
         "أسبانيا",
@@ -378,13 +450,16 @@
       "region": "europe",
       "iso2": "ES",
       "difficulty": "easy",
-      "credit": "إسبانيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "إسبانيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/es.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "82512e14475b3f4459e38f67ba5186af1507365c648ae6fdf9f5a37c9d459307",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-gbr.webp",
+      "img": "img/map-locator-gb.webp",
       "a": [
         "المملكة المتحدة",
         "بريطانيا",
@@ -396,13 +471,16 @@
       "region": "europe",
       "iso2": "GB",
       "difficulty": "easy",
-      "credit": "المملكة المتحدة · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "المملكة المتحدة · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/gb.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "06250b923cd15bc5b723100a11e4c6f4f1fe11f47a4014779d458439222df779",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-deu.webp",
+      "img": "img/map-locator-de.webp",
       "a": [
         "ألمانيا",
         "Germany"
@@ -410,13 +488,16 @@
       "region": "europe",
       "iso2": "DE",
       "difficulty": "easy",
-      "credit": "ألمانيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "ألمانيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/de.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "235f9b17faaa6f55d30acf2f6c1eafc241bf352fedc9551feaf7d801f99e0cdf",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-grc.webp",
+      "img": "img/map-locator-gr.webp",
       "a": [
         "اليونان",
         "Greece"
@@ -424,13 +505,16 @@
       "region": "europe",
       "iso2": "GR",
       "difficulty": "easy",
-      "credit": "اليونان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "اليونان · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/gr.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "54aa75df013e5b9a5905055d085be596e9d6e7cc6ee6565de8d5b8aaf34633b3",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-prt.webp",
+      "img": "img/map-locator-pt.webp",
       "a": [
         "البرتغال",
         "البرتوغال",
@@ -439,13 +523,16 @@
       "region": "europe",
       "iso2": "PT",
       "difficulty": "easy",
-      "credit": "البرتغال · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "البرتغال · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/pt.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "3781f031861cf8b71748766eb740130387cfea15e68c328cbb1571a8bcb528d3",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-nld.webp",
+      "img": "img/map-locator-nl.webp",
       "a": [
         "هولندا",
         "نيذرلاند",
@@ -456,13 +543,16 @@
       "region": "europe",
       "iso2": "NL",
       "difficulty": "easy",
-      "credit": "هولندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "هولندا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/nl.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "c0c6dcdb0c9ecc040f574ef0f4eb7be6dc4e247b3198c23def1614dd9ae6b08a",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-bel.webp",
+      "img": "img/map-locator-be.webp",
       "a": [
         "بلجيكا",
         "Belgium"
@@ -470,13 +560,16 @@
       "region": "europe",
       "iso2": "BE",
       "difficulty": "easy",
-      "credit": "بلجيكا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "بلجيكا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/be.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "2ec220f800f073f2294264fd57a6597ef7345d05da8c1a5641985bd8db420b72",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-che.webp",
+      "img": "img/map-locator-ch.webp",
       "a": [
         "سويسرا",
         "سويسره",
@@ -485,13 +578,16 @@
       "region": "europe",
       "iso2": "CH",
       "difficulty": "easy",
-      "credit": "سويسرا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "سويسرا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ch.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "266bb01f255fdaa44c9479267b4a8503033f70187bced82e5c1f4980962d790b",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-aut.webp",
+      "img": "img/map-locator-at.webp",
       "a": [
         "النمسا",
         "اوستريا",
@@ -500,13 +596,16 @@
       "region": "europe",
       "iso2": "AT",
       "difficulty": "easy",
-      "credit": "النمسا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "النمسا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/at.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "7053f878af5897e600f3a0ed485d2503a1a030595f7061283a1138369b1d60c0",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-pol.webp",
+      "img": "img/map-locator-pl.webp",
       "a": [
         "بولندا",
         "بولونيا",
@@ -515,13 +614,16 @@
       "region": "europe",
       "iso2": "PL",
       "difficulty": "easy",
-      "credit": "بولندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "بولندا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/pl.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "a60893b2e58945465b2851a42a1b6a378315799f1a6d364f14c230946f0c0e49",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-swe.webp",
+      "img": "img/map-locator-se.webp",
       "a": [
         "السويد",
         "Sweden"
@@ -529,13 +631,16 @@
       "region": "europe",
       "iso2": "SE",
       "difficulty": "easy",
-      "credit": "السويد · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "السويد · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/se.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "6aae0ef4694bfed30f68ea1b63685153f3c99a301b6151dec7a03dad764ee05b",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-nor.webp",
+      "img": "img/map-locator-no.webp",
       "a": [
         "النرويج",
         "نوروي",
@@ -544,13 +649,16 @@
       "region": "europe",
       "iso2": "NO",
       "difficulty": "easy",
-      "credit": "النرويج · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "النرويج · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/no.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "16f92df6a7ab12c73e959ecea47f2ba23471f00544406fefad86925f8e7619f1",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-fin.webp",
+      "img": "img/map-locator-fi.webp",
       "a": [
         "فنلندا",
         "فنلاندا",
@@ -559,13 +667,16 @@
       "region": "europe",
       "iso2": "FI",
       "difficulty": "easy",
-      "credit": "فنلندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "فنلندا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/fi.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "224f3919571650b627b8aace56cc3b21c306325c403ee4e44427c8623351099b",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-dnk.webp",
+      "img": "img/map-locator-dk.webp",
       "a": [
         "الدنمارك",
         "دانمارك",
@@ -574,13 +685,16 @@
       "region": "europe",
       "iso2": "DK",
       "difficulty": "easy",
-      "credit": "الدنمارك · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "الدنمارك · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/dk.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "dabd0c70ed845594db551ee2cecbe8ad9a5c908c31ca5ce4d623a480bccf4060",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-irl.webp",
+      "img": "img/map-locator-ie.webp",
       "a": [
         "أيرلندا",
         "إيرلندا",
@@ -590,13 +704,16 @@
       "region": "europe",
       "iso2": "IE",
       "difficulty": "easy",
-      "credit": "أيرلندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "أيرلندا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ie.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "b43c97aa85d15090ff5606a3b0ddb36cf1a42f9c277a7f6fcc6650e015d95fe1",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-isl.webp",
+      "img": "img/map-locator-is.webp",
       "a": [
         "آيسلندا",
         "أيسلندا",
@@ -606,13 +723,16 @@
       "region": "europe",
       "iso2": "IS",
       "difficulty": "easy",
-      "credit": "آيسلندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "آيسلندا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/is.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "9b2ff91cb1d480253dcfd41d549367724678d58ee95f7ec047fd8e1ecae44c2e",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-cze.webp",
+      "img": "img/map-locator-cz.webp",
       "a": [
         "التشيك",
         "تشيكيا",
@@ -623,13 +743,16 @@
       "region": "europe",
       "iso2": "CZ",
       "difficulty": "normal",
-      "credit": "التشيك · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "التشيك · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/cz.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "ca50a4548832e88edd8f9c61f93ef209c5b4a0e8a8beebd9d6fe3bc4210db163",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-rou.webp",
+      "img": "img/map-locator-ro.webp",
       "a": [
         "رومانيا",
         "Romania"
@@ -637,13 +760,16 @@
       "region": "europe",
       "iso2": "RO",
       "difficulty": "easy",
-      "credit": "رومانيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "رومانيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ro.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "8a3e6dfca2b2b1e5be3e5291b23f4e7a4fdb0ade07ebd439a32e494a20eaa3fe",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-ukr.webp",
+      "img": "img/map-locator-ua.webp",
       "a": [
         "أوكرانيا",
         "اوكرانيا",
@@ -652,13 +778,16 @@
       "region": "europe",
       "iso2": "UA",
       "difficulty": "easy",
-      "credit": "أوكرانيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "أوكرانيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ua.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "13613eb1472065f9de360ffbbbbd9a1d9301847648fde689a08c8fad35810961",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-hrv.webp",
+      "img": "img/map-locator-hr.webp",
       "a": [
         "كرواتيا",
         "Croatia"
@@ -666,13 +795,16 @@
       "region": "europe",
       "iso2": "HR",
       "difficulty": "normal",
-      "credit": "كرواتيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "كرواتيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/hr.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "be1482c924216900f4e2f2460ac0f3d41d6a231c7e98611ec94e135b6d495d00",
+      "view": "regional"
     },
     {
-      "img": "img/map-country-srb.webp",
+      "img": "img/map-locator-rs.webp",
       "a": [
         "صربيا",
         "Serbia"
@@ -680,13 +812,16 @@
       "region": "europe",
       "iso2": "RS",
       "difficulty": "normal",
-      "credit": "صربيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "صربيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/rs.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "35eb857bfbcbb51265c38dd7d86d455339ec3fc7bc3014ac8f4f02c2b6c70923",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-rus.webp",
+      "img": "img/map-locator-ru.webp",
       "a": [
         "روسيا",
         "روسيا الاتحادية",
@@ -695,13 +830,16 @@
       "region": "europe",
       "iso2": "RU",
       "difficulty": "easy",
-      "credit": "روسيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "روسيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ru.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "737b0ef7c81b02c91f3559b2e83bf465d110c51d9bd029158ce45b427ba3642d",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-usa.webp",
+      "img": "img/map-locator-us.webp",
       "a": [
         "الولايات المتحدة",
         "أمريكا",
@@ -713,13 +851,16 @@
       "region": "world",
       "iso2": "US",
       "difficulty": "easy",
-      "credit": "الولايات المتحدة · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "الولايات المتحدة · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/us.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "5a7d88f70c5366821ef9d0daf096611343ed708aa72f1031d2046cdf4faff558",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-can.webp",
+      "img": "img/map-locator-ca.webp",
       "a": [
         "كندا",
         "Canada"
@@ -727,13 +868,16 @@
       "region": "world",
       "iso2": "CA",
       "difficulty": "easy",
-      "credit": "كندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "كندا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ca.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "9278ceeb6d54d22809f448961bdd540146073025f32baa6f113f634d2c1e76e3",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-bra.webp",
+      "img": "img/map-locator-br.webp",
       "a": [
         "البرازيل",
         "Brazil"
@@ -741,13 +885,16 @@
       "region": "world",
       "iso2": "BR",
       "difficulty": "easy",
-      "credit": "البرازيل · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "البرازيل · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/br.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "401a87e79f90dc9beb3edd668460bacebba49b712d9cc9005a390c316256db7b",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-arg.webp",
+      "img": "img/map-locator-ar.webp",
       "a": [
         "الأرجنتين",
         "الارجنتينا",
@@ -756,13 +903,16 @@
       "region": "world",
       "iso2": "AR",
       "difficulty": "easy",
-      "credit": "الأرجنتين · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "الأرجنتين · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ar.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "06991fc6988f1ed8de221ff4c3178dc9d696f5a409be477d77712f6997b286f4",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-chl.webp",
+      "img": "img/map-locator-cl.webp",
       "a": [
         "تشيلي",
         "شيلي",
@@ -771,13 +921,16 @@
       "region": "world",
       "iso2": "CL",
       "difficulty": "easy",
-      "credit": "تشيلي · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "تشيلي · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/cl.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "96edfe993cb9179a569f89c392f3e621210668cd33edfd29bb44a27433a39511",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-mex.webp",
+      "img": "img/map-locator-mx.webp",
       "a": [
         "المكسيك",
         "مكسيكو",
@@ -786,13 +939,16 @@
       "region": "world",
       "iso2": "MX",
       "difficulty": "easy",
-      "credit": "المكسيك · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "المكسيك · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/mx.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "2c62dc0915b148d7b66301a068c554cfdaf8f2af70a012c5c205099483e89df9",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-col.webp",
+      "img": "img/map-locator-co.webp",
       "a": [
         "كولومبيا",
         "Colombia"
@@ -800,13 +956,16 @@
       "region": "world",
       "iso2": "CO",
       "difficulty": "easy",
-      "credit": "كولومبيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "كولومبيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/co.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "31ae0880ded36d27d7b2315a47e309ad138e482f57bc306a9881beaeb35de540",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-per.webp",
+      "img": "img/map-locator-pe.webp",
       "a": [
         "بيرو",
         "Peru"
@@ -814,13 +973,16 @@
       "region": "world",
       "iso2": "PE",
       "difficulty": "easy",
-      "credit": "بيرو · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "بيرو · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/pe.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "8d25df77fafd7f1a0fb0b51b728b1d632b44fbbc0aad3aa55383d4102c1cbed4",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-aus.webp",
+      "img": "img/map-locator-au.webp",
       "a": [
         "أستراليا",
         "اوستراليا",
@@ -830,13 +992,16 @@
       "region": "world",
       "iso2": "AU",
       "difficulty": "easy",
-      "credit": "أستراليا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "أستراليا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/au.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "d944a4a7ccb7a2d4b7232e56f5a35c427e141e6fb5a150b3efb545adbebd930a",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-nzl.webp",
+      "img": "img/map-locator-nz.webp",
       "a": [
         "نيوزيلندا",
         "نيو زيلندا",
@@ -846,13 +1011,16 @@
       "region": "world",
       "iso2": "NZ",
       "difficulty": "easy",
-      "credit": "نيوزيلندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "نيوزيلندا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/nz.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "31e9820aa6154c81161139128484175723ccb98153d47e5c3adcc0a9aad1f7fa",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-jpn.webp",
+      "img": "img/map-locator-jp.webp",
       "a": [
         "اليابان",
         "Japan"
@@ -860,13 +1028,16 @@
       "region": "world",
       "iso2": "JP",
       "difficulty": "easy",
-      "credit": "اليابان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "اليابان · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/jp.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "a35107b6f8b62d932706d1b9ec05c835619ed69a179bceafc320be4f77f46376",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-chn.webp",
+      "img": "img/map-locator-cn.webp",
       "a": [
         "الصين",
         "جمهورية الصين الشعبية",
@@ -875,13 +1046,16 @@
       "region": "world",
       "iso2": "CN",
       "difficulty": "easy",
-      "credit": "الصين · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "الصين · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/cn.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "373e34ab1a38a915c1eb578896191b390512940c1b26f391d3fd52dfed79a622",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-ind.webp",
+      "img": "img/map-locator-in.webp",
       "a": [
         "الهند",
         "India"
@@ -889,13 +1063,16 @@
       "region": "world",
       "iso2": "IN",
       "difficulty": "easy",
-      "credit": "الهند · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "الهند · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/in.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "79462cc27b853e0a45d667f1974867fdf88cd5b89495f6a3a23aaaf4c86e85aa",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-pak.webp",
+      "img": "img/map-locator-pk.webp",
       "a": [
         "باكستان",
         "Pakistan"
@@ -903,13 +1080,16 @@
       "region": "world",
       "iso2": "PK",
       "difficulty": "easy",
-      "credit": "باكستان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "باكستان · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/pk.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "c87e73da3e06b092ae825fc81332c4a75f97af144c66ca5ffd7170b18d981f4e",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-bgd.webp",
+      "img": "img/map-locator-bd.webp",
       "a": [
         "بنغلاديش",
         "بنجلاديش",
@@ -920,13 +1100,16 @@
       "region": "world",
       "iso2": "BD",
       "difficulty": "normal",
-      "credit": "بنغلاديش · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "بنغلاديش · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/bd.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "cf1e1d9fd36c4e375c3d649ee2e6f6afa31bc1b2f74f58a7019145d99dde6c36",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-zaf.webp",
+      "img": "img/map-locator-za.webp",
       "a": [
         "جنوب أفريقيا",
         "جنوب إفريقيا",
@@ -936,13 +1119,16 @@
       "region": "world",
       "iso2": "ZA",
       "difficulty": "easy",
-      "credit": "جنوب أفريقيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "جنوب أفريقيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/za.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "ffd3605cd57f5d69544746c0f3e5fff9e88f4fbb2d075daabae0e94d1e59c3a7",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-ken.webp",
+      "img": "img/map-locator-ke.webp",
       "a": [
         "كينيا",
         "Kenya"
@@ -950,13 +1136,16 @@
       "region": "world",
       "iso2": "KE",
       "difficulty": "normal",
-      "credit": "كينيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "كينيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ke.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "93f7c25773dbcdeb96a36e57f00429d70dc993c0eb0dd78dc77a3df0035e88ff",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-eth.webp",
+      "img": "img/map-locator-et.webp",
       "a": [
         "إثيوبيا",
         "اثيوبيا",
@@ -967,13 +1156,16 @@
       "region": "world",
       "iso2": "ET",
       "difficulty": "normal",
-      "credit": "إثيوبيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "إثيوبيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/et.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "2f00025382292d15430ea8dad2feda76d4865af8283ffb1e756471a9a7f2d34b",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-nga.webp",
+      "img": "img/map-locator-ng.webp",
       "a": [
         "نيجيريا",
         "Nigeria"
@@ -981,13 +1173,16 @@
       "region": "world",
       "iso2": "NG",
       "difficulty": "normal",
-      "credit": "نيجيريا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "نيجيريا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ng.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "77aec152ba35d41826b9f69987c3e0cc8f3167e63c2405cc2945c5f2725ca462",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-tur.webp",
+      "img": "img/map-locator-tr.webp",
       "a": [
         "تركيا",
         "توركيا",
@@ -997,13 +1192,16 @@
       "region": "world",
       "iso2": "TR",
       "difficulty": "easy",
-      "credit": "تركيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "تركيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/tr.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "974470ac54801205870bf0ba8eeae578ea14477b223c2a525d5f56e08ccd8c74",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-irn.webp",
+      "img": "img/map-locator-ir.webp",
       "a": [
         "إيران",
         "جمهورية إيران الإسلامية",
@@ -1012,13 +1210,16 @@
       "region": "world",
       "iso2": "IR",
       "difficulty": "easy",
-      "credit": "إيران · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "إيران · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/ir.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "b8c4547141e2156b8c24b405f53862d8ca77c9e2c07e3a0943a8ad204941ac98",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-idn.webp",
+      "img": "img/map-locator-id.webp",
       "a": [
         "إندونيسيا",
         "اندونيسيا",
@@ -1028,13 +1229,16 @@
       "region": "world",
       "iso2": "ID",
       "difficulty": "easy",
-      "credit": "إندونيسيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "إندونيسيا · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/id.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "4a41c1c328d8aec6007c8c85f3bb24672ff849c49cefd8db51da340180cfd779",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-kor.webp",
+      "img": "img/map-locator-kr.webp",
       "a": [
         "كوريا الجنوبية",
         "كوريا جنوبية",
@@ -1045,13 +1249,16 @@
       "region": "world",
       "iso2": "KR",
       "difficulty": "easy",
-      "credit": "كوريا الجنوبية · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "كوريا الجنوبية · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/kr.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "39bca94c3cfa18a8354c3ebff48cbeb1ce6636f069b6f9c1e11845732765533d",
+      "view": "contextual"
     },
     {
-      "img": "img/map-country-tha.webp",
+      "img": "img/map-locator-th.webp",
       "a": [
         "تايلاند",
         "تايلند",
@@ -1060,10 +1267,13 @@
       "region": "world",
       "iso2": "TH",
       "difficulty": "easy",
-      "credit": "تايلاند · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
-      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "credit": "تايلاند · Locator Maps (acidus99) · نطاق عام؛ قُرّبت الخريطة وعُدّلت الألوان وأزيلت التسميات.",
+      "author": "acidus99",
+      "source": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/svgs/th.svg",
       "license": "Public domain",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+      "licenseUrl": "https://github.com/acidus99/Locator-Maps/blob/5952b6564fae52cb225d216981e94a440dca7b32/README.md#licenses",
+      "sourceSha256": "26955b999b36eac6189f90d634ab6f9b3e3d7f077d5a6280f0ffbdac1fffe4ac",
+      "view": "contextual"
     }
   ]
 }

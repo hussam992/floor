@@ -1,0 +1,401 @@
+{
+  "n": "لوحات مرورية",
+  "e": "🚸",
+  "items": [
+    {
+      "img": "img/sign-simple-stop.webp",
+      "a": [
+        "قف",
+        "توقف",
+        "ستوب",
+        "علامة قف",
+        "إشارة قف"
+      ],
+      "difficulty": "easy",
+      "credit": "قف · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://istitlaa.ncc.gov.sa/ar/transportation/mot/saudihighwaycode/Documents/SHC%20602%20final.pdf"
+    },
+    {
+      "img": "img/sign-simple-hump.webp",
+      "a": [
+        "مطب",
+        "مطبة",
+        "مطبات",
+        "مطب صناعي",
+        "مطب سرعة",
+        "مطب في الطريق"
+      ],
+      "difficulty": "easy",
+      "credit": "مطب · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-roundabout.webp",
+      "a": [
+        "دوار",
+        "دوار مروري",
+        "ميدان",
+        "دوران مروري",
+        "راوند اباوت"
+      ],
+      "difficulty": "easy",
+      "credit": "دوار · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-no-entry.webp",
+      "a": [
+        "ممنوع الدخول",
+        "لا تدخل",
+        "لا دخول",
+        "دخول ممنوع",
+        "منع الدخول",
+        "ممنوع تدخل"
+      ],
+      "difficulty": "easy",
+      "credit": "ممنوع الدخول · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-parking.webp",
+      "a": [
+        "مواقف",
+        "موقف",
+        "مواقف سيارات",
+        "موقف سيارات",
+        "باركنج",
+        "باركينغ",
+        "باركينج"
+      ],
+      "difficulty": "easy",
+      "credit": "مواقف · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-no-parking.webp",
+      "a": [
+        "ممنوع الوقوف",
+        "ممنوع الاصطفاف",
+        "لا تصطف",
+        "لا وقوف",
+        "منع الوقوف",
+        "وقوف ممنوع",
+        "ممنوع الركن"
+      ],
+      "difficulty": "easy",
+      "credit": "ممنوع الوقوف · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-crosswalk.webp",
+      "a": [
+        "مشاة",
+        "المشاة",
+        "ممر مشاة",
+        "معبر مشاة",
+        "عبور المشاة",
+        "معبر المشاة"
+      ],
+      "difficulty": "easy",
+      "credit": "مشاة · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-school.webp",
+      "a": [
+        "مدرسة",
+        "المدرسة",
+        "مدارس",
+        "أطفال",
+        "عبور أطفال",
+        "معبر مدرسة",
+        "طلاب"
+      ],
+      "difficulty": "easy",
+      "credit": "مدرسة · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-winding.webp",
+      "a": [
+        "متعرج",
+        "متعرجة",
+        "تعرج",
+        "طريق متعرج",
+        "طريق متعرجة",
+        "منعطفات",
+        "طريق فيه منعطفات",
+        "منعطفات متتالية"
+      ],
+      "difficulty": "easy",
+      "credit": "متعرج · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-falling-rocks.webp",
+      "a": [
+        "صخور",
+        "الصخور",
+        "سقوط صخور",
+        "سقوط الصخور",
+        "صخور متساقطة",
+        "تساقط الصخور",
+        "تساقط صخور"
+      ],
+      "difficulty": "easy",
+      "credit": "صخور · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-works.webp",
+      "a": [
+        "حفريات",
+        "حفر",
+        "أعمال طريق",
+        "أعمال طرق",
+        "اشغال",
+        "أشغال طريق",
+        "أشغال طرق",
+        "عمالة بالطريق",
+        "صيانة الطريق"
+      ],
+      "difficulty": "easy",
+      "credit": "حفريات · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-signal.webp",
+      "a": [
+        "إشارة ضوئية",
+        "اشارة ضوئية",
+        "اشاره ضوئيه",
+        "ضوئية",
+        "إشارة مرور",
+        "إشارات مرور",
+        "إشارة ضوئيّة",
+        "إشارات ضوئية"
+      ],
+      "difficulty": "easy",
+      "credit": "إشارة ضوئية · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-slippery.webp",
+      "a": [
+        "انزلاق",
+        "زلق",
+        "تزحلق",
+        "طريق زلق",
+        "طريق منزلق",
+        "طريق تزحلق",
+        "سطح زلق"
+      ],
+      "difficulty": "easy",
+      "credit": "انزلاق · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-tunnel.webp",
+      "a": [
+        "نفق",
+        "النفق",
+        "أنفاق",
+        "دخول نفق",
+        "مدخل نفق"
+      ],
+      "difficulty": "easy",
+      "credit": "نفق · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-railway.webp",
+      "a": [
+        "قطار",
+        "القطار",
+        "سكة",
+        "سكة حديد",
+        "عبور قطار",
+        "معبر قطار",
+        "سكة حديدية"
+      ],
+      "difficulty": "easy",
+      "credit": "قطار · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-cycle-lane.webp",
+      "a": [
+        "دراجات",
+        "دراجة",
+        "الدراجات",
+        "دراجات هوائية",
+        "مسار دراجات",
+        "مسار الدراجات",
+        "بسكليت",
+        "بسكليتات"
+      ],
+      "difficulty": "easy",
+      "credit": "دراجات · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-camel.webp",
+      "a": [
+        "جمل",
+        "جمال",
+        "إبل",
+        "ابل",
+        "ناقة",
+        "عبور جمال",
+        "عبور الإبل",
+        "معبر جمال"
+      ],
+      "difficulty": "easy",
+      "credit": "جمل · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-hospital.webp",
+      "a": [
+        "مستشفى",
+        "المستشفى",
+        "مستشفي",
+        "مستشفيات"
+      ],
+      "difficulty": "easy",
+      "credit": "مستشفى · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-fuel.webp",
+      "a": [
+        "بنزين",
+        "وقود",
+        "محطة وقود",
+        "محطة بنزين",
+        "محطة بترول",
+        "بترول"
+      ],
+      "difficulty": "easy",
+      "credit": "بنزين · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-no-u-turn.webp",
+      "a": [
+        "ممنوع الالتفاف",
+        "ممنوع الدوران",
+        "ممنوع الالتفاف للخلف",
+        "ممنوع الرجوع للخلف",
+        "ممنوع يوترن",
+        "لا تلف للخلف",
+        "لا دوران للخلف"
+      ],
+      "difficulty": "easy",
+      "credit": "ممنوع الالتفاف · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-one-way.webp",
+      "a": [
+        "اتجاه واحد",
+        "اتجاه واحد فقط",
+        "طريق اتجاه واحد",
+        "طريق باتجاه واحد",
+        "سير باتجاه واحد"
+      ],
+      "difficulty": "easy",
+      "credit": "اتجاه واحد · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-give-way.webp",
+      "a": [
+        "أولوية",
+        "اولويه",
+        "أعط الأفضلية",
+        "الأفضلية",
+        "افسح الطريق",
+        "إعطاء أولوية",
+        "أعط أولوية",
+        "أفسح المجال"
+      ],
+      "difficulty": "easy",
+      "credit": "أولوية · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://istitlaa.ncc.gov.sa/ar/transportation/mot/saudihighwaycode/Documents/SHC%20602%20final.pdf"
+    },
+    {
+      "img": "img/sign-simple-no-passing.webp",
+      "a": [
+        "ممنوع التجاوز",
+        "لا تتجاوز",
+        "لا تجاوز",
+        "منع التجاوز",
+        "ممنوع التخطي بين السيارات",
+        "تجاوز ممنوع"
+      ],
+      "difficulty": "easy",
+      "credit": "ممنوع التجاوز · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-narrow.webp",
+      "a": [
+        "تضييق",
+        "يضيق",
+        "ضيق",
+        "طريق ضيق",
+        "طريق يضيق",
+        "تضيق الطريق",
+        "تضييق الطريق"
+      ],
+      "difficulty": "easy",
+      "credit": "تضييق · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-dead-end.webp",
+      "a": [
+        "مسدود",
+        "طريق مسدود",
+        "طريق مغلق",
+        "غير نافذ",
+        "نهاية الطريق",
+        "طريق غير نافذ"
+      ],
+      "difficulty": "easy",
+      "credit": "مسدود · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-no-trucks.webp",
+      "a": [
+        "ممنوع الشاحنات",
+        "ممنوع الشاحنة",
+        "منع الشاحنات",
+        "لا شاحنات",
+        "ممنوع مرور الشاحنات"
+      ],
+      "difficulty": "easy",
+      "credit": "ممنوع الشاحنات · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://unece.org/road-traffic-and-road-signs-and-signals-agreements-and-conventions"
+    },
+    {
+      "img": "img/sign-simple-speed-40.webp",
+      "a": [
+        "سرعة 40",
+        "40",
+        "٤٠",
+        "أربعين",
+        "اربعين",
+        "أربعون",
+        "السرعة أربعين",
+        "حد السرعة ٤٠",
+        "سرعة أربعين"
+      ],
+      "difficulty": "easy",
+      "credit": "سرعة 40 · رسم مبسّط أصلي للعبة، وليس نسخة للاستخدام على الطرق.",
+      "source": "https://istitlaa.ncc.gov.sa/ar/transportation/mot/saudihighwaycode/Documents/SHC%20602%20final.pdf"
+    }
+  ]
+}

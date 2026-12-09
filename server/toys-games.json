@@ -1,0 +1,358 @@
+{
+  "n": "ألعاب وتسلية",
+  "e": "🧸",
+  "items": [
+    {
+      "img": "img/toy-domino.webp",
+      "a": [
+        "دومينو",
+        "الدومينو",
+        "ضومنة",
+        "ضومنه",
+        "لعبة دومينو",
+        "حجارة الدومينو"
+      ],
+      "difficulty": "easy",
+      "source": "https://commons.wikimedia.org/wiki/File:Dominospiel.JPG",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dominospiel.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "File:Dominospiel.JPG",
+      "credit": "Peng (النسبة وفق صفحة المصدر) — CC BY-SA 3.0 (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Dominospiel.JPG"
+    },
+    {
+      "img": "img/toy-kite.webp",
+      "a": [
+        "طائرة ورقية",
+        "طيارة ورقية",
+        "طيارة ورق",
+        "طائرة ورق",
+        "طائرة من ورق",
+        "طايرة ورقية"
+      ],
+      "difficulty": "easy",
+      "credit": "رسم أصلي للعبة الأرض",
+      "source": "alard:original-art/toy-kite",
+      "imageChanges": "رسم أصلي مباشر وتحويل إلى WebP"
+    },
+    {
+      "img": "img/toy-yoyo.webp",
+      "a": [
+        "يويو",
+        "يو يو",
+        "لعبة اليويو",
+        "اليويو"
+      ],
+      "difficulty": "easy",
+      "source": "https://commons.wikimedia.org/wiki/File:Yo-Yo-Plastic-Toy-Green.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Yo-Yo-Plastic-Toy-Green.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "title": "File:Yo-Yo-Plastic-Toy-Green.jpg",
+      "credit": "Evan-Amos — Public domain (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/2/24/Yo-Yo-Plastic-Toy-Green.jpg"
+    },
+    {
+      "img": "img/toy-spinningtop.webp",
+      "a": [
+        "دوامة",
+        "بلبل",
+        "لعبة دوارة",
+        "لعبة الدوامة",
+        "دوامة خشبية"
+      ],
+      "difficulty": "easy",
+      "source": "https://commons.wikimedia.org/wiki/File:A_tough_gang_of_Spinning_Tops_(cropped).jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_tough_gang_of_Spinning_Tops_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "File:A tough gang of Spinning Tops (cropped).jpg",
+      "credit": "Davidturnswood — CC BY-SA 3.0 (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/3/3b/A_tough_gang_of_Spinning_Tops_%28cropped%29.jpg"
+    },
+    {
+      "img": "img/toy-chess.webp",
+      "a": [
+        "شطرنج",
+        "الشطرنج",
+        "رقعة شطرنج",
+        "لوح الشطرنج",
+        "لعبة الشطرنج"
+      ],
+      "difficulty": "easy",
+      "source": "https://commons.wikimedia.org/wiki/File:Modern_Fianchetto_Setup._Chess_game_Staunton_No._6.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Modern_Fianchetto_Setup._Chess_game_Staunton_No._6.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "title": "File:Modern Fianchetto Setup. Chess game Staunton No. 6.jpg",
+      "credit": "Wilfredo Rodríguez (Wilfredor) — CC0 (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/19/Modern_Fianchetto_Setup._Chess_game_Staunton_No._6.jpg"
+    },
+    {
+      "img": "img/toy-jigsaw.webp",
+      "a": [
+        "بازل",
+        "بَزل",
+        "بازل صور",
+        "أحجية تركيب",
+        "لعبة تركيب الصور",
+        "قطع التركيب",
+        "لغز التركيب",
+        "تركيب صورة"
+      ],
+      "difficulty": "easy",
+      "source": "https://commons.wikimedia.org/wiki/File:Jigsaw_puzzle_01_by_Scouten.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Jigsaw_puzzle_01_by_Scouten.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "File:Jigsaw puzzle 01 by Scouten.jpg",
+      "credit": "Scouten — CC BY-SA 3.0 (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/6/66/Jigsaw_puzzle_01_by_Scouten.jpg"
+    },
+    {
+      "img": "img/toy-bubble.webp",
+      "a": [
+        "فقاعات صابون",
+        "فقاعة صابون",
+        "فقاعات",
+        "فقاقيع",
+        "فقاعات الصابون"
+      ],
+      "difficulty": "easy",
+      "source": "https://commons.wikimedia.org/wiki/File:Reflection_in_a_soap_bubble_edit.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Reflection_in_a_soap_bubble_edit.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "File:Reflection in a soap bubble edit.jpg",
+      "credit": "Brocken Inaglory. The image was edited by user:Alvesgaspar — CC BY-SA 3.0 (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/9/94/Reflection_in_a_soap_bubble_edit.jpg"
+    },
+    {
+      "img": "img/toy-teddy.webp",
+      "a": [
+        "دبدوب",
+        "دب لعبة",
+        "دب محشو",
+        "دب قماش",
+        "دب تيدي",
+        "تيدي بير",
+        "دب دمية"
+      ],
+      "difficulty": "easy",
+      "source": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "File:Teddy bear early 1900s - Smithsonian Museum of Natural History.jpg",
+      "credit": "Smithsonian Museum of Natural History — CC BY-SA 2.0 (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg"
+    },
+    {
+      "img": "img/toy-marble.webp",
+      "a": [
+        "كرات زجاجية",
+        "كرات زجاج",
+        "بلّي",
+        "بلي",
+        "جلول",
+        "كريات زجاجية",
+        "دحل"
+      ],
+      "difficulty": "medium",
+      "source": "https://commons.wikimedia.org/wiki/File:Marble_collector_-_Flickr_-_smkybear.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Marble_collector_-_Flickr_-_smkybear.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "File:Marble collector - Flickr - smkybear.jpg",
+      "credit": "Wendy — CC BY-SA 2.0 (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/8/83/Marble_collector_-_Flickr_-_smkybear.jpg"
+    },
+    {
+      "img": "img/toy-pinwheel.webp",
+      "a": [
+        "مروحة ورقية",
+        "مروحة لعبة",
+        "دوّارة الريح",
+        "مروحة ورق",
+        "مروحة هوائية لعبة"
+      ],
+      "difficulty": "medium",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_pinwheel.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Green_pinwheel.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "File:Green pinwheel.jpg",
+      "credit": "Tom Woodward — CC BY-SA 2.0 (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Green_pinwheel.jpg"
+    },
+    {
+      "img": "img/toy-cards.webp",
+      "a": [
+        "ورق لعب",
+        "ورق الشدة",
+        "كوتشينة",
+        "شدة",
+        "ورق الكوتشينة",
+        "كروت لعب",
+        "أوراق اللعب"
+      ],
+      "difficulty": "easy",
+      "source": "https://commons.wikimedia.org/wiki/File:AcetoFive.JPG",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:AcetoFive.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "File:AcetoFive.JPG",
+      "credit": "Ron Maijen — CC BY-SA 3.0 (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/5/58/AcetoFive.JPG"
+    },
+    {
+      "img": "img/toy-slinky.webp",
+      "a": [
+        "زنبرك لعبة",
+        "لعبة الزنبرك",
+        "سوستة لعبة",
+        "لعبة السوستة",
+        "سلينكي",
+        "زنبرك حلزوني"
+      ],
+      "difficulty": "medium",
+      "source": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "File:2006-02-04 Metal spiral.jpg",
+      "credit": "Roger McLassus — CC BY-SA 3.0 (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2006-02-04_Metal_spiral.jpg"
+    },
+    {
+      "img": "img/toy-slide.webp",
+      "a": [
+        "زحليقة",
+        "زحلاقة",
+        "زلّاقة",
+        "زحلاقية",
+        "زحليقه",
+        "مزلقان"
+      ],
+      "difficulty": "easy",
+      "credit": "رسم أصلي للعبة الأرض",
+      "source": "alard:original-art/toy-slide",
+      "imageChanges": "رسم أصلي مباشر وتحويل إلى WebP"
+    },
+    {
+      "img": "img/toy-dice.webp",
+      "a": [
+        "نرد",
+        "زهر",
+        "حجر نرد",
+        "مكعبات نرد",
+        "حجر الزهر"
+      ],
+      "difficulty": "easy",
+      "source": "https://commons.wikimedia.org/wiki/File:6sided_dice_(cropped).jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:6sided_dice_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "File:6sided dice (cropped).jpg",
+      "credit": "Diacritica — CC BY-SA 3.0 (Wikimedia Commons)",
+      "imageChanges": "تصغير وتحويل إلى WebP",
+      "originalImage": "https://upload.wikimedia.org/wikipedia/commons/1/1c/6sided_dice_%28cropped%29.jpg"
+    },
+    {
+      "img": "img/toy-rope.webp",
+      "a": [
+        "حبل قفز",
+        "حبل نط",
+        "حبل النط",
+        "حبل للقفز",
+        "لعبة نط الحبل"
+      ],
+      "difficulty": "easy",
+      "credit": "رسم أصلي للعبة الأرض",
+      "source": "alard:original-art/toy-rope",
+      "imageChanges": "رسم أصلي مباشر وتحويل إلى WebP"
+    },
+    {
+      "img": "img/toy-balloons.webp",
+      "a": [
+        "بالونات",
+        "بالون",
+        "بلالين",
+        "بالونات حفلة"
+      ],
+      "difficulty": "easy",
+      "credit": "رسم أصلي للعبة الأرض",
+      "source": "alard:original-art/toy-balloons",
+      "imageChanges": "رسم أصلي مباشر وتحويل إلى WebP"
+    },
+    {
+      "img": "img/toy-hula.webp",
+      "a": [
+        "هولا هوب",
+        "هولاهوب",
+        "طوق خصر",
+        "طوق هولا هوب",
+        "طوق دوران"
+      ],
+      "difficulty": "medium",
+      "credit": "رسم أصلي للعبة الأرض",
+      "source": "alard:original-art/toy-hula",
+      "imageChanges": "رسم أصلي مباشر وتحويل إلى WebP"
+    },
+    {
+      "img": "img/toy-swing.webp",
+      "a": [
+        "أرجوحة",
+        "ارجوحة",
+        "مرجيحة",
+        "مرجوحة",
+        "مراجيح"
+      ],
+      "difficulty": "easy",
+      "credit": "رسم أصلي للعبة الأرض",
+      "source": "alard:original-art/toy-swing",
+      "imageChanges": "رسم أصلي مباشر وتحويل إلى WebP"
+    },
+    {
+      "img": "img/toy-blocks.webp",
+      "a": [
+        "مكعبات بناء",
+        "مكعبات خشب",
+        "مكعبات أطفال",
+        "لعبة المكعبات",
+        "قطع بناء",
+        "مربعات بناء"
+      ],
+      "difficulty": "medium",
+      "credit": "رسم أصلي للعبة الأرض",
+      "source": "alard:original-art/toy-blocks",
+      "imageChanges": "رسم أصلي مباشر وتحويل إلى WebP"
+    },
+    {
+      "img": "img/toy-rockinghorse.webp",
+      "a": [
+        "حصان هزاز",
+        "الحصان الهزاز",
+        "حصان خشبي هزاز",
+        "حصان لعبة هزاز",
+        "حصان يتأرجح"
+      ],
+      "difficulty": "easy",
+      "credit": "رسم أصلي للعبة الأرض",
+      "source": "alard:original-art/toy-rockinghorse",
+      "imageChanges": "رسم أصلي مباشر وتحويل إلى WebP"
+    }
+  ]
+}

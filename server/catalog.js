@@ -20,12 +20,13 @@ function loadCatalog() {
       ...categories.map(category => {
         if (category.n === 'معالم')
           return { ...category, items: [...category.items, ...worldLandmarks].filter(item => !excluded.has(item.img)).concat(items) };
+        if (category.n === 'لوحات مرورية') return require('./traffic-easy.json');
         if (category.n === 'آلات موسيقية') return require('./instruments-easy.json');
         if (category.n === 'أعلام') return prepareFlags(category, require('./arab-flags-extra.json'));
         return category;
       }),
       require('./vegetables.json'),
-      require('./hero-fighters.json'),
+      require('./toys-games.json'),
       prepareMaps(require('./country-maps.json')),
     ],
   };

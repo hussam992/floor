@@ -5,7 +5,11 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const { loadCatalog } = require('../server/catalog');
 const { decideVoice } = require('../server/answers');
-const { items } = loadCatalog().categories.find(category => category.n === 'أبطال ومقاتلون');
+const { items } = require('../server/hero-fighters.json');
+
+test('the archived hero clues no longer appear in the active categories', () => {
+  assert.ok(!loadCatalog().categories.some(category => category.n === 'أبطال ومقاتلون'));
+});
 
 test('the hero category has 16 distinct WebP images and an even four-series mix', () => {
   assert.equal(items.length, 16);
