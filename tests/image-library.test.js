@@ -32,7 +32,7 @@ test('every active question has Arabic answers, credits and a unique valid local
   }
 });
 
-test('Stage 3 replacements preserve the 50 inventions and cover 50 vehicles and 66 flags', () => {
+test('Stage 3 replacements preserve the 50 inventions and cover 50 vehicles and 70 flags', () => {
   const inventions = category('اختراعات');
   assert.equal(inventions.items.length, 50);
   for (let i = 0; i < 50; i++) {
@@ -40,7 +40,7 @@ test('Stage 3 replacements preserve the 50 inventions and cover 50 vehicles and 
   }
   assert.equal(category('مركبات').items.length, 50);
   const flags = category('أعلام').items;
-  assert.equal(flags.length, 66);
+  assert.equal(flags.length, 70);
   assert.ok(flags.every(item => /^img\/stage3-flag-[a-z]{2}\.webp$/.test(item.img) && item.license === 'MIT'));
   assert.equal(flags.find(item => item.a.includes('أوكرانيا')).img, 'img/stage3-flag-ua.webp');
   assert.equal(flags.find(item => item.a.includes('سوريا')).img, 'img/stage3-flag-sy.webp');

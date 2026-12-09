@@ -7,8 +7,9 @@ const pub = path.join(__dirname, 'public');
 app.use((req,res,next)=>{if (/^\/(questions\.json|library-report\.json|raw)([./]|$)/i.test(req.path)) return res.sendStatus(404);next();});
 app.use(express.static(pub));
 
+const { rotateDeck } = require('./server/geography');
 const { categories: Q, hasPhotos } = require('./server/catalog').loadCatalog();
-app.get('/api/solo-categories',(req,res)=>res.json(Q.filter(c=>c.items.length).map(c=>({n:c.n,e:c.e,i:c.items.map(x=>[x.img,...x.a])}))));
+app.get('/api/solo-categories',(req,res)=>res.json(Q.filter(c=>c.items.length).map(c=>({n:c.n,e:c.e,...(c.ordered&&{ordered:true}),i:c.items.map(x=>[x.img,...x.a])}))));
 app.get('/api/credits',(req,res)=>res.json(Q.flatMap(c=>c.items.filter(x=>x.credit).map(x=>({credit:x.credit,source:x.source,licenseUrl:x.licenseUrl})))));
 const CH = require('./server/chars.json');
 console.log('الفئات:', Q.length, hasPhotos ? '(صور حقيقية)' : '(إيموجي احتياطي)');
@@ -177,8 +178,19 @@ function go(R, c, cell) {
   if (R.pl[d].dc) { io.to(R.code).emit('announce', R.pl[d].name + ' انسحب — تنتقل مربعاته تلقائياً'); return setTimeout(() => finish(R, c, cell, true, true), 1200); }
   startDuel(R, c, cell);
 }
-function nextDeck(R,cat){R.seen ||= new Map();let seen=R.seen.get(cat)||new Set();const all=Q[cat].items;let fresh=shuffle(all.filter(x=>!seen.has(x.img)));if(!fresh.length){seen=new Set();fresh=shuffle(all);}R.seen.set(cat,seen);return fresh;}
-function markSeen(R,D){R.seen.get(R.cat[D.cell]).add(D.deck[D.k%D.deck.length].img);}
+function nextDeck(R,cat){
+  const category=Q[cat],all=category.items;
+  if(category.ordered){
+    R.geoOffsets ||= new Map();
+    return rotateDeck(all,R.geoOffsets.get(cat)||0);
+  }
+  R.seen ||= new Map();
+  let seen=R.seen.get(cat)||new Set(),fresh=shuffle(all.filter(x=>!seen.has(x.img)));
+  if(!fresh.length){seen=new Set();fresh=shuffle(all);}
+  R.seen.set(cat,seen);
+  return fresh;
+}
+function markSeen(R,D){if(!D.cat.ordered)R.seen.get(R.cat[D.cell]).add(D.deck[D.k%D.deck.length].img);}
 function startDuel(R, c, cell) {
   const d = R.own[cell], D = R.D = { id: crypto.randomUUID(), last: performance.now(), c, d, cell, sides: [c, d], t: [DUEL_SECS, DUEL_SECS], turn: 0, k: 0, flash: '', n: 0, cat: Q[R.cat[cell]], deck: nextDeck(R,R.cat[cell]) };
   D.iv = setInterval(() => {
@@ -189,7 +201,15 @@ function startDuel(R, c, cell) {
   emit(R);
 }
 function charge(R){const D=R.D;if(!D)return false;const now=performance.now();D.t[D.turn]-=(now-D.last)/1000;D.last=now;if(D.t[D.turn]<=0){endDuel(R,D.turn);return false;}return true;}
-const emit = R => { const D = R.D; if (D) io.to(R.code).emit('duel', { id: D.id, qid: `${D.id}:${D.k}`, sides: D.sides, names: D.sides.map(i => R.pl[i].name), faces: D.sides.map(i => R.pl[i].face), t: D.t.map(x => Math.max(0, +x.toFixed(1))), turn: D.turn, item: D.deck[D.k % D.deck.length].img, cat: D.cat.e + ' ' + D.cat.n, flash: D.flash }); };
+const emit = R => {
+  const D = R.D;
+  if (!D) return;
+  if(D.cat.ordered && D.lastGeoQuestion!==D.k){
+    D.lastGeoQuestion=D.k;
+    const cat=R.cat[D.cell];
+    R.geoOffsets.set(cat,((R.geoOffsets.get(cat)||0)+1)%D.deck.length);
+  }
+  io.to(R.code).emit('duel', { id: D.id, qid: `${D.id}:${D.k}`, sides: D.sides, names: D.sides.map(i => R.pl[i].name), faces: D.sides.map(i => R.pl[i].face), t: D.t.map(x => Math.max(0, +x.toFixed(1))), turn: D.turn, item: D.deck[D.k % D.deck.length].img, cat: D.cat.e + ' ' + D.cat.n, flash: D.flash }); };
 function endDuel(R, loserSide) { const D = R.D; clearInterval(D.iv); R.D = null; finish(R, D.c, D.cell, loserSide == 1, loserSide == 1 && R.pl[D.d].dc); }
 // الفائز يأخذ المربع المتنازع عليه فقط. إذا نزلت مربعات الخاسر عن نصف عدد مربعاته الابتدائي يُقصى وتنتقل كل مربعاته للفائز.
 function finish(R, c, cell, challengerWon, forfeit) {

@@ -1,5 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
+const { prepareFlags, prepareMaps } = require('./geography');
 
 const catalogFile = path.join(__dirname, 'questions.json');
 
@@ -16,13 +17,16 @@ function loadCatalog() {
   return {
     hasPhotos,
     categories: [
-      ...categories.map(category => category.n === 'معالم'
-        ? { ...category, items: [...category.items, ...worldLandmarks].filter(item => !excluded.has(item.img)).concat(items) }
-        : category.n === 'آلات موسيقية'
-          ? require('./instruments-easy.json')
-          : category),
+      ...categories.map(category => {
+        if (category.n === 'معالم')
+          return { ...category, items: [...category.items, ...worldLandmarks].filter(item => !excluded.has(item.img)).concat(items) };
+        if (category.n === 'آلات موسيقية') return require('./instruments-easy.json');
+        if (category.n === 'أعلام') return prepareFlags(category, require('./arab-flags-extra.json'));
+        return category;
+      }),
       require('./vegetables.json'),
       require('./hero-fighters.json'),
+      prepareMaps(require('./country-maps.json')),
     ],
   };
 }

@@ -1,0 +1,1069 @@
+{
+  "n": "خرائط البلدان",
+  "e": "🗺️",
+  "sourceNotes": "محاكاة مبسطة من بيانات Natural Earth 5.1.2 للتعرّف على الشكل فقط، لا تمثّل موقفًا من الحدود. تُعرض بعض المناطق البعيدة خارج الإطار أو في مربعات جانبية.",
+  "items": [
+    {
+      "img": "img/map-country-sau.webp",
+      "a": [
+        "السعودية",
+        "المملكة العربية السعودية",
+        "Saudi Arabia"
+      ],
+      "region": "arab",
+      "iso2": "SA",
+      "difficulty": "easy",
+      "credit": "السعودية · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-egy.webp",
+      "a": [
+        "مصر",
+        "جمهورية مصر العربية",
+        "Egypt"
+      ],
+      "region": "arab",
+      "iso2": "EG",
+      "difficulty": "easy",
+      "credit": "مصر · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-are.webp",
+      "a": [
+        "الإمارات",
+        "الإمارات العربية المتحدة",
+        "دولة الإمارات",
+        "UAE",
+        "United Arab Emirates"
+      ],
+      "region": "arab",
+      "iso2": "AE",
+      "difficulty": "easy",
+      "credit": "الإمارات · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-qat.webp",
+      "a": [
+        "قطر",
+        "دولة قطر",
+        "Qatar"
+      ],
+      "region": "arab",
+      "iso2": "QA",
+      "difficulty": "normal",
+      "credit": "قطر · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-kwt.webp",
+      "a": [
+        "الكويت",
+        "دولة الكويت",
+        "Kuwait"
+      ],
+      "region": "arab",
+      "iso2": "KW",
+      "difficulty": "normal",
+      "credit": "الكويت · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-bhr.webp",
+      "a": [
+        "البحرين",
+        "مملكة البحرين",
+        "Bahrain"
+      ],
+      "region": "arab",
+      "iso2": "BH",
+      "difficulty": "normal",
+      "credit": "البحرين · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-omn.webp",
+      "a": [
+        "عُمان",
+        "سلطنة عمان",
+        "Oman"
+      ],
+      "region": "arab",
+      "iso2": "OM",
+      "difficulty": "easy",
+      "credit": "عُمان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-yem.webp",
+      "a": [
+        "اليمن",
+        "الجمهورية اليمنية",
+        "Yemen"
+      ],
+      "region": "arab",
+      "iso2": "YE",
+      "difficulty": "easy",
+      "credit": "اليمن · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-irq.webp",
+      "a": [
+        "العراق",
+        "جمهورية العراق",
+        "Iraq"
+      ],
+      "region": "arab",
+      "iso2": "IQ",
+      "difficulty": "easy",
+      "credit": "العراق · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-jor.webp",
+      "a": [
+        "الأردن",
+        "المملكة الأردنية الهاشمية",
+        "Jordan"
+      ],
+      "region": "arab",
+      "iso2": "JO",
+      "difficulty": "easy",
+      "credit": "الأردن · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-pse.webp",
+      "a": [
+        "فلسطين",
+        "دولة فلسطين",
+        "Palestine"
+      ],
+      "region": "arab",
+      "iso2": "PS",
+      "difficulty": "easy",
+      "credit": "فلسطين · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-lbn.webp",
+      "a": [
+        "لبنان",
+        "الجمهورية اللبنانية",
+        "Lebanon"
+      ],
+      "region": "arab",
+      "iso2": "LB",
+      "difficulty": "normal",
+      "credit": "لبنان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-syr.webp",
+      "a": [
+        "سوريا",
+        "سورية",
+        "الجمهورية العربية السورية",
+        "Syria"
+      ],
+      "region": "arab",
+      "iso2": "SY",
+      "difficulty": "easy",
+      "credit": "سوريا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-mar.webp",
+      "a": [
+        "المغرب",
+        "المملكة المغربية",
+        "Morocco"
+      ],
+      "region": "arab",
+      "iso2": "MA",
+      "difficulty": "easy",
+      "credit": "المغرب · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-dza.webp",
+      "a": [
+        "الجزائر",
+        "الجمهورية الجزائرية",
+        "Algeria"
+      ],
+      "region": "arab",
+      "iso2": "DZ",
+      "difficulty": "easy",
+      "credit": "الجزائر · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-tun.webp",
+      "a": [
+        "تونس",
+        "الجمهورية التونسية",
+        "Tunisia"
+      ],
+      "region": "arab",
+      "iso2": "TN",
+      "difficulty": "easy",
+      "credit": "تونس · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-lby.webp",
+      "a": [
+        "ليبيا",
+        "Lybia",
+        "Libya"
+      ],
+      "region": "arab",
+      "iso2": "LY",
+      "difficulty": "easy",
+      "credit": "ليبيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-sdn.webp",
+      "a": [
+        "السودان",
+        "جمهورية السودان",
+        "Sudan"
+      ],
+      "region": "arab",
+      "iso2": "SD",
+      "difficulty": "easy",
+      "credit": "السودان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-mrt.webp",
+      "a": [
+        "موريتانيا",
+        "مورطانيا",
+        "الجمهورية الإسلامية الموريتانية",
+        "Mauritania"
+      ],
+      "region": "arab",
+      "iso2": "MR",
+      "difficulty": "normal",
+      "credit": "موريتانيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-som.webp",
+      "a": [
+        "الصومال",
+        "جمهورية الصومال",
+        "Somalia"
+      ],
+      "region": "arab",
+      "iso2": "SO",
+      "difficulty": "easy",
+      "credit": "الصومال · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-dji.webp",
+      "a": [
+        "جيبوتي",
+        "جيبوتى",
+        "Djibouti"
+      ],
+      "region": "arab",
+      "iso2": "DJ",
+      "difficulty": "normal",
+      "credit": "جيبوتي · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-com.webp",
+      "a": [
+        "جزر القمر",
+        "اتحاد جزر القمر",
+        "كوموروس",
+        "Comoros"
+      ],
+      "region": "arab",
+      "iso2": "KM",
+      "difficulty": "normal",
+      "credit": "جزر القمر · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-fra.webp",
+      "a": [
+        "فرنسا",
+        "France"
+      ],
+      "region": "europe",
+      "iso2": "FR",
+      "difficulty": "easy",
+      "credit": "فرنسا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-ita.webp",
+      "a": [
+        "إيطاليا",
+        "ايطاليا",
+        "Italy"
+      ],
+      "region": "europe",
+      "iso2": "IT",
+      "difficulty": "easy",
+      "credit": "إيطاليا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-esp.webp",
+      "a": [
+        "إسبانيا",
+        "أسبانيا",
+        "اسبانيا",
+        "Spain"
+      ],
+      "region": "europe",
+      "iso2": "ES",
+      "difficulty": "easy",
+      "credit": "إسبانيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-gbr.webp",
+      "a": [
+        "المملكة المتحدة",
+        "بريطانيا",
+        "بريطانيا العظمى",
+        "المملكة المتحدة البريطانية",
+        "UK",
+        "United Kingdom"
+      ],
+      "region": "europe",
+      "iso2": "GB",
+      "difficulty": "easy",
+      "credit": "المملكة المتحدة · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-deu.webp",
+      "a": [
+        "ألمانيا",
+        "Germany"
+      ],
+      "region": "europe",
+      "iso2": "DE",
+      "difficulty": "easy",
+      "credit": "ألمانيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-grc.webp",
+      "a": [
+        "اليونان",
+        "Greece"
+      ],
+      "region": "europe",
+      "iso2": "GR",
+      "difficulty": "easy",
+      "credit": "اليونان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-prt.webp",
+      "a": [
+        "البرتغال",
+        "البرتوغال",
+        "Portugal"
+      ],
+      "region": "europe",
+      "iso2": "PT",
+      "difficulty": "easy",
+      "credit": "البرتغال · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-nld.webp",
+      "a": [
+        "هولندا",
+        "نيذرلاند",
+        "نيدرلاند",
+        "Netherlands",
+        "Holland"
+      ],
+      "region": "europe",
+      "iso2": "NL",
+      "difficulty": "easy",
+      "credit": "هولندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-bel.webp",
+      "a": [
+        "بلجيكا",
+        "Belgium"
+      ],
+      "region": "europe",
+      "iso2": "BE",
+      "difficulty": "easy",
+      "credit": "بلجيكا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-che.webp",
+      "a": [
+        "سويسرا",
+        "سويسره",
+        "Switzerland"
+      ],
+      "region": "europe",
+      "iso2": "CH",
+      "difficulty": "easy",
+      "credit": "سويسرا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-aut.webp",
+      "a": [
+        "النمسا",
+        "اوستريا",
+        "Austria"
+      ],
+      "region": "europe",
+      "iso2": "AT",
+      "difficulty": "easy",
+      "credit": "النمسا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-pol.webp",
+      "a": [
+        "بولندا",
+        "بولونيا",
+        "Poland"
+      ],
+      "region": "europe",
+      "iso2": "PL",
+      "difficulty": "easy",
+      "credit": "بولندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-swe.webp",
+      "a": [
+        "السويد",
+        "Sweden"
+      ],
+      "region": "europe",
+      "iso2": "SE",
+      "difficulty": "easy",
+      "credit": "السويد · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-nor.webp",
+      "a": [
+        "النرويج",
+        "نوروي",
+        "Norway"
+      ],
+      "region": "europe",
+      "iso2": "NO",
+      "difficulty": "easy",
+      "credit": "النرويج · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-fin.webp",
+      "a": [
+        "فنلندا",
+        "فنلاندا",
+        "Finland"
+      ],
+      "region": "europe",
+      "iso2": "FI",
+      "difficulty": "easy",
+      "credit": "فنلندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-dnk.webp",
+      "a": [
+        "الدنمارك",
+        "دانمارك",
+        "Denmark"
+      ],
+      "region": "europe",
+      "iso2": "DK",
+      "difficulty": "easy",
+      "credit": "الدنمارك · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-irl.webp",
+      "a": [
+        "أيرلندا",
+        "إيرلندا",
+        "ايرلندة",
+        "Ireland"
+      ],
+      "region": "europe",
+      "iso2": "IE",
+      "difficulty": "easy",
+      "credit": "أيرلندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-isl.webp",
+      "a": [
+        "آيسلندا",
+        "أيسلندا",
+        "ايسلاندا",
+        "Iceland"
+      ],
+      "region": "europe",
+      "iso2": "IS",
+      "difficulty": "easy",
+      "credit": "آيسلندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-cze.webp",
+      "a": [
+        "التشيك",
+        "تشيكيا",
+        "جمهورية التشيك",
+        "Czechia",
+        "Czech Republic"
+      ],
+      "region": "europe",
+      "iso2": "CZ",
+      "difficulty": "normal",
+      "credit": "التشيك · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-rou.webp",
+      "a": [
+        "رومانيا",
+        "Romania"
+      ],
+      "region": "europe",
+      "iso2": "RO",
+      "difficulty": "easy",
+      "credit": "رومانيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-ukr.webp",
+      "a": [
+        "أوكرانيا",
+        "اوكرانيا",
+        "Ukraine"
+      ],
+      "region": "europe",
+      "iso2": "UA",
+      "difficulty": "easy",
+      "credit": "أوكرانيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-hrv.webp",
+      "a": [
+        "كرواتيا",
+        "Croatia"
+      ],
+      "region": "europe",
+      "iso2": "HR",
+      "difficulty": "normal",
+      "credit": "كرواتيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-srb.webp",
+      "a": [
+        "صربيا",
+        "Serbia"
+      ],
+      "region": "europe",
+      "iso2": "RS",
+      "difficulty": "normal",
+      "credit": "صربيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-rus.webp",
+      "a": [
+        "روسيا",
+        "روسيا الاتحادية",
+        "Russia"
+      ],
+      "region": "europe",
+      "iso2": "RU",
+      "difficulty": "easy",
+      "credit": "روسيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-usa.webp",
+      "a": [
+        "الولايات المتحدة",
+        "أمريكا",
+        "الولايات المتحدة الأمريكية",
+        "USA",
+        "United States",
+        "United States of America"
+      ],
+      "region": "world",
+      "iso2": "US",
+      "difficulty": "easy",
+      "credit": "الولايات المتحدة · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-can.webp",
+      "a": [
+        "كندا",
+        "Canada"
+      ],
+      "region": "world",
+      "iso2": "CA",
+      "difficulty": "easy",
+      "credit": "كندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-bra.webp",
+      "a": [
+        "البرازيل",
+        "Brazil"
+      ],
+      "region": "world",
+      "iso2": "BR",
+      "difficulty": "easy",
+      "credit": "البرازيل · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-arg.webp",
+      "a": [
+        "الأرجنتين",
+        "الارجنتينا",
+        "Argentina"
+      ],
+      "region": "world",
+      "iso2": "AR",
+      "difficulty": "easy",
+      "credit": "الأرجنتين · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-chl.webp",
+      "a": [
+        "تشيلي",
+        "شيلي",
+        "Chile"
+      ],
+      "region": "world",
+      "iso2": "CL",
+      "difficulty": "easy",
+      "credit": "تشيلي · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-mex.webp",
+      "a": [
+        "المكسيك",
+        "مكسيكو",
+        "Mexico"
+      ],
+      "region": "world",
+      "iso2": "MX",
+      "difficulty": "easy",
+      "credit": "المكسيك · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-col.webp",
+      "a": [
+        "كولومبيا",
+        "Colombia"
+      ],
+      "region": "world",
+      "iso2": "CO",
+      "difficulty": "easy",
+      "credit": "كولومبيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-per.webp",
+      "a": [
+        "بيرو",
+        "Peru"
+      ],
+      "region": "world",
+      "iso2": "PE",
+      "difficulty": "easy",
+      "credit": "بيرو · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-aus.webp",
+      "a": [
+        "أستراليا",
+        "اوستراليا",
+        "استراليا",
+        "Australia"
+      ],
+      "region": "world",
+      "iso2": "AU",
+      "difficulty": "easy",
+      "credit": "أستراليا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-nzl.webp",
+      "a": [
+        "نيوزيلندا",
+        "نيو زيلندا",
+        "نيوزلندا",
+        "New Zealand"
+      ],
+      "region": "world",
+      "iso2": "NZ",
+      "difficulty": "easy",
+      "credit": "نيوزيلندا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-jpn.webp",
+      "a": [
+        "اليابان",
+        "Japan"
+      ],
+      "region": "world",
+      "iso2": "JP",
+      "difficulty": "easy",
+      "credit": "اليابان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-chn.webp",
+      "a": [
+        "الصين",
+        "جمهورية الصين الشعبية",
+        "China"
+      ],
+      "region": "world",
+      "iso2": "CN",
+      "difficulty": "easy",
+      "credit": "الصين · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-ind.webp",
+      "a": [
+        "الهند",
+        "India"
+      ],
+      "region": "world",
+      "iso2": "IN",
+      "difficulty": "easy",
+      "credit": "الهند · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-pak.webp",
+      "a": [
+        "باكستان",
+        "Pakistan"
+      ],
+      "region": "world",
+      "iso2": "PK",
+      "difficulty": "easy",
+      "credit": "باكستان · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-bgd.webp",
+      "a": [
+        "بنغلاديش",
+        "بنجلاديش",
+        "بنغلا ديش",
+        "بنجلا ديش",
+        "Bangladesh"
+      ],
+      "region": "world",
+      "iso2": "BD",
+      "difficulty": "normal",
+      "credit": "بنغلاديش · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-zaf.webp",
+      "a": [
+        "جنوب أفريقيا",
+        "جنوب إفريقيا",
+        "جمهورية جنوب أفريقيا",
+        "South Africa"
+      ],
+      "region": "world",
+      "iso2": "ZA",
+      "difficulty": "easy",
+      "credit": "جنوب أفريقيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-ken.webp",
+      "a": [
+        "كينيا",
+        "Kenya"
+      ],
+      "region": "world",
+      "iso2": "KE",
+      "difficulty": "normal",
+      "credit": "كينيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-eth.webp",
+      "a": [
+        "إثيوبيا",
+        "اثيوبيا",
+        "إثيوبية",
+        "الحبشة",
+        "Ethiopia"
+      ],
+      "region": "world",
+      "iso2": "ET",
+      "difficulty": "normal",
+      "credit": "إثيوبيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-nga.webp",
+      "a": [
+        "نيجيريا",
+        "Nigeria"
+      ],
+      "region": "world",
+      "iso2": "NG",
+      "difficulty": "normal",
+      "credit": "نيجيريا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-tur.webp",
+      "a": [
+        "تركيا",
+        "توركيا",
+        "Turkey",
+        "Türkiye"
+      ],
+      "region": "world",
+      "iso2": "TR",
+      "difficulty": "easy",
+      "credit": "تركيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-irn.webp",
+      "a": [
+        "إيران",
+        "جمهورية إيران الإسلامية",
+        "Iran"
+      ],
+      "region": "world",
+      "iso2": "IR",
+      "difficulty": "easy",
+      "credit": "إيران · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-idn.webp",
+      "a": [
+        "إندونيسيا",
+        "اندونيسيا",
+        "إندنوسيا",
+        "Indonesia"
+      ],
+      "region": "world",
+      "iso2": "ID",
+      "difficulty": "easy",
+      "credit": "إندونيسيا · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-kor.webp",
+      "a": [
+        "كوريا الجنوبية",
+        "كوريا جنوبية",
+        "جمهورية كوريا",
+        "South Korea",
+        "Republic of Korea"
+      ],
+      "region": "world",
+      "iso2": "KR",
+      "difficulty": "easy",
+      "credit": "كوريا الجنوبية · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    {
+      "img": "img/map-country-tha.webp",
+      "a": [
+        "تايلاند",
+        "تايلند",
+        "Thailand"
+      ],
+      "region": "world",
+      "iso2": "TH",
+      "difficulty": "easy",
+      "credit": "تايلاند · Natural Earth، نطاق عام؛ رسم مبسّط للتعرّف على الشكل لا لبيان الحدود.",
+      "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    }
+  ]
+}
