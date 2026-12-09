@@ -30,7 +30,9 @@ with sync_playwright() as playwright:
     expect(page.locator('#daily')).to_have_count(0)
     expect(page.locator('#practiceDuration')).to_have_value('25')
     names = page.evaluate("""async () => {
-      window.testDecks=Object.fromEntries((await(await fetch('/api/solo-categories')).json()).map(c=>[c.n,c.i]));
+      const all=await(await fetch('/api/solo-categories')).json();
+      window.testRegions=Object.fromEntries(all.map(c=>[c.n,c.regions]));
+      window.testDecks=Object.fromEntries(all.map(c=>[c.n,c.i]));
       return Object.keys(testDecks);
     }""")
     for name in names:
@@ -98,15 +100,27 @@ with sync_playwright() as playwright:
     for name in [x for x in ('أعلام', 'خرائط البلدان') if x in names]:
         page.get_by_role('button', name=name, exact=True).click()
         expect(page.locator('#practiceClock')).to_have_text('40')
-        sizes = page.evaluate("""name => {
-          const expected=testDecks[name].map(card=>card[0]), actual=[];
-          for(let i=0;i<expected.length;i++){
-            actual.push(document.querySelector('#pic img').getAttribute('src'));
+        rounds = page.evaluate('''name => {
+          const all=testDecks[name], regions=testRegions[name], sequence=()=>all.map(()=>{
+            const src=document.querySelector('#pic img').getAttribute('src');
             document.querySelector('#ps').click();
-          }
-          return [expected.length, new Set(actual).size, JSON.stringify(actual)===JSON.stringify(expected)];
-        }""", name)
-        assert sizes[0] > 10 and sizes[0] == sizes[1] and sizes[2], sizes
+            return src;
+          });
+          const plans=[sequence()];
+          document.querySelector('#practiceReplay').click();
+          plans.push(sequence());
+          const received=plans.map(plan=>new Set(plan).size);
+          let start=0;
+          const valid=regions.every(({count})=>{
+            const originals=new Set(all.slice(start,start+count).map(c=>c[0]));
+            const [a,b]=plans.map(r=>r.slice(start,start+count));
+            start+=count;
+            return a.every(x=>originals.has(x)) && b.every(x=>originals.has(x))
+              && a.some((x,i)=>x!==b[i]);
+          });
+          return [all.length, ...received, valid];
+        }''', name)
+        assert rounds[0] == rounds[1] == rounds[2] == 70 and rounds[3], rounds
         expect(page.locator('#practiceResult')).to_have_text('0')
         expect(page.get_by_text('أجبت أو تخطّيت كل الصور', exact=False)).to_be_visible()
         page.locator('#practiceChange').click()
@@ -118,4 +132,4 @@ with sync_playwright() as playwright:
     expect(page.get_by_role('button', name='العب مع الأصدقاء')).to_be_visible()
     assert not errors, errors
     browser.close()
-print('Practice mobile Chromium: 25s default, duration persistence, unshuffled geography decks, answer/skip/streak, stale voice, expiry, no repeats, exhaustion and navigation.')
+print('Practice mobile Chromium: 25s default, duration persistence, geography shuffled within fixed regions, answer/skip/streak, stale voice, expiry, no repeats, exhaustion and navigation.')
