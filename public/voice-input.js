@@ -111,7 +111,28 @@
       if (current) release(current);
     } };
   }
-  const api = { read, createSession };
+  // Some recognizers prepend the answer they just emitted for the
+  // preceding card, even on the new session. Filter it only when it is a
+  // complete leading phrase and isn't a legitimate prefix of the new card.
+  function cleanPracticeResult(output, prior, current, normalize) {
+    if (!prior.length) return output;
+    const currentKeys = current.map(normalize);
+    const eligible = new Set(prior.map(normalize).filter(key =>
+      key.replace(/ /g,'').length >= 4 && !currentKeys.some(value => value === key || value.startsWith(key+' '))));
+    if (!eligible.size) return output;
+    const width = Math.max(...[...eligible].map(key=>key.split(' ').length));
+    const strip = value => {
+      const tokens = value.trim().split(/\s+/);
+      for (let n = Math.min(width,tokens.length); n > 0; n--) {
+        if (eligible.has(normalize(tokens.slice(0,n).join(' ')))) return tokens.slice(n).join(' ');
+      }
+      return value;
+    };
+    const candidates = [...new Set(output.candidates.map(strip).filter(Boolean))];
+    if (!candidates.length) return null;
+    return {...output,latest:strip(output.latest)||candidates[0],candidates};
+  }
+  const api = { read, createSession, cleanPracticeResult };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.FloorVoiceInput = api;
 })();

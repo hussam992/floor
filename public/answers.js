@@ -325,15 +325,14 @@ function nearMatches(transcript, options) {
   }
   return owners.size === 1 && owners.has(options.current);
 }
-// One observed recognizer substitution at a time. Do not fold ف/ق
-// into the general phonetic key: doing so would merge distinct cards.
-function oneFaQafSwap(value) {
+// One observed recognizer substitution at a time. Do not fold ف/ق or
+// س/ص into the general phonetic key: doing so would merge distinct cards.
+const observedSwaps = { ف:'ق',ق:'ف',س:'ص',ص:'س' };
+function oneObservedSwap(value) {
   const candidates = [];
   for (let i = 0; i < value.length; i++) {
     const letter = value[i];
-    if (letter === 'ف' || letter === 'ق') {
-      candidates.push(value.slice(0, i) + (letter === 'ف' ? 'ق' : 'ف') + value.slice(i + 1));
-    }
+    if (observedSwaps[letter]) candidates.push(value.slice(0, i) + observedSwaps[letter] + value.slice(i + 1));
   }
   return candidates;
 }
@@ -352,7 +351,7 @@ function recognitionRepair(transcript, options) {
   if (norm(transcript) === 'اجل' && index.exact.get('فجل')?.has(options.current)) {
     return partialMatches('جل', options);
   }
-  const alternatives = oneFaQafSwap(heard);
+  const alternatives = oneObservedSwap(heard);
   if (!alternatives.length) return false;
   const key = phoneticKey(heard), owners = new Set(), eligible = new Set();
   const addOwners = (collection, cards) => {for (const card of cards ?? []) collection.add(card);};
