@@ -151,30 +151,17 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
   const warmMic = () => { try { navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(s => s.getTracks().forEach(t => t.stop())).catch(() => {}); } catch (e) {} };
   let testRec = null, testOn = false;
   function makeRec(h) {
-    const r = new SR(); r.lang = getLang(); r.continuous = true; r.interimResults = true; r.maxAlternatives = 10; let alive = true;
-    r.onstart = () => { if(!alive)return;window.floorListening=true; h.status('🎙️ أستمع...', 'ok'); };
-    r.onspeechstart = () => { if(alive)h.state?.('speech'); };
-    r.onspeechend = () => { if(alive)h.state?.('processing'); };
-    r.onresult = e => {
-      if (!alive) return;
-      const out=FloorVoiceInput.read(e);
-      if(out){if(out.final)h.state?.('listening');h.text(out);}
-    };
-    r.onerror = e => {
-      if(!alive)return;
-      if(Object.hasOwn(voiceErrors,e.error)){
-        r.kill();h.status(voiceErrors[e.error],'err');
-      }
-    };
-    function begin(){
-      if(!alive)return;
-      h.status('جارٍ تشغيل المايك…','starting');
-      try{r.start()}catch{r.kill();h.status('تعذّر تشغيل المايك','err')}
-    }
-    r.onend = () => { if(!alive)return;window.floorListening=false;h.status('جارٍ تشغيل المايك…','starting');setTimeout(begin,100); };
-    r.kill = () => { alive=false;window.floorListening=false;r.onstart=r.onresult=r.onerror=r.onend=r.onspeechstart=r.onspeechend=null;try{r.abort()}catch{} };
-    begin();
-    return r;
+    const session=FloorVoiceInput.createSession({Recognizer:SR,lang:getLang(),errors:voiceErrors,
+      onState:(state,label)=>{
+        window.floorListening=['listening','speech','processing'].includes(state);
+        if(state==='listening')h.status('🎙️ أستمع...', 'ok');
+        else if(state==='starting')h.status(voiceLabels.starting,'starting');
+        else if(state==='error')h.status(label,'err');
+        else h.state?.(state);
+      },onText:h.text
+    });
+    session.start();
+    return {kill(){session.kill();window.floorListening=false}};
   }
   const setSt = (id, m, k) => { const e = document.getElementById(id); if (e) { e.textContent = m; e.style.color = k == 'err' ? 'var(--red)' : k === 'starting' ? 'var(--gold)' : 'var(--green)'; } };
   function startTest() {

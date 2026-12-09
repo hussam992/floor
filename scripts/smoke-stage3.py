@@ -5,9 +5,10 @@ from playwright.sync_api import sync_playwright, expect
 BASE=os.getenv('FLOOR_BASE_URL','http://127.0.0.1:3000')
 MOCK="""
 window.speechSessions=[];
+window.speechStartsHang=0;
 class FakeSR {
  constructor(){speechSessions.push(this)}
- start(){queueMicrotask(()=>this.onstart?.())}
+ start(){if(speechStartsHang){if(speechStartsHang>0)speechStartsHang--;return}queueMicrotask(()=>this.onstart?.())}
  abort(){this.killed=true}
 }
 window.SpeechRecognition=window.webkitSpeechRecognition=FakeSR;
@@ -34,8 +35,9 @@ with sync_playwright() as p:
     for page in (solo,a,z): page.goto(BASE)
     solo.locator('#solo').click();solo.locator('#easy').click()
     solo.locator('#pn').fill('فردي');solo.locator('#pgo').click()
-    solo.locator('button[data-i]').first.click();solo.locator('.tile.can').first.click()
-    state(solo,'listening')
+    solo.locator('button[data-i]').first.click();solo.evaluate('speechStartsHang=1');solo.locator('.tile.can').first.click()
+    state(solo,'starting');state(solo,'listening')
+    assert solo.evaluate('speechSessions.length===2 && speechSessions[0].killed')
     assert solo.locator('#mic').bounding_box()['y'] < solo.locator('#pic').bounding_box()['y']
     assert solo.get_by_role('button',name='تشغيل أو إيقاف الميكروفون').count()==1
     solo.locator('#mic').click();state(solo,'off')
@@ -77,7 +79,9 @@ with sync_playwright() as p:
     waiting = z if current==a else a
     state(waiting,'idle')
     current.locator('#mic').click();state(current,'off')
-    current.locator('#mic').click();state(current,'listening')
+    current.evaluate('speechStartsHang=-1');current.locator('#mic').click();state(current,'starting');state(current,'error')
+    expect(current.locator('#micStatus')).to_contain_text('إعادة المحاولة')
+    current.evaluate('speechStartsHang=0');current.locator('#mic').click();state(current,'listening')
     speak(current,'جواب خاطئ');expect(current.locator('#heard')).to_contain_text('خاطئ')
     speak(current,'جواب خاطئ باس')
     expect(current.locator('#fl')).to_contain_text('تخطي')
@@ -90,4 +94,4 @@ with sync_playwright() as p:
     state(current,'idle')
     waiting.evaluate("speechSessions.at(-1).onerror({error:'not-allowed'})")
     state(waiting,'error')
-    print('Stage 3 Chromium: solo and two real Socket.IO room clients; mic toggle, speech/processing, wrong → voice skip, correct answer, stale callback rejected, transcript reset, microphone denied.')
+    print('Stage 3 Chromium: solo and two real Socket.IO room clients; mic toggle, speech/processing, wrong → voice skip, correct answer, stale callback rejected, transcript reset, microphone denied; startup hangs recover or show a retryable error.')
