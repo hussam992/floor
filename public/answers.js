@@ -171,23 +171,45 @@ function matches(alternatives, aliases) {
   const compiled = compileAnswers(aliases);
   return alternatives.some(transcript => matchUtterance(transcript, compiled));
 }
-// Optional accessibility match, after the normal matcher. Restrict it to the
-// best full hypothesis and two explicit letter pairs, never general fuzzy matching.
+// Optional accessibility paths run after the normal matcher and use only
+// the top hypothesis. Child substitutions still use two explicit pairs.
 const childPairs = new Set(['سث', 'ثس', 'زذ', 'ذز']);
 const categoryIndexes = new WeakMap();
 const phoneticKey = value => value.replace(/ث/g, 'س').replace(/ذ/g, 'ز');
 const arabicWord = /^[ء-ي]{3,}$/;
+const arabicEnding = /^[ء-ي]{2}$/;
 const genericTokens = new Set(['صوره','لون','دوله','بلد','مدينه','برج','جسر','نهر','بحر','جبل','قلعه',
   'مدرسه','بيت','بناء','مبنى','سياره','شاحنه','طياره','طائره','عجله','دراجه','حيوان','طير','طائر','فاكهه',
   'اكل','طعام','اله','اداه','ممنوع','اشاره','علامه','لوحه','بدايه','نهايه','طريق','سرعه','يمين','يسار',
   'كره','ملعب','كبير','صغير','جديد','قديم','كهربائي','موسيقي'].map(norm));
 const genericKey = new Set([...genericTokens].map(phoneticKey));
+const protectedNearPhrases = new Set(protectedPhrases);
+// Two letters are only useful as an isolated, distinctive ending. Block
+// everyday short utterances rather than scoring natural chatter as an answer.
+const shortGeneric = new Set([
+  'ال', 'من', 'في', 'عن', 'مع', 'ان', 'لو', 'لي', 'له', 'لك', 'يا', 'هل', 'كل', 'قد',
+  'لا', 'ما', 'هو', 'هي', 'هم', 'هن', 'ثم', 'تم', 'بس', 'طب', 'شو', 'اي',
+  'ده', 'دي', 'شي', 'كي', 'كم', 'صح', 'عم', 'لم', 'لن', 'اب', 'ام', 'اخ', 'يد', 'دم', 'فم', 'زر', 'سن',
+].map(value => phoneticKey(norm(value))));
+const nearWord = /^[ء-ي]{5,32}$/;
+// Look up just the candidates with the same surrounding words and the same
+// three-letter start or end. Keep the end tags separate to avoid cross-matches.
+function nearAnchor(tokens, position, side) {
+  const token = tokens[position];
+  const edge = side === 'start' ? token.slice(0, 3) : token.slice(-3);
+  return [side, ...tokens.slice(0, position), '#' + edge, ...tokens.slice(position + 1)].join(' ');
+}
+function safeNearWord(token) {
+  return nearWord.test(token) && !genericKey.has(phoneticKey(token))
+    && !negators.has(token) && !speedNumbers.has(token) && !skipWords.has(token);
+}
 function categoryIndex(options = {}) {
   const { cards, getAliases } = options;
   if (!Array.isArray(cards) || typeof getAliases !== 'function') return null;
   let index = categoryIndexes.get(cards);
   if (index) return index;
-  const exact = new Map(), fragments = new Map();
+  const exact = new Map(), fragments = new Map(), near = new Map();
+  const shortEnds = new Map(), shortEndOwners = new Map();
   const add = (map, key, card) => {
     if (!map.has(key)) map.set(key, new Set());
     map.get(key).add(card);
@@ -200,17 +222,37 @@ function categoryIndex(options = {}) {
         if (arabicWord.test(segment) && !genericKey.has(key)) add(fragments, key, card);
       };
       const tokens = words(alias);
+      // Specific protected modifiers and numerical answers still require the
+      // existing exact/explicit alias matcher. Do not generalize those rules.
+      if (tokens.length <= 4 && tokens.every(token => /^[ء-ي]+$/.test(token))
+          && !protectedNearPhrases.has(alias) && !tokens.some(token => token === 'سرعه' || speedNumbers.has(token) || prohibition.has(token))) {
+        for (let position = 0; position < tokens.length; position++) {
+          if (!safeNearWord(tokens[position])) continue;
+          const candidate = { token: tokens[position], card };
+          for (const side of ['start', 'end']) add(near, nearAnchor(tokens, position, side), candidate);
+        }
+      }
+      const allowShortEnd = !protectedNearPhrases.has(alias) && tokens.every(token =>
+        /^[ء-ي]+$/.test(token) && token !== 'سرعه' && !negators.has(token)
+        && !prohibition.has(token) && !speedNumbers.has(token));
       for (const token of tokens) {
-        if (!arabicWord.test(token) || genericTokens.has(token)) continue;
+        if (arabicWord.test(token) || arabicEnding.test(token)) {
+          const ending = phoneticKey(token.slice(-2));
+          add(shortEndOwners, ending, card);
+          if (arabicWord.test(token) && allowShortEnd && !genericKey.has(phoneticKey(token)) && !shortGeneric.has(ending)) {
+            add(shortEnds, ending, card);
+          }
+        }
+        if (!arabicWord.test(token) || genericTokens.has(token) || speedNumbers.has(token)) continue;
         addFragment(token); // A distinctive word from a compound, first or later.
         for (let n = 3; n < token.length; n++) {
           addFragment(token.slice(0, n));
-          if (token.length >= 6) addFragment(token.slice(-n));
+          addFragment(token.slice(-n));
         }
       }
     }
   }
-  index = { exact, fragments };
+  index = { exact, fragments, near, shortEnds, shortEndOwners };
   categoryIndexes.set(cards, index);
   return index;
 }
@@ -225,10 +267,63 @@ function knownOtherAnswer(value, options) {
 function partialMatches(transcript, options) {
   if (!options.current || isPass(transcript)) return false;
   const tokens = heardPhrase(transcript);
-  if (tokens.length !== 1 || !arabicWord.test(tokens[0]) || negators.has(tokens[0])
-      || genericKey.has(phoneticKey(tokens[0])) || knownOtherAnswer(tokens[0], options)) return false;
-  const owners = categoryIndex(options)?.fragments.get(phoneticKey(tokens[0]));
+  if (tokens.length !== 1 || negators.has(tokens[0]) || knownOtherAnswer(tokens[0], options)) return false;
+  const token = tokens[0], key = phoneticKey(token), index = categoryIndex(options);
+  if (!index || genericKey.has(key)) return false;
+  if (arabicEnding.test(token)) {
+    const owners = index.shortEndOwners.get(key);
+    return !shortGeneric.has(key) && owners?.size === 1 && index.shortEnds.get(key)?.has(options.current) === true;
+  }
+  if (!arabicWord.test(token)) return false;
+  const owners = index.fragments.get(key);
   return owners?.size === 1 && owners.has(options.current);
+}
+// Bounded edit distance applied to the part beyond the fixed three-letter
+// edge, not a wildcard on all the remaining letters.
+function withinNearEdits(a, b, limit) {
+  if (Math.abs(a.length - b.length) > limit) return false;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    let low = i;
+    for (let j = 1; j <= b.length; j++) {
+      row[j] = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + Number(a[i - 1] !== b[j - 1]));
+      low = Math.min(low, row[j]);
+    }
+    if (low > limit) return false;
+    prev = row;
+  }
+  return prev[b.length] <= limit;
+}
+function nearMatches(transcript, options) {
+  if (!options.current || isPass(transcript)) return false;
+  const tokens = heardPhrase(transcript);
+  const heard = tokens.join(' ');
+  if (!tokens.length || tokens.length > 4 || protectedNearPhrases.has(heard)
+      || tokens.some(token => !/^[ء-ي]+$/.test(token) || negators.has(token)
+        || speedNumbers.has(token) || prohibition.has(token) || token === 'سرعه')
+      || knownOtherAnswer(heard, options)) return false;
+  const index = categoryIndex(options);
+  if (!index) return false;
+  if (tokens.length === 1
+      && [...(index.fragments.get(phoneticKey(tokens[0])) ?? [])].some(card => card !== options.current)) return false;
+  const owners = new Set();
+  for (let position = 0; position < tokens.length; position++) {
+    const spoken = tokens[position];
+    if (!safeNearWord(spoken)) continue;
+    // Don't override a standalone name that belongs to another card inside
+    // the multi-word hypothesis, even if the rest of the phrase sounds close.
+    if (knownOtherAnswer(spoken, options)) return false;
+    for (const side of ['start', 'end']) {
+      const strip = value => side === 'start' ? value.slice(3) : value.slice(0, -3);
+      for (const { token, card } of index.near.get(nearAnchor(tokens, position, side)) ?? []) {
+        if (spoken === token) continue;
+        const minLength = Math.min(spoken.length, token.length);
+        if (withinNearEdits(strip(spoken), strip(token), minLength >= 9 ? 2 : 1)) owners.add(card);
+      }
+    }
+  }
+  return owners.size === 1 && owners.has(options.current);
 }
 function childMatches(transcript, aliases, options) {
   const tokens = heardPhrase(transcript);
@@ -254,7 +349,8 @@ function decideVoice(alternatives, aliases, options = {}) {
   if (best === 'strong') return 'pass';
   if (matches(alternatives, aliases)) return 'answer';
   if (options.childPronunciation === true && childMatches(alternatives[0], aliases, options)) return 'answer';
-  if (best === null && options.final === true && partialMatches(alternatives[0], options)) return 'answer';
+  if (best === null && options.final === true
+      && (partialMatches(alternatives[0], options) || nearMatches(alternatives[0], options))) return 'answer';
   if (best === 'weak' || alternatives.some(t => passKind(t) === 'strong')) return 'pass';
   // When the top transcription explicitly says bus, an alternate باس alone
   // should not cost the player time on an unrelated question.

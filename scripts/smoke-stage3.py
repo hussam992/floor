@@ -36,19 +36,19 @@ with sync_playwright() as p:
     solo,a,z=[cx.new_page() for cx in contexts]
     for page in (solo,a,z):
         page.goto(BASE)
-        expect(page.locator('#build')).to_have_text('GEO-1')
+        expect(page.locator('#build')).to_have_text('SIGN-1')
         page.evaluate("""async()=>{const cats=await (await fetch('/api/solo-categories')).json();
           window.fixtureAnswers=Object.fromEntries(cats.flatMap(c=>c.i.map(i=>[i[0],i[1]])));
           window.fixtureCategories=Object.fromEntries(cats.map(c=>[c.n,c.i.length]));}""")
-    assert solo.evaluate("fixtureCategories['خضار']===40 && fixtureCategories['معالم']===30 && fixtureCategories['أبطال ومقاتلون']===16")
+    assert solo.evaluate("fixtureCategories['خضار']===40 && fixtureCategories['معالم']===30 && fixtureCategories['لوحات مرورية']===27 && !('أبطال ومقاتلون' in fixtureCategories)")
     solo.locator('#solo').click();solo.locator('#easy').click()
     solo.locator('#pn').fill('فردي');solo.locator('#pgo').click()
-    solo.get_by_role('button', name='أبطال ومقاتلون').click()
+    solo.get_by_role('button', name='لوحات مرورية').click()
     # The neighboring rival categories are randomly assigned. Pin this
     # rival to the new deck so the test always plays a hero card.
     solo.evaluate("""() => {
       const target = document.querySelector('.tile.can');
-      cat[Number(target.dataset.i)] = CATS.find(c => c.n === 'أبطال ومقاتلون');
+      cat[Number(target.dataset.i)] = CATS.find(c => c.n === 'لوحات مرورية');
       speechStartsHang = 1;
     }""")
     solo.locator('.tile.can').first.click()
@@ -69,7 +69,7 @@ with sync_playwright() as p:
     solo.evaluate('stale()')
     expect(solo.locator('#heardSolo')).to_be_empty()
     assert solo.evaluate('announcements.length')==0
-    expect(solo.locator('#pic img')).to_have_attribute('src', re.compile(r'^img/hero-'))
+    expect(solo.locator('#pic img')).to_have_attribute('src', re.compile(r'^img/sign-simple-'))
     assert solo.locator('#pic img').evaluate('(img)=>img.complete && img.naturalWidth > 0')
     state(solo,'listening')
     speak(solo,answer(solo))
@@ -82,7 +82,7 @@ with sync_playwright() as p:
     z.locator('#cd').fill(code);z.locator('#jn').click()
     a.locator('#go').click()
     for page in (a,z):
-        for i in range(10): page.locator('button[data-k]').filter(has_text='أبطال ومقاتلون').click()
+        for i in range(10): page.locator('button[data-k]').filter(has_text='لوحات مرورية').click()
         page.locator('#ok').click()
     for _ in range(30):
         ready=next((page for page in (a,z) if page.locator('.tile.can').count()),None)
@@ -92,7 +92,7 @@ with sync_playwright() as p:
     ready.locator('.tile.can').first.click()
     for page in (a,z):
         expect(page.locator('#mic')).to_be_visible()
-        expect(page.locator('#pic img')).to_have_attribute('src', re.compile(r'^img/hero-'))
+        expect(page.locator('#pic img')).to_have_attribute('src', re.compile(r'^img/sign-simple-'))
         assert page.locator('#pic').bounding_box()['y'] > page.locator('#mic').bounding_box()['y']
         assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
     current=next(page for page in (a,z) if page.locator('#mic').get_attribute('data-state')=='listening')
