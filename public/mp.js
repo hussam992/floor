@@ -35,15 +35,23 @@ window.MP = (() => {
     sk.on('announce', t => { msg = t; if (!D && S && !prog) drawBoard(); });
     sk.on('pick', d => { const cm = document.getElementById('cm'); if (cm) cm.remove(); FX.alert(); pick = d; prog = false; msg = '🎯 دورك! اختر خصماً من المربعات المضيئة'; drawBoard(); });
     sk.on('duel', d => {
-      D = d; prog = false; drawDuel();
+      const changed = D?.qid !== d.qid || D?.turn !== d.turn;
+      D = d; prog = false;
+      const skip = d.lastSkip;
+      if (skip?.id === d.qid && skip.player === me && heardSkip !== skip.id) {
+        heardSkip = skip.id; stopRec(); activeQuestion = null;
+        if (!FX.muted()) narrator.play(skip.answer, getLang());
+      }
+      if (changed) nearby.close();
+      drawDuel();
       if (D.id != fx.id) { fx = { id: D.id, turn: D.turn, flash: '', tk: 99 }; }
-      if (D.flash !== fx.flash) { fx.flash = D.flash; if (/✅/.test(D.flash)) { FX.correct(); pulse('pic', 'ok'); } else if (/تخطي/.test(D.flash)) FX.pass(); }
+      if (D.flash !== fx.flash) { fx.flash = D.flash; if (/✅/.test(D.flash)) { FX.correct(); pulse('pic', 'ok'); } else if (/تخطي/.test(D.flash) && !narrator.isBusy()) FX.pass(); }
       if (D.turn !== fx.turn) { fx.turn = D.turn; FX.turn(); }
       const mi = D.sides.indexOf(me); if (mi >= 0 && D.turn == mi && D.t[mi] <= 5 && D.t[mi] > 0 && Math.ceil(D.t[mi]) !== fx.tk) { fx.tk = Math.ceil(D.t[mi]); FX.tick(); }
     });
-    sk.on('duelEnd', d => { D = null; window.floorToast(d.text);  if (d.winner == me) { wins++; FX.win(); confetti(); } else if (d.loser == me) { FX.lose(); shake(); } stopRec(); pick = null; msg = d.text; });
+    sk.on('duelEnd', d => { D = null; narrator.stop(); nearby.close(); window.floorToast(d.text);  if (d.winner == me) { wins++; FX.win(); confetti(); } else if (d.loser == me) { FX.lose(); shake(); } stopRec(); pick = null; msg = d.text; });
     sk.on('over', d => { stopRec(); if (S && d.winner == S.names[me]) { FX.win(); confetti(); } app.innerHTML = `<h1>${d.winner == (S && S.names[me]) ? '🏆 أنت البطل!' : '🏆 البطل: ' + esc(d.winner)}</h1>${fimg(d.face, 'pf')}${d.reason == 'limit' ? `<div class="msg" style="font-size:14px">انتهت المبارزات (${d.max}) — الفوز لصاحب أكثر المربعات: ${d.squares}${d.tie ? ' (تعادل في المربعات فحُسم بعدد الانتصارات/القرعة)' : ''}</div>` : ''}${S ? progressHTML(S.own, S.names, me, wins, S.faces, S.cols) : ''}<button class="y" id="ag">القائمة الرئيسية</button>`; $('#ag').onclick = () => {sk.disconnect();sk=null;menu();}; });
-    sk.on('disconnect', () => {stopRec();activeQuestion=null;setVoiceMeter('error','انقطع الاتصال');netStatus('انقطع الاتصال — نحاول الاستعادة…');});
+    sk.on('disconnect', () => {stopRec();narrator.stop();nearby.close();activeQuestion=null;setVoiceMeter('error','انقطع الاتصال');netStatus('انقطع الاتصال — نحاول الاستعادة…');});
     sk.on('connect',()=>{netStatus('متصل',true);if(!sk.recovered && (L||S||D)){L=S=D=pick=null;prog=false;menu('تعذر استعادة الجلسة، انضم مجدداً');} });
     sk.io.on('reconnect_attempt',()=>netStatus('جارٍ إعادة الاتصال…')); 
   }
@@ -58,11 +66,13 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     <div class="chars">${CH.map((c, i) => `<div class="ch ${myFace === i ? 'sel' : ''} ${L.players.some(p => p.face === i) && myFace !== i ? 'off' : ''}" data-f="${i}">${fimg(i)}</div>`).join('')}</div>
     <div class="sub" style="margin:0">🎙️ اللهجة واختبار المايك:</div>
     <select id="lng" style="font:inherit;padding:10px;border-radius:12px;background:#0008;color:#fff;border:1px solid var(--line)">${DIALECTS.map(([c, n]) => `<option value="${c}" ${getLang() == c ? 'selected' : ''}>${n}</option>`).join('')}</select>
+    ${nearbyButton()}
     <button id="mt2">${testOn ? '⏹ إيقاف الاختبار' : '🎤 جرّب المايك (قل: فيل)'}</button>
     <div class="msg" id="mtst" style="font-size:12px;min-height:16px">${testOn ? '🎙️ أستمع...' : ''}</div><div class="msg" id="mth" style="font-size:16px;min-height:22px"></div>
     ${host ? `<button class="g" id="go" ${n >= 2 ? '' : 'disabled'}>▶ ابدأ اللعبة</button>` : '<div class="msg">بانتظار المضيف...</div>'}`;
     if (host && n >= 2) $('#go').onclick = () => sk.emit('start');
     document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { myFace = +b.dataset.f; sk.emit('face', myFace); });
+    bindNearbyButton();
     $('#lng').onchange = e => { setLang(e.target.value); if (testOn) { stopTest(); startTest(); } };
     $('#mt2').onclick = () => { if (testOn) { stopTest(); $('#mt2').textContent = '🎤 جرّب المايك (قل: فيل)'; setSt('mtst', '', 'ok'); } else { startTest(); $('#mt2').textContent = '⏹ إيقاف الاختبار'; } };
   }
@@ -115,7 +125,31 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     $('#pg').onclick = () => { prog = true; app.innerHTML = progressHTML(S.own, S.names, me, wins, S.faces, S.cols) + '<button id="bk">رجوع</button>'; $('#bk').onclick = () => { prog = false; drawBoard(); }; };
     document.querySelectorAll('.tile.can').forEach(c => c.onclick = () => { sk.emit('pick', +c.dataset.i); pick = null; msg = ''; });
   }
-  let activeQuestion=null, shownQuestion=null, voiceOn=true, voiceError='';
+  let activeQuestion=null, shownQuestion=null, voiceOn=true, voiceError='', heardSkip='';
+  const nearby=FloorNearbyAudio.createGate({onChange:()=>{
+    stopRec();activeQuestion=null;
+    if(D&&$('#mic')&&sk?.connected)drawDuel();
+  }});
+  const narrator=FloorAnswerNarrator.createNarrator({synthesis:window.speechSynthesis,
+    Utterance:window.SpeechSynthesisUtterance,onBusy:busy=>{
+      if(busy){stopRec();activeQuestion=null;}
+      else if(D&&$('#mic')&&sk?.connected)drawDuel();
+    }});
+  try { nearby.setEnabled(localStorage.getItem('fl_nearby')==='1'); } catch {}
+  const nearbyButton=()=>`<button type="button" id="nearby" aria-pressed="${nearby.isEnabled()}" title="الميكروفون يستمع لفترة قصيرة عند الضغط عليه">لعب جنب بعض: ${nearby.isEnabled()?'شغّال':'متوقف'}</button>`;
+  function bindNearbyButton(){
+    const button=$('#nearby');
+    if(!button)return;
+    button.onclick=()=>{
+      const setting=!nearby.isEnabled();
+      voiceOn=true;voiceError='';
+      nearby.setEnabled(setting);
+      try { localStorage.setItem('fl_nearby',setting?'1':'0'); } catch {}
+      button.textContent='لعب جنب بعض: '+(setting?'شغّال':'متوقف');
+      button.setAttribute('aria-pressed',String(setting));
+      if(!D&&!testOn)setSt('mtst',setting?'خلال دورك، اضغط المايك للرد فترة قصيرة.':'', 'ok');
+    };
+  }
   function drawDuel() {
     mySide = D.sides.indexOf(me);
     if (curId != D.id || !$('#c0')) {
@@ -123,22 +157,36 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       app.innerHTML = `<div class="top"><span>فئة: ${categoryArt(D.cat)} ${esc(D.cat)}</span><span>${mySide < 0 ? '👀 مشاهدة' : 'مبارزة'}</span></div>
       <div class="duel"><div>${fimg(D.faces[0], 'pf')}${esc(D.names[0])}<div class="clock" id="c0"></div></div><div>${fimg(D.faces[1], 'pf')}${esc(D.names[1])}<div class="clock" id="c1"></div></div></div>
       ${mySide < 0 ? '' : voiceMeterHTML}<div class="pic" id="pic"></div><div class="msg duel-feedback" id="fl"></div>
-      ${mySide < 0 ? '' : '<div class="voice-context" id="heard" role="status"></div><button class="r" id="ps">تخطي (−3 ثوانٍ) — أو قل «باس»</button>'}`;
+      ${mySide < 0 ? '' : '<div class="voice-context" id="heard" role="status"></div><button class="r" id="ps">تخطي (−3 ثوانٍ) — أو قل «باس»</button>'+nearbyButton()}`;
       if (mySide >= 0) {
         const mic=$('#mic');mic.disabled=!SR;mic.setAttribute('aria-pressed',String(Boolean(SR&&voiceOn)));
         mic.onclick=()=>{
-          voiceOn=!voiceOn;voiceError='';mic.setAttribute('aria-pressed',String(voiceOn));
-          stopRec();activeQuestion=null;$('#heard').textContent='';drawDuel();
+          if(!D||D.turn!==mySide||narrator.isBusy())return;
+          $('#heard').textContent='';
+          if(nearby.isEnabled()){
+            if(voiceOn&&nearby.isOpen()){nearby.close();return;}
+            nearby.close();voiceOn=true;voiceError='';nearby.open();return;
+          }
+          voiceOn=!voiceOn;voiceError='';
+          stopRec();activeQuestion=null;drawDuel();
         };
+        bindNearbyButton();
         $('#ps').onclick=()=>{if(sk.connected&&D?.turn===mySide)sk.emit('pass',D.qid)};
       }
     }
     if(shownQuestion!==D.qid){shownQuestion=D.qid;const heard=$('#heard');if(heard)heard.textContent=''}
-    if(mySide>=0 && D.turn===mySide && voiceOn && D.qid!==activeQuestion){
-      stopRec();activeQuestion=D.qid;startRec();
-    } else if(D.turn!==mySide || mySide<0 || !voiceOn){
+    const isMyTurn=mySide>=0&&D.turn===mySide, speaking=narrator.isBusy();
+    const canListen=Boolean(SR&&isMyTurn&&voiceOn&&!speaking&&nearby.canListen());
+    $('#mic')?.setAttribute('aria-pressed',String(canListen));
+    if(canListen){
+      if(D.qid!==activeQuestion){stopRec();activeQuestion=D.qid;startRec();}
+    }else{
       stopRec();activeQuestion=null;
-      setVoiceMeter(!SR?'unsupported':!voiceOn?(voiceError?'error':'off'):'idle',!voiceOn&&voiceError?voiceError:undefined);
+      if(!SR)setVoiceMeter('unsupported');
+      else if(speaking)setVoiceMeter('narrating');
+      else if(!isMyTurn)setVoiceMeter('idle');
+      else if(!voiceOn)setVoiceMeter(voiceError?'error':'off',voiceError||undefined);
+      else setVoiceMeter('nearby');
     }
     [0, 1].forEach(i => { const e = $('#c' + i); e.textContent = D.t[i].toFixed(1); e.className = 'clock' + (D.turn == i ? ' on' : '') + (D.t[i] < 10 ? ' low' : ''); });
     const pc = $('#pic'); if (pc.dataset.s != D.item) { pc.dataset.s = D.item; pulse('pic', 'pp'); pc.innerHTML = isImg(D.item) ? `<img src="${esc(D.item)}" alt="">` : D.item; }
@@ -173,7 +221,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
   function startRec() {
     stopTest(); if (!SR) return setVoiceMeter('unsupported');
     const question=D.qid;let lastKey='';
-    const current=()=>D&&mySide>=0&&D.turn===mySide&&D.qid===question&&voiceOn;
+    const current=()=>D&&mySide>=0&&D.turn===mySide&&D.qid===question&&voiceOn&&!narrator.isBusy()&&nearby.canListen();
     rec = makeRec({
       state: state=>{if(current())setVoiceMeter(state)},
       status: (m,k)=>{
