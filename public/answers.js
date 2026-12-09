@@ -52,7 +52,10 @@ for (const group of groups.map(group => [...new Set(group.map(norm))])) {
 
 // When a more specific, conflicting concept is spoken, do not let its shorter
 // alias accidentally match another image (e.g. an electric guitar as an acoustic one).
+const fruitBerryPhrases = ['توت أبيض','توت أحمر','توت أزرق','توت أسود','توت بري','توت العليق','توت الشجر'].map(norm);
+const berrySpoken = new Set(fruitBerryPhrases);
 const protectedPhrases = [
+  ...fruitBerryPhrases,
   'جيتار كهربائي', 'غيتار كهربائي', 'كيتار كهربائي', 'گيتار كهربائي', 'جيتار كهربا', 'جيتار كهرباء',
   'جيتار إلكتروني', 'قيثار كهربائي', 'electric guitar',
   'جيتار صوتي', 'غيتار صوتي', 'كيتار صوتي', 'جيتار أكوستيك', 'جيتار كلاسيكي', 'قيثارة إسبانية',
@@ -143,6 +146,7 @@ function matchUtterance(transcript, { valid, patterns, speed }) {
     if (spoken.length && !spoken.some(value => speed.has(value))) return false;
   }
   const blocked = new Set();
+  let conflictingBerry = false;
   for (let i = 0; i < tokens.length; i++) {
     if (negated(tokens, i)) {
       for (const { tokens: pattern } of patterns) {
@@ -153,6 +157,7 @@ function matchUtterance(transcript, { valid, patterns, speed }) {
     }
     for (const { phrase, tokens: special } of protectedByFirstWord.get(tokens[i]) ?? []) {
       if ((!valid.has(phrase) || negated(tokens, i)) && tokensAt(tokens, special, i)) {
+        if (berrySpoken.has(phrase)) conflictingBerry = true;
         for (let j = 0; j < special.length; j++) blocked.add(i + j);
       }
     }
@@ -160,6 +165,7 @@ function matchUtterance(transcript, { valid, patterns, speed }) {
   for (let i = 0; i < tokens.length; i++) {
     if (blocked.has(i) || negated(tokens, i)) continue;
     for (const { tokens: pattern, joined } of patterns) {
+      if (conflictingBerry && pattern.length === 1 && pattern[0] === 'توت') continue;
       if ((joined && tokens[i] === joined)
           || (tokensAt(tokens, pattern, i) && pattern.every((_, j) => !blocked.has(i + j)))) return true;
     }
@@ -399,6 +405,8 @@ function decideVoice(alternatives, aliases, options = {}) {
   // prefer an actual matching answer in the batch; otherwise allow the skip.
   const best = passKind(alternatives[0]);
   if (best === 'strong') return 'pass';
+  const top=heardPhrase(alternatives[0]).join(' ');
+  if (berrySpoken.has(top) && knownOtherAnswer(top,options) && !compileAnswers(aliases).valid.has(top)) return null;
   if (matches(alternatives, aliases)) return 'answer';
   if (options.childPronunciation === true && childMatches(alternatives[0], aliases, options)) return 'answer';
   if (best === null && options.final === true

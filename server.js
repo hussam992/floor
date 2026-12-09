@@ -81,14 +81,14 @@ io.on('connection', s => {
       cards:D.cat.items,current:cur,getAliases:card=>card.a});
     if(decision==='pass')return passTurn(R,D);
     if(decision==='answer') {
-      markSeen(R,D); D.flash = '✅ ' + R.pl[D.sides[D.turn]].name + ': ' + cur.a[0]; D.k++; D.turn ^= 1; emit(R);
+      markSeen(R,D); D.flash = '✅ جواب الصورة السابقة (' + R.pl[D.sides[D.turn]].name + '): ' + cur.a[0]; D.k++; D.turn ^= 1; emit(R);
     }
   });
   function passTurn(R,D){
     const it = D.deck[D.k % D.deck.length];
     markSeen(R,D); D.t[D.turn] -= 3; if(D.t[D.turn]<=0)return endDuel(R,D.turn);
     D.k++;
-    D.flash = `⏭️ تخطي −3 ثوانٍ — الإجابة الصحيحة: ${it.a[0]}`;emit(R);
+    D.flash = `⏭️ تخطي −3 ثوانٍ — جواب الصورة السابقة: ${it.a[0]}`;emit(R);
   }
   s.on('pass', qid => {
     const R = room(s), D = R && R.D; if (!D || side(R) != D.turn || qid !== `${D.id}:${D.k}`) return;

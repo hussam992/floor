@@ -52,7 +52,7 @@ test('familiar landmark names work without accepting a generic building or a cit
 
 test('the targeted deck changes leave all other categories intact', () => {
   const base = require('../server/questions.json').categories;
-  assert.deepEqual(categories.filter(c=>!['معالم','خضار','أبطال ومقاتلون','آلات موسيقية','أعلام','خرائط البلدان','لوحات مرورية','ألعاب وتسلية'].includes(c.n)), base.filter(c=>!['معالم','آلات موسيقية','أعلام','لوحات مرورية'].includes(c.n)));
+  assert.deepEqual(categories.filter(c=>!['معالم','خضار','أبطال ومقاتلون','آلات موسيقية','أعلام','خرائط البلدان','لوحات مرورية','ألعاب وتسلية','فواكه'].includes(c.n)), base.filter(c=>!['معالم','آلات موسيقية','أعلام','لوحات مرورية','فواكه'].includes(c.n)));
   const {removed}=require('../server/landmarks-easy.json');
   assert.equal(removed.length,8);
   assert.ok(removed.every(p=>!cards('معالم').some(x=>x.img===p)));

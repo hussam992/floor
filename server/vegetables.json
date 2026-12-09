@@ -137,17 +137,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-      "img": "img/vegetable-zucchini.webp",
+      "img": "img/vegetable-zucchini-pale.webp",
       "a": [
         "كوسا",
         "كوسة"
       ],
-      "alt": "Slicing Courgette.JPG",
+      "alt": "حبات كوسا خضراء فاتحة كاملة",
       "difficulty": "easy",
-      "credit": "Mmm Daffodils — Wikimedia Commons — Public domain",
-      "source": "https://commons.wikimedia.org/wiki/File:Slicing_Courgette.JPG",
-      "license": "Public domain",
-      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      "credit": "Selimee — Wikimedia Commons — CC BY-SA 4.0 · تصغير وتحويل WebP",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_zucchini.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "img": "img/vegetable-pumpkin.webp",

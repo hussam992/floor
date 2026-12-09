@@ -36,7 +36,7 @@ with sync_playwright() as p:
     solo,a,z=[cx.new_page() for cx in contexts]
     for page in (solo,a,z):
         page.goto(BASE)
-        expect(page.locator('#build')).to_have_text('VOICE-5')
+        expect(page.locator('#build')).to_have_text('FOOD-2')
         page.evaluate("""async()=>{const cats=await (await fetch('/api/solo-categories')).json();
           window.fixtureAnswers=Object.fromEntries(cats.flatMap(c=>c.i.map(i=>[i[0],i[1]])));
           window.fixtureCategories=Object.fromEntries(cats.map(c=>[c.n,c.i.length]));}""")
@@ -105,6 +105,7 @@ with sync_playwright() as p:
     speak(current,'جواب خاطئ');expect(current.locator('#heard')).to_contain_text('خاطئ')
     speak(current,'جواب خاطئ باس')
     expect(current.locator('#fl')).to_contain_text('تخطي')
+    expect(current.locator('#fl')).to_contain_text('جواب الصورة السابقة')
     expect(current.locator('#heard')).to_be_empty()
     assert current.evaluate('announcements.length')==0
     assert waiting.evaluate('announcements.length')==0
@@ -118,6 +119,7 @@ with sync_playwright() as p:
     current.locator('#mic').click();state(current,'listening')
     speak(current,answer(current))
     expect(current.locator('#fl')).to_contain_text('✅')
+    expect(current.locator('#fl')).to_contain_text('جواب الصورة السابقة')
     expect(current.locator('#heard')).to_be_empty()
     state(waiting,'listening')
     state(current,'idle')
