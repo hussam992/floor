@@ -1,0 +1,314 @@
+{
+  "n": "آلات موسيقية",
+  "e": "🎸",
+  "items": [
+    {
+      "img": "img/instrument-easy-oud.webp",
+      "a": [
+        "عود",
+        "آلة العود",
+        "العود العربي",
+        "عود عربي",
+        "oud"
+      ],
+      "difficulty": "easy",
+      "credit": "عود · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-violin.webp",
+      "a": [
+        "كمان",
+        "كمانجة",
+        "كمنجة",
+        "كمنجا",
+        "كمانجه",
+        "فيولين",
+        "violin"
+      ],
+      "difficulty": "easy",
+      "credit": "كمان · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-piano.webp",
+      "a": [
+        "بيانو",
+        "بيانُو",
+        "پيانو",
+        "بيانو كبير",
+        "grand piano",
+        "piano"
+      ],
+      "difficulty": "easy",
+      "credit": "بيانو · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-guitar.webp",
+      "a": [
+        "جيتار",
+        "غيتار",
+        "كيتار",
+        "قيتار",
+        "قيثار",
+        "جيتار كلاسيكي",
+        "جيتار خشبي",
+        "acoustic guitar"
+      ],
+      "difficulty": "easy",
+      "credit": "جيتار · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-drums.webp",
+      "a": [
+        "درامز",
+        "درمز",
+        "درامس",
+        "طقم طبول",
+        "مجموعة طبول",
+        "مجموعة الطبول",
+        "الطبول",
+        "drum kit",
+        "drum set",
+        "drums"
+      ],
+      "difficulty": "easy",
+      "credit": "درامز · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-trumpet.webp",
+      "a": [
+        "بوق",
+        "البوق النحاسي",
+        "بوق ترومبيت",
+        "ترومبيت",
+        "ترومبت",
+        "ترامبيت",
+        "trumpet"
+      ],
+      "difficulty": "easy",
+      "credit": "بوق · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-saxophone.webp",
+      "a": [
+        "ساكسفون",
+        "ساكسوفون",
+        "ساكسافون",
+        "ساكسيفون",
+        "سكسفون",
+        "ساكس",
+        "saxophone"
+      ],
+      "difficulty": "easy",
+      "credit": "ساكسفون · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-flute.webp",
+      "a": [
+        "فلوت",
+        "فلوت عرضي",
+        "الفلوت الفضي",
+        "فليوت",
+        "فلوت معدني",
+        "flute"
+      ],
+      "difficulty": "easy",
+      "credit": "فلوت · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-accordion.webp",
+      "a": [
+        "أكورديون",
+        "اكورديون",
+        "أكرديون",
+        "أكوردين",
+        "أكورديان",
+        "accordion"
+      ],
+      "difficulty": "easy",
+      "credit": "أكورديون · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-tabla.webp",
+      "a": [
+        "طبلة",
+        "الطبله",
+        "دربكة",
+        "دربوكة",
+        "دربوكا",
+        "دربكه",
+        "طبلة شرقية",
+        "طبلة عربية",
+        "darbuka",
+        "doumbek"
+      ],
+      "difficulty": "easy",
+      "credit": "طبلة · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-harp.webp",
+      "a": [
+        "هارب",
+        "قيثارة",
+        "قيتارة",
+        "قيثارة هارب",
+        "هارْب",
+        "القيثارة الكبيرة",
+        "harp"
+      ],
+      "difficulty": "easy",
+      "credit": "هارب · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-xylophone.webp",
+      "a": [
+        "إكسيلوفون",
+        "إكسيليفون",
+        "أكسيلوفون",
+        "زيلوفون",
+        "زايلوفون",
+        "زايلاڤون",
+        "زايلفون",
+        "إكسليفون",
+        "xylophone"
+      ],
+      "difficulty": "easy",
+      "credit": "إكسيلوفون · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-harmonica.webp",
+      "a": [
+        "هارمونيكا",
+        "هارمونيكة",
+        "هرمونيكا",
+        "هارمونيكا الفم",
+        "أرمونيكا",
+        "هارمونكا",
+        "harmonica"
+      ],
+      "difficulty": "easy",
+      "credit": "هارمونيكا · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-qanun.webp",
+      "a": [
+        "قانون",
+        "آلة القانون",
+        "القانون الشرقي",
+        "qanun",
+        "kanun"
+      ],
+      "difficulty": "easy",
+      "credit": "قانون · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-cymbals.webp",
+      "a": [
+        "صاجات",
+        "صاجات نحاسية",
+        "صاج موسيقي",
+        "صنج",
+        "الصنوج",
+        "صنوج",
+        "سيمبالز",
+        "صاجات الموسيقى",
+        "cymbals"
+      ],
+      "difficulty": "easy",
+      "credit": "صاجات · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-triangle.webp",
+      "a": [
+        "مثلث",
+        "المثلث الموسيقي",
+        "مثلث موسيقي",
+        "مثلث حديد",
+        "تراينغل",
+        "تريانغل",
+        "triangle"
+      ],
+      "difficulty": "easy",
+      "credit": "مثلث · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-daf.webp",
+      "a": [
+        "دف",
+        "دُف",
+        "آلة الدف",
+        "دف موسيقي",
+        "البندير",
+        "بندير",
+        "الدف المغربي",
+        "daf",
+        "bendir"
+      ],
+      "difficulty": "easy",
+      "credit": "دف · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-maracas.webp",
+      "a": [
+        "ماراكاس",
+        "ماراكس",
+        "مراكاس",
+        "مراكس",
+        "الماراكاس",
+        "ماراكا",
+        "ماراكسات",
+        "maracas"
+      ],
+      "difficulty": "easy",
+      "credit": "ماراكاس · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-bell.webp",
+      "a": [
+        "جرس",
+        "ناقوس",
+        "جرس يدوي",
+        "ناقوس يدوي",
+        "جرس موسيقي",
+        "handbell",
+        "hand bell",
+        "bell"
+      ],
+      "difficulty": "easy",
+      "credit": "جرس · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    },
+    {
+      "img": "img/instrument-easy-gong.webp",
+      "a": [
+        "غونغ",
+        "جونغ",
+        "غونج",
+        "قونغ",
+        "غونق",
+        "غونغ صيني",
+        "gong"
+      ],
+      "difficulty": "easy",
+      "credit": "غونغ · رسم توضيحي أصلي مخصص للعبة الأرض",
+      "source": "https://github.com/hussam992/floor/blob/main/scripts/draw-easy-instruments.py"
+    }
+  ]
+}

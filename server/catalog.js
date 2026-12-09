@@ -18,8 +18,11 @@ function loadCatalog() {
     categories: [
       ...categories.map(category => category.n === 'معالم'
         ? { ...category, items: [...category.items, ...worldLandmarks].filter(item => !excluded.has(item.img)).concat(items) }
-        : category),
+        : category.n === 'آلات موسيقية'
+          ? require('./instruments-easy.json')
+          : category),
       require('./vegetables.json'),
+      require('./hero-fighters.json'),
     ],
   };
 }

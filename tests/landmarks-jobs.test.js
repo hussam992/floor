@@ -50,9 +50,9 @@ test('familiar landmark names work without accepting a generic building or a cit
   }
 });
 
-test('the easier landmark and vegetable add-ons leave all other categories intact', () => {
+test('the targeted deck changes leave all other categories intact', () => {
   const base = require('../server/questions.json').categories;
-  assert.deepEqual(categories.filter(c=>!['معالم','خضار'].includes(c.n)), base.filter(c=>c.n !== 'معالم'));
+  assert.deepEqual(categories.filter(c=>!['معالم','خضار','أبطال ومقاتلون','آلات موسيقية'].includes(c.n)), base.filter(c=>!['معالم','آلات موسيقية'].includes(c.n)));
   const {removed}=require('../server/landmarks-easy.json');
   assert.equal(removed.length,8);
   assert.ok(removed.every(p=>!cards('معالم').some(x=>x.img===p)));
