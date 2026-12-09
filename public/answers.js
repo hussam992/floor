@@ -170,13 +170,50 @@ function matches(alternatives, aliases) {
   const compiled = compileAnswers(aliases);
   return alternatives.some(transcript => matchUtterance(transcript, compiled));
 }
-function decideVoice(alternatives, aliases) {
+// Optional accessibility match, after the normal matcher. Restrict it to the
+// best full hypothesis and two explicit letter pairs, never general fuzzy matching.
+const childPairs = new Set(['سث', 'ثس', 'زذ', 'ذز']);
+const childAliasIndexes = new WeakMap();
+function knownOtherAnswer(value, { cards, current, getAliases } = {}) {
+  if (!Array.isArray(cards) || !current || typeof getAliases !== 'function') return false;
+  let index = childAliasIndexes.get(cards);
+  if (!index) {
+    index = new Map();
+    for (const card of cards) {
+      for (const alias of compileAnswers(getAliases(card)).valid) {
+        if (!index.has(alias)) index.set(alias, new Set());
+        index.get(alias).add(card);
+      }
+    }
+    childAliasIndexes.set(cards, index);
+  }
+  return [...(index.get(value) ?? [])].some(card => card !== current);
+}
+function childMatches(transcript, aliases, options) {
+  const tokens = words(norm(transcript));
+  while (tokens.length > 1 && fillers.has(tokens[0])) tokens.shift();
+  const heard = tokens.join(' ');
+  if (!/^[ء-ي][ء-ي 0-9]*$/.test(heard) || [...heard.replace(/[^ء-ي]/g, '')].length < 3
+      || tokens.some(token => negators.has(token)) || knownOtherAnswer(heard, options)) return false;
+  for (const alias of compileAnswers(aliases).valid) {
+    if (alias.length !== heard.length) continue;
+    let swaps = 0;
+    for (let i = 0; i < heard.length; i++) {
+      if (heard[i] === alias[i]) continue;
+      if (!childPairs.has(heard[i] + alias[i]) || ++swaps > 2) { swaps = 0; break; }
+    }
+    if (swaps) return true;
+  }
+  return false;
+}
+function decideVoice(alternatives, aliases, options = {}) {
   if (!Array.isArray(alternatives) || !alternatives.length) return null;
   // An explicit skip in the top hypothesis is intentional. For باس vs باص,
   // prefer an actual matching answer in the batch; otherwise allow the skip.
   const best = passKind(alternatives[0]);
   if (best === 'strong') return 'pass';
   if (matches(alternatives, aliases)) return 'answer';
+  if (options.childPronunciation === true && childMatches(alternatives[0], aliases, options)) return 'answer';
   if (best === 'weak' || alternatives.some(t => passKind(t) === 'strong')) return 'pass';
   // When the top transcription explicitly says bus, an alternate باس alone
   // should not cost the player time on an unrelated question.

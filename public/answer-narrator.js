@@ -1,12 +1,12 @@
 (function () {
-  function createNarrator({ synthesis, Utterance, onBusy = () => {},
+  function createNarrator({ synthesis, Utterance, onBusy = () => {}, onStatus = () => {},
     deadline = 2500, tail = 140, schedule = setTimeout, cancel = clearTimeout } = {}) {
     let current = null;
     function release(entry, interrupt = false) {
       if (current !== entry) return;
       current = null;
       cancel(entry.timer);
-      entry.utterance.onend = entry.utterance.onerror = null;
+      entry.utterance.onstart = entry.utterance.onend = entry.utterance.onerror = null;
       if (interrupt) try { synthesis.cancel(); } catch {}
       onBusy(false);
     }
@@ -29,22 +29,36 @@
         const previous = current;
         current = null;
         cancel(previous.timer);
-        previous.utterance.onend = previous.utterance.onerror = null;
+        previous.utterance.onstart = previous.utterance.onend = previous.utterance.onerror = null;
         try { synthesis.cancel(); } catch {}
       }
-      const entry = current = { utterance, timer: null };
-      const settle = () => {
+      const entry = current = { utterance, timer: null, speaking: false };
+      const settle = status => {
         if (current !== entry) return;
+        entry.speaking = false;
         cancel(entry.timer);
         entry.timer = schedule(() => release(entry), tail);
+        onStatus(status);
       };
-      utterance.onend = utterance.onerror = settle;
-      entry.timer = schedule(() => release(entry, true), deadline);
+      utterance.onstart = () => {
+        if (current !== entry) return;
+        entry.speaking = true;
+        onStatus('playing');
+      };
+      utterance.onend = () => settle('complete');
+      utterance.onerror = () => settle('error');
+      entry.timer = schedule(() => {
+        if (current !== entry) return;
+        const failed = !entry.speaking;
+        release(entry, true);
+        if (failed) onStatus('error');
+      }, deadline);
       if (!wasBusy) onBusy(true);
-      try { synthesis.speak(utterance); } catch { release(entry); return false; }
+      onStatus('requesting');
+      try { synthesis.speak(utterance); } catch { release(entry); onStatus('error'); return false; }
       return true;
     }
-    return { play, isBusy: () => Boolean(current), stop: () => { if (current) release(current, true); } };
+    return { play, isBusy: () => Boolean(current), isSpeaking: () => Boolean(current?.speaking), stop: () => { if (current) release(current, true); } };
   }
   // iOS WebKit may require the first speak() inside a trusted user gesture.
   // Prime only once, silently, from the user entering a game mode.

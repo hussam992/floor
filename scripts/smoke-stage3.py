@@ -9,7 +9,7 @@ window.speechStartsHang=0;
 window.speechStartsFlicker=0;
 window.announcements=[];
 window.SpeechSynthesisUtterance=class {constructor(text){this.text=text}};
-Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>[],speak:u=>{if(u.volume!==0)announcements.push(u)},cancel:()=>{}},configurable:true});
+Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>[],speak:u=>{if(u.volume!==0){announcements.push(u);queueMicrotask(()=>u.onstart?.())}},cancel:()=>{}},configurable:true});
 class FakeSR {
  constructor(){speechSessions.push(this)}
  start(){if(speechStartsHang){if(speechStartsHang>0)speechStartsHang--;return}queueMicrotask(()=>{this.onstart?.();if(speechStartsFlicker){if(speechStartsFlicker>0)speechStartsFlicker--;this.onend?.()}else{this.onaudiostart?.()}})}
@@ -35,10 +35,13 @@ with sync_playwright() as p:
     solo,a,z=[cx.new_page() for cx in contexts]
     for page in (solo,a,z):
         page.goto(BASE)
-        expect(page.locator('#build')).to_have_text('VOICE-3')
+        expect(page.locator('#build')).to_have_text('VOICE-4')
         page.evaluate("""async()=>{const cats=await (await fetch('/api/solo-categories')).json();
           window.fixtureAnswers=Object.fromEntries(cats.flatMap(c=>c.i.map(i=>[i[0],i[1]])));}""")
-    solo.locator('#solo').click();solo.locator('#easy').click()
+    solo.locator('#solo').click()
+    expect(solo.locator('#childvoice')).to_have_count(0)
+    assert solo.evaluate("FloorAnswers.decideVoice(['أثد'],['أسد'],{childPronunciation:true})")=='answer'
+    solo.locator('#easy').click()
     solo.locator('#pn').fill('فردي');solo.locator('#pgo').click()
     solo.locator('button[data-i]').first.click();solo.evaluate('speechStartsHang=1');solo.locator('.tile.can').first.click()
     state(solo,'starting');state(solo,'listening')
@@ -60,7 +63,11 @@ with sync_playwright() as p:
     expect(solo.locator('#heardSolo')).to_be_empty()
     state(solo,'narrating')
     assert solo.evaluate('announcements.map(u=>u.text)')==[skipped_solo]
-    solo.evaluate('announcements[0].onend()');state(solo,'listening')
+    solo.evaluate('announcements[0].onerror()');state(solo,'listening')
+    expect(solo.locator('#hintSolo')).to_contain_text('ما اشتغل النطق')
+    solo.locator('#replaySolo').click();state(solo,'narrating')
+    assert solo.evaluate('announcements.map(u=>u.text)')==[skipped_solo,skipped_solo]
+    solo.evaluate('announcements[1].onend()');state(solo,'listening')
     speak(solo,answer(solo))
     expect(solo.locator('#fl')).to_contain_text('إجابة صحيحة')
     expect(solo.locator('#heardSolo')).to_be_empty()
@@ -69,6 +76,7 @@ with sync_playwright() as p:
     a.locator('#mk').click()
     code=a.locator('.top b').first.inner_text()
     z.locator('#cd').fill(code);z.locator('#jn').click()
+    expect(a.locator('#childvoice')).to_have_count(0)
     a.locator('#go').click()
     for page in (a,z):
         for i in range(10): page.locator('button[data-k]').first.click()
@@ -113,4 +121,4 @@ with sync_playwright() as p:
     state(current,'idle')
     waiting.evaluate("speechSessions.at(-1).onerror({error:'not-allowed'})")
     state(waiting,'error')
-    print('Stage 3 Chromium: solo and two real Socket.IO room clients; mic toggle, speech/processing, wrong → voice skip, correct answer, stale callback rejected, transcript reset, microphone denied; startup hangs recover or show a retryable error; spoken skips gate the mic; nearby mode opens only on tap.')
+    print('Stage 3 Chromium: solo and two real Socket.IO room clients; mic toggle, speech/processing, wrong → voice skip, correct answer, stale callback rejected, transcript reset, microphone denied; startup hangs recover or show a retryable error; spoken skips gate the mic; nearby mode opens only on tap; pronunciation tolerance is on for all; failed voiced answers can be replayed by tapping.')

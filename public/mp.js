@@ -37,10 +37,11 @@ window.MP = (() => {
     sk.on('duel', d => {
       const changed = D?.qid !== d.qid || D?.turn !== d.turn;
       D = d; prog = false;
+      if(changed) voiceHint='';
       const skip = d.lastSkip;
       if (skip?.id === d.qid && skip.player === me && heardSkip !== skip.id) {
         heardSkip = skip.id; stopRec(); activeQuestion = null;
-        if (!FX.muted()) narrator.play(skip.answer, getLang());
+        showAnswerVoice(skip.answer);
       }
       if (changed) nearby.close();
       drawDuel();
@@ -125,7 +126,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     $('#pg').onclick = () => { prog = true; app.innerHTML = progressHTML(S.own, S.names, me, wins, S.faces, S.cols) + '<button id="bk">رجوع</button>'; $('#bk').onclick = () => { prog = false; drawBoard(); }; };
     document.querySelectorAll('.tile.can').forEach(c => c.onclick = () => { sk.emit('pick', +c.dataset.i); pick = null; msg = ''; });
   }
-  let activeQuestion=null, shownQuestion=null, voiceOn=true, voiceError='', heardSkip='';
+  let activeQuestion=null, shownQuestion=null, voiceOn=true, voiceError='', heardSkip='', voiceHint='';
   const nearby=FloorNearbyAudio.createGate({onChange:()=>{
     stopRec();activeQuestion=null;
     if(D&&$('#mic')&&sk?.connected)drawDuel();
@@ -134,7 +135,15 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     Utterance:window.SpeechSynthesisUtterance,onBusy:busy=>{
       if(busy){stopRec();activeQuestion=null;}
       else if(D&&$('#mic')&&sk?.connected)drawDuel();
+    },onStatus:status=>{
+      voiceHint=status==='error'?'ما اشتغل النطق. جرّب زر اسمع الإجابة.':'';
+      if(D&&$('#mic')&&sk?.connected)drawDuel();
     }});
+  function showAnswerVoice(answer,manual=false){
+    if(FX.muted()){voiceHint='شغّل صوت اللعبة من زر السماعة.';return;}
+    if(manual)FloorAnswerNarrator.prime(window.speechSynthesis,window.SpeechSynthesisUtterance);
+    if(!narrator.play(answer,getLang()))voiceHint='النطق غير متاح في هذا المتصفح.';
+  }
   try { nearby.setEnabled(localStorage.getItem('fl_nearby')==='1'); } catch {}
   const nearbyButton=()=>`<button type="button" id="nearby" aria-pressed="${nearby.isEnabled()}" title="الميكروفون يستمع لفترة قصيرة عند الضغط عليه">لعب جنب بعض: ${nearby.isEnabled()?'شغّال':'متوقف'}</button>`;
   function bindNearbyButton(){
@@ -157,7 +166,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
       app.innerHTML = `<div class="top"><span>فئة: ${categoryArt(D.cat)} ${esc(D.cat)}</span><span>${mySide < 0 ? '👀 مشاهدة' : 'مبارزة'}</span></div>
       <div class="duel"><div>${fimg(D.faces[0], 'pf')}${esc(D.names[0])}<div class="clock" id="c0"></div></div><div>${fimg(D.faces[1], 'pf')}${esc(D.names[1])}<div class="clock" id="c1"></div></div></div>
       ${mySide < 0 ? '' : voiceMeterHTML}<div class="pic" id="pic"></div><div class="msg duel-feedback" id="fl"></div>
-      ${mySide < 0 ? '' : '<div class="voice-context" id="heard" role="status"></div><button class="r" id="ps">تخطي (−3 ثوانٍ) — أو قل «باس»</button>'+nearbyButton()}`;
+      ${mySide < 0 ? '' : '<div class="voice-context" id="heard" role="status"></div><button class="r" id="ps">تخطي (−3 ثوانٍ) — أو قل «باس»</button><button type="button" class="answer-replay" id="replayMulti" hidden>🔊 اسمع الإجابة</button><div class="answer-voice-hint" id="hintMulti" role="status"></div>'+nearbyButton()}`;
       if (mySide >= 0) {
         const mic=$('#mic');mic.disabled=!SR;mic.setAttribute('aria-pressed',String(Boolean(SR&&voiceOn)));
         mic.onclick=()=>{
@@ -171,6 +180,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
           stopRec();activeQuestion=null;drawDuel();
         };
         bindNearbyButton();
+        $('#replayMulti').onclick=()=>{if(D?.lastSkip?.id===D?.qid&&D.lastSkip.player===me){showAnswerVoice(D.lastSkip.answer,true);drawDuel()}};
         $('#ps').onclick=()=>{if(sk.connected&&D?.turn===mySide)sk.emit('pass',D.qid)};
       }
     }
@@ -183,13 +193,16 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     }else{
       stopRec();activeQuestion=null;
       if(!SR)setVoiceMeter('unsupported');
-      else if(speaking)setVoiceMeter('narrating');
+      else if(speaking)setVoiceMeter(narrator.isSpeaking()?'narrating':'narratingWait');
       else if(!isMyTurn)setVoiceMeter('idle');
       else if(!voiceOn)setVoiceMeter(voiceError?'error':'off',voiceError||undefined);
       else setVoiceMeter('nearby');
     }
     [0, 1].forEach(i => { const e = $('#c' + i); e.textContent = D.t[i].toFixed(1); e.className = 'clock' + (D.turn == i ? ' on' : '') + (D.t[i] < 10 ? ' low' : ''); });
     const pc = $('#pic'); if (pc.dataset.s != D.item) { pc.dataset.s = D.item; pulse('pic', 'pp'); pc.innerHTML = isImg(D.item) ? `<img src="${esc(D.item)}" alt="">` : D.item; }
+    const replay=$('#replayMulti'),hint=$('#hintMulti');
+    if(replay)replay.hidden=!(D.lastSkip?.id===D.qid&&D.lastSkip.player===me);
+    if(hint)hint.textContent=voiceHint;
     $('#fl').textContent = D.flash; $('#fl').style.color = /الإجابة الصحيحة/.test(D.flash) ? 'var(--gold)' : '';const pass=$('#ps');if(pass)pass.disabled=D.turn!==mySide;
   }
   // ===== محرك الصوت: إعادة تشغيل سريعة، بلا قطع بين الصور، لهجات، وتشخيص لما يسمعه المايك =====

@@ -111,13 +111,14 @@ button:disabled{opacity:.35}
 .voice-meter{width:100%;min-height:44px;display:flex;align-items:center;justify-content:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:12px;background:#111d30;color:#e1e9f5;font-size:14px;line-height:1.35;text-align:center}
 .voice-meter:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .voice-meter:disabled{opacity:1}
+.answer-replay[hidden],.answer-voice-hint:empty{display:none}.answer-replay{font-size:14px}.answer-voice-hint{text-align:center;font-size:13px;color:var(--gold)}
 .voice-context{min-height:21px;height:21px;margin:0;font-size:13px;line-height:21px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center}
 .duel-feedback{height:2.6em;min-height:2.6em;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 #pic{height:clamp(188px,39dvh,355px);padding:3px}
 .voice-meter svg{width:20px;height:20px;flex:none}
 .voice-meter:is([data-state="listening"],[data-state="speech"]){color:#6ff2b1;border-color:#35d399;background:#10312b}
 .voice-meter[data-state="listening"] svg{animation:voicepulse 1s ease-in-out infinite}
-.voice-meter:is([data-state="starting"],[data-state="processing"],[data-state="narrating"]){color:var(--gold)}
+.voice-meter:is([data-state="starting"],[data-state="processing"],[data-state="narrating"],[data-state="narratingWait"]){color:var(--gold)}
 .voice-meter .bars{display:flex;align-items:center;gap:3px;height:24px;flex:none}
 .voice-meter .bars i{width:3px;height:7px;border-radius:4px;background:currentColor}
 .voice-meter[data-state="listening"] .bars i{height:11px}
@@ -129,10 +130,10 @@ button:disabled{opacity:.35}
 </head>
 <body>
 <div id="app"></div>
-<script src="answers.js"></script>
-<script src="voice-input.js?v=voice3"></script>
-<script src="answer-narrator.js?v=voice3"></script>
-<script src="nearby-audio.js?v=voice3"></script>
+<script src="answers.js?v=voice4"></script>
+<script src="voice-input.js?v=voice4"></script>
+<script src="answer-narrator.js?v=voice4"></script>
+<script src="nearby-audio.js?v=voice4"></script>
 <script src="chars.js" onerror="void 0"></script>
 <script>
 const categoryArt = (name) => { const key = {"حيوانات": "animals", "أعلام": "flags", "أكلات": "food", "طعام": "food", "فواكه": "fruit", "مركبات": "vehicles", "لوحات مرورية": "signs", "معالم": "landmarks", "اختراعات": "inventions", "آلات موسيقية": "music", "موسيقى": "music", "مهن": "jobs", "رياضات": "sports", "رياضة": "sports"}[name]; return typeof key === "string" && /^[a-z]+$/.test(key) ? `<img class="cat-art" src="/icons/categories/${key}.webp" alt="" aria-hidden="true">` : ""; };
@@ -168,7 +169,7 @@ const norm=s=>s.replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').r
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const voiceBars=Array.from({length:9},(_,i)=>'<i style="--i:'+i+'"></i>').join('');
 const voiceMeterHTML='<button type="button" class="voice-meter" id="mic" aria-label="تشغيل أو إيقاف الميكروفون" aria-pressed="true" data-state="idle"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6"/></svg><span class="bars" aria-hidden="true">'+voiceBars+'</span><span id="micStatus" role="status">بانتظار دورك</span></button>';
-const voiceLabels={idle:'بانتظار دورك',starting:'جارٍ تشغيل المايك…',listening:'أستمع إليك',speech:'أسمع صوتك الآن',processing:'جارٍ معالجة الإجابة…',narrating:'🔊 الإجابة بصوت اللعبة…',nearby:'اضغط المايك حتى تجاوب',off:'المايك متوقف',unsupported:'المتصفح لا يدعم التعرف على الصوت',error:'المايك غير متاح'};
+const voiceLabels={idle:'بانتظار دورك',starting:'جارٍ تشغيل المايك…',listening:'أستمع إليك',speech:'أسمع صوتك الآن',processing:'جارٍ معالجة الإجابة…',narrating:'🔊 الإجابة بصوت اللعبة…',narratingWait:'جارٍ تجهيز نطق الإجابة…',nearby:'اضغط المايك حتى تجاوب',off:'المايك متوقف',unsupported:'المتصفح لا يدعم التعرف على الصوت',error:'المايك غير متاح'};
 const voiceErrors={'not-allowed':'إذن المايك مرفوض','service-not-allowed':'إذن المايك مرفوض','audio-capture':'ما في مايك متاح','language-not-supported':'اللهجة غير مدعومة','network':'تعذّر الاتصال بخدمة الصوت'};
 function setVoiceMeter(state,label=voiceLabels[state]){
  const meter=$('#mic'),status=$('#micStatus');if(!meter||!status)return;
@@ -234,7 +235,7 @@ async function doInstall(){if(!deferredInstall)return;deferredInstall.prompt();a
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 function menu(msg){
  app.innerHTML=`<img class="hero-icon" src="icons/icon-192.png" alt="شعار الأرض"><h1>الأرض</h1><p class="sub">لوحة المنافسة والذكاء</p>
- <div class="v3hero">الموسم الأول · ساحة الأبطال · <span id="build">VOICE-3</span></div><button class="y" id="fr">👥 العب مع الأصدقاء</button><button id="solo">⚔️ مغامرة فردية</button><button id="daily">📅 تحدي اليوم</button><button id="ach">🏅 إنجازاتي</button>${CREDITS.length?'<button id="cr">📷 مصادر الصور</button>':''}<div class="msg">${msg||''}</div>
+ <div class="v3hero">الموسم الأول · ساحة الأبطال · <span id="build">VOICE-4</span></div><button class="y" id="fr">👥 العب مع الأصدقاء</button><button id="solo">⚔️ مغامرة فردية</button><button id="daily">📅 تحدي اليوم</button><button id="ach">🏅 إنجازاتي</button>${CREDITS.length?'<button id="cr">📷 مصادر الصور</button>':''}<div class="msg">${msg||''}</div>
  <p class="sub" style="font-size:13px">أجب بصوتك عن الصورة المعروضة. التخطي يخصم 3 ثوانٍ. من تنتهي ساعته يخسر مربعاته.</p>${installHtml()}`;
  const primeAnswerVoice=()=>{if(!FX.muted())FloorAnswerNarrator.prime(window.speechSynthesis,window.SpeechSynthesisUtterance)};
  $('#solo').onclick=()=>{primeAnswerVoice();daily=false;chooseLevel()};$('#daily').onclick=()=>{if(stats().daily===day())return menu('أنهيت تحدي اليوم');primeAnswerVoice();daily=true;level='normal';start()};$('#ach').onclick=()=>{let a=stats();app.innerHTML=`<h1>إنجازاتي</h1><div class="msg">${a.xp} XP · ${a.wins} انتصار · ${a.games} مباراة<br>${a.wins?'🏅 أول انتصار':'🔒 أول انتصار'} · ${a.xp>=100?'🏆 محارب':'🔒 محارب'}</div><button id="bk">رجوع</button>`;$('#bk').onclick=()=>menu()};if($('#cr'))$('#cr').onclick=credits;if($('#inst'))$('#inst').onclick=doInstall;$('#fr').onclick=()=>{primeAnswerVoice();return window.MP?MP.open():menu('وضع الأصدقاء يعمل عند تشغيل السيرفر فقط (npm start)')};
@@ -287,19 +288,21 @@ function duel(opp,c,pFirst,of){return new Promise(res=>{
  app.innerHTML=`<div class="top"><span>فئة: ${categoryArt(c.n)} ${c.n}</span><span>خصمك: ${opp}</span></div>
  <div class="duel"><div>${fimg(faces[P],'pf')}${ESC(ME.name)}<div class="clock" id="c0"></div></div><div>${fimg(of,'pf')}${ESC(opp)}<div class="clock" id="c1"></div></div></div>
  ${voiceMeterHTML}<div class="pic" id="pic"></div><div class="msg duel-feedback" id="fl"></div>
- <div class="voice-context" id="heardSolo" role="status"></div><button class="r" id="ps">تخطي (−3 ثوانٍ)</button>`;
+ <div class="voice-context" id="heardSolo" role="status"></div><button class="r" id="ps">تخطي (−3 ثوانٍ)</button><button type="button" class="answer-replay" id="replaySolo" hidden>🔊 اسمع الإجابة</button><div class="answer-voice-hint" id="hintSolo" role="status"></div>`;
  let shownQuestion=-1;
  const ui=()=>{if(shownQuestion!==k){shownQuestion=k;$('#heardSolo').textContent=''}[0,1].forEach(i=>{const e=$('#c'+i);e.textContent=Math.max(0,t[i]).toFixed(1);e.className='clock'+(turn==i?' on':'')+(t[i]<10?' low':'')});
   const s=cur()[0],pc=$('#pic'),nx=deck[(k+1)%deck.length][0];$('#ps').disabled=!!turn;if(pc.dataset.k!==String(k)){pc.dataset.k=k;pulse('pic','pp');if(/^(img\/|https?:)/.test(nx))new Image().src=nx}
   if(turn){pc.textContent='🤔';pc.dataset.s=''}else if(/^(img\/|https?:)/.test(s)){if(pc.dataset.s!=s){pc.dataset.s=s;pc.innerHTML='<img src="'+s+'" alt="">'}}else pc.textContent=s;$('#fl').textContent=flash};
  const fin=()=>{if(!live)return;live=false;window.floorListening=false;clearInterval(iv);stopVoice();narrator.stop();{const w=t[1]<=0;if(w)W++;w?(FX.win(),confetti()):(FX.lose(),shake());res(w)}};
- const hit=()=>{if(turn||!live)return false;const now=performance.now();t[turn]-=(now-last)/1000;last=now;if(t[0]<=0){fin();return false}flash='✅ إجابة صحيحة!';window.floorListening=false;FX.correct();pulse('pic','ok');k++;turn=1;setBot();ui();syncVoice();return true};
- let lastTick=99,last=performance.now(),voiceOn=true,voiceQuestion=-1,voiceError='';
+ const hit=()=>{if(turn||!live)return false;const now=performance.now();t[turn]-=(now-last)/1000;last=now;if(t[0]<=0){fin();return false}flash='✅ إجابة صحيحة!';window.floorListening=false;FX.correct();pulse('pic','ok');lastAnswer='';$('#replaySolo').hidden=true;$('#hintSolo').textContent='';k++;turn=1;setBot();ui();syncVoice();return true};
+ let lastTick=99,last=performance.now(),voiceOn=true,voiceQuestion=-1,voiceError='',lastAnswer='';
  const stopVoice=()=>{const old=rec;rec=null;voiceQuestion=-1;window.floorListening=false;if(old)old.kill()};
  const narrator=FloorAnswerNarrator.createNarrator({synthesis:window.speechSynthesis,
- Utterance:window.SpeechSynthesisUtterance,onBusy:()=>{if(live)syncVoice()}});
+ Utterance:window.SpeechSynthesisUtterance,onBusy:()=>{if(live)syncVoice()},onStatus:status=>{
+ if(!live)return;$('#hintSolo').textContent=status==='error'?'ما اشتغل النطق. جرّب زر اسمع الإجابة.':'';syncVoice();
+ }});
  const syncVoice=()=>{
- if(narrator.isBusy()){if(rec)stopVoice();setVoiceMeter('narrating');return}
+ if(narrator.isBusy()){if(rec)stopVoice();setVoiceMeter(narrator.isSpeaking()?'narrating':'narratingWait');return}
  if(!SR){setVoiceMeter('unsupported');return}
  if(!live||turn||!voiceOn){if(rec)stopVoice();if(live)setVoiceMeter(!voiceOn?(voiceError?'error':'off'):'idle',!voiceOn&&voiceError?voiceError:undefined);return}
  if(rec&&voiceQuestion===k)return;if(rec)stopVoice();
@@ -315,7 +318,7 @@ function duel(opp,c,pFirst,of){return new Promise(res=>{
  onText:out=>{
  if(!current())return;
  $('#heardSolo').textContent='سمعت: '+out.latest;
- const decision=FloorAnswers.decideVoice(out.candidates,aliases);
+ const decision=FloorAnswers.decideVoice(out.candidates,aliases,{childPronunciation:true,cards:c.i,current:cur(),getAliases:card=>card.slice(1)});
  if(decision==='pass')$('#ps').click();else if(decision==='answer')hit();
  }});
  rec=session;voiceQuestion=q;session.start();
@@ -323,7 +326,14 @@ function duel(opp,c,pFirst,of){return new Promise(res=>{
  const iv=setInterval(()=>{const now=performance.now();t[turn]-=(now-last)/1000;last=now;if(turn==0&&t[0]<=5&&t[0]>0&&Math.ceil(t[0])!=lastTick){lastTick=Math.ceil(t[0]);FX.tick()}
   if(turn&&Date.now()>=botAt){if(botPass){t[1]-=3;k++;flash=opp+' تخطى';FX.pass();setBot()}else{k++;turn=0;flash=opp+' أجاب';FX.turn()}}
   if(t[0]<=0||t[1]<=0)return fin();syncVoice();ui()},100);
- $('#ps').onclick=()=>{if(turn==0&&live){const now=performance.now();t[0]-=(now-last)/1000+3;last=now;if(t[0]<=0)return fin();FX.pass();const previousAnswer=cur()[1];stopVoice();k++;flash='تم التخطي −3 ثوانٍ — الإجابة الصحيحة: '+previousAnswer;$('#heardSolo').textContent='';ui();if(!FX.muted())narrator.play(previousAnswer,localStorage.getItem('fl_lang')||'ar-SA');syncVoice()}};
+ const showAnswerVoice=(manual=false)=>{
+ if(!lastAnswer)return;
+ if(FX.muted()){$('#hintSolo').textContent='شغّل صوت اللعبة من زر السماعة.';return;}
+ if(manual)FloorAnswerNarrator.prime(window.speechSynthesis,window.SpeechSynthesisUtterance);
+ if(!narrator.play(lastAnswer,localStorage.getItem('fl_lang')||'ar-SA'))$('#hintSolo').textContent='النطق غير متاح في هذا المتصفح.';
+ };
+ $('#replaySolo').onclick=()=>showAnswerVoice(true);
+ $('#ps').onclick=()=>{if(turn==0&&live){const now=performance.now();t[0]-=(now-last)/1000+3;last=now;if(t[0]<=0)return fin();FX.pass();const previousAnswer=cur()[1];stopVoice();k++;flash='تم التخطي −3 ثوانٍ — الإجابة الصحيحة: '+previousAnswer;$('#heardSolo').textContent='';ui();lastAnswer=previousAnswer;$('#replaySolo').hidden=false;showAnswerVoice();syncVoice()}};
  $('#mic').disabled=!SR;if(!SR){$('#mic').setAttribute('aria-pressed','false');setVoiceMeter('unsupported')}else{$('#mic').onclick=()=>{voiceOn=!voiceOn;voiceError='';$('#mic').setAttribute('aria-pressed',String(voiceOn));if(!voiceOn)stopVoice();$('#heardSolo').textContent='';syncVoice()};syncVoice()}
  ui();
 })}
@@ -332,6 +342,6 @@ function credits(){app.innerHTML=`<h1 style="font-size:28px">مصادر الصو
 fetch('/api/solo-categories').then(r=>{if(!r.ok)throw Error();return r.json()}).then(j=>{if(j.length)CATS=j}).catch(()=>{});
 fetch('/api/credits').then(r=>r.json()).then(j=>{CREDITS=j}).catch(()=>{}).finally(()=>menu());
 </script>
-<script src="mp.js?v=voice3" onerror="void 0"></script>
+<script src="mp.js?v=voice4" onerror="void 0"></script>
 </body>
 </html>

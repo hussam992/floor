@@ -76,3 +76,31 @@ for (const path of ['../server/questions.json', '../public/questions.json']) {
     });
   }
 }
+
+test('opt-in child mode accepts the two letter pairs in both directions and whole phrases', () => {
+  const mode={childPronunciation:true};
+  for(const [heard, answer] of [
+    ['أثد','أسد'], ['مسلس','مثلث'], ['زهب','ذهب'], ['هذا زهب','ذهب'],
+    ['كأث العالم','كأس العالم'], ['الذرافة','الزرافة'],
+  ]) {
+    assert.equal(decideVoice([heard],[answer]),null,heard);
+    assert.equal(decideVoice([heard],[answer],mode),'answer',heard);
+  }
+});
+test('child matching never accepts partial, negated, extra words or lower hypotheses', () => {
+  const mode={childPronunciation:true};
+  for(const [batch,answer] of [
+    [['أثد'],'أسد البحر'], [['مش أثد'],'أسد'], [['أثد البحر'],'أسد'],
+    [['غلط','أثد'],'أسد'], [['ثن'],'سن'], [['سراسه'],'ذراعة'],
+    [['سروس'],'ثروثث'],
+  ]) assert.equal(decideVoice(batch,[answer],mode),null,batch.join('|'));
+  assert.equal(decideVoice(['أثد تخطي'],['أسد'],mode),'pass');
+  assert.equal(decideVoice(['باص'],['أسد'],mode),null);
+});
+test('a known answer from another image takes precedence over a child sound-alike', () => {
+  const target={a:['ذهب']}, other={a:['زهب']};
+  assert.equal(decideVoice(['زهب'],target.a,{childPronunciation:true,cards:[target,other],
+    current:target,getAliases:card=>card.a}),null);
+  assert.equal(decideVoice(['زهب'],other.a,{childPronunciation:true,cards:[target,other],
+    current:other,getAliases:card=>card.a}),'answer');
+});

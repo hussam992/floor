@@ -74,7 +74,8 @@ io.on('connection', s => {
     const R = room(s), D = R && R.D; if (!D || side(R) != D.turn || !Array.isArray(txts) || txts.length>14 || qid !== `${D.id}:${D.k}` || !txts.every(t=>typeof t==='string'&&t.length<=120)) return;
     if(!charge(R))return;
     const cur = D.deck[D.k % D.deck.length];
-    const decision=decideVoice(txts,cur.a);
+    const decision=decideVoice(txts,cur.a,{childPronunciation:true,
+      cards:D.cat.items,current:cur,getAliases:card=>card.a});
     if(decision==='pass')return passTurn(R,D);
     if(decision==='answer') {
       markSeen(R,D); D.flash = '✅ ' + R.pl[D.sides[D.turn]].name + ': ' + cur.a[0]; D.k++; D.lastSkip = null; D.turn ^= 1; emit(R);

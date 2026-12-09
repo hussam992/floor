@@ -51,3 +51,21 @@ test('can unlock voice silently from the first user gesture',()=>{
   assert.equal(calls.length,1);
   assert.equal(calls[0].volume,0);
 });
+test('a queued utterance is not shown as speaking until the synthesis start event',()=>{
+  const states=[], timers=[];
+  class Utterance {constructor(text){this.text=text;}}
+  let u;
+  const narrator=createNarrator({synthesis:{speak:v=>u=v,cancel(){}},Utterance,onStatus:s=>states.push(s),
+    schedule:fn=>{timers.push(fn);return fn;},cancel:()=>{}});
+  narrator.play('البتراء');
+  assert.equal(narrator.isSpeaking(),false);
+  assert.equal(states.at(-1),'requesting');
+  u.onstart();
+  assert.equal(narrator.isSpeaking(),true);
+  assert.equal(states.at(-1),'playing');
+  u.onerror();
+  assert.equal(narrator.isSpeaking(),false);
+  assert.equal(states.at(-1),'error');
+  timers.at(-1)();
+  assert.equal(narrator.isBusy(),false);
+});
