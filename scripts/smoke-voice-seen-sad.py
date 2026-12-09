@@ -18,7 +18,7 @@ with sync_playwright() as p:
     pg=b.new_page(viewport={'width':375,'height':667},is_mobile=True,has_touch=True)
     pg.add_init_script(MOCK)
     pg.goto(URL)
-    expect(pg.locator('#build')).to_have_text('FOOD-2')
+    expect(pg.locator('#build')).to_have_text('MIC-BG-1')
     pg.locator('#practice').click()
     pg.locator('#practiceDuration').select_option('60')
     [niagara,wall]=pg.evaluate("""()=>{

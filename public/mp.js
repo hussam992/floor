@@ -166,13 +166,14 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     }
     if(shownQuestion!==D.qid){shownQuestion=D.qid;const heard=$('#heard');if(heard)heard.textContent=''}
     const isMyTurn=mySide>=0&&D.turn===mySide;
-    const canListen=Boolean(SR&&isMyTurn&&voiceOn&&nearby.canListen());
+    const canListen=Boolean(SR&&isMyTurn&&voiceOn&&nearby.canListen()&&FloorVoiceInput.pageActive());
     $('#mic')?.setAttribute('aria-pressed',String(canListen));
     if(canListen){
       if(D.qid!==activeQuestion){stopRec();activeQuestion=D.qid;startRec();}
     }else{
       stopRec();activeQuestion=null;
       if(!SR)setVoiceMeter('unsupported');
+      else if(!FloorVoiceInput.pageActive())setVoiceMeter('off');
       else if(!isMyTurn)setVoiceMeter('idle');
       else if(!voiceOn)setVoiceMeter(voiceError?'error':'off',voiceError||undefined);
       else setVoiceMeter('nearby');
@@ -185,7 +186,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
   const DIALECTS = [['ar-SA', 'فصحى / خليجي (السعودية)'], ['ar-AE', 'إماراتي'], ['ar-KW', 'كويتي'], ['ar-QA', 'قطري'], ['ar-JO', 'شامي — أردني'], ['ar-PS', 'شامي — فلسطيني'], ['ar-LB', 'شامي — لبناني'], ['ar-SY', 'شامي — سوري'], ['ar-EG', 'مصري'], ['ar-IQ', 'عراقي'], ['ar-YE', 'يمني'], ['ar-SD', 'سوداني'], ['ar-LY', 'ليبي'], ['ar-TN', 'تونسي'], ['ar-DZ', 'جزائري'], ['ar-MA', 'مغربي']];
   const getLang = () => { try { return localStorage.getItem('fl_lang') || 'ar-SA'; } catch (e) { return 'ar-SA'; } };
   const setLang = l => { try { localStorage.setItem('fl_lang', l); } catch (e) {} };
-  const warmMic = () => { try { navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(s => s.getTracks().forEach(t => t.stop())).catch(() => {}); } catch (e) {} };
+  const warmMic = () => { if(!FloorVoiceInput.pageActive())return; try { navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(s => s.getTracks().forEach(t => t.stop())).catch(() => {}); } catch (e) {} };
   let testRec = null, testOn = false;
   function makeRec(h) {
     const session=FloorVoiceInput.createSession({Recognizer:SR,lang:getLang(),errors:voiceErrors,
@@ -202,6 +203,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
   }
   const setSt = (id, m, k) => { const e = document.getElementById(id); if (e) { e.textContent = m; e.style.color = k == 'err' ? 'var(--red)' : k === 'starting' ? 'var(--gold)' : 'var(--green)'; } };
   function startTest() {
+    if (!FloorVoiceInput.pageActive()) return;
     if (!SR) { setSt('mtst', 'متصفحك لا يدعم التعرف على الصوت — استخدم Chrome', 'err'); return; }
     testOn = true; warmMic();
     testRec = makeRec({ status: (m, k) => setSt('mtst', m, k), text: out => { const e = document.getElementById('mth'); if (e) e.textContent = 'سمعتُ: «' + out.latest + '»'; } });
@@ -210,7 +212,7 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
   function startRec() {
     stopTest(); if (!SR) return setVoiceMeter('unsupported');
     const question=D.qid;let lastKey='';
-    const current=()=>D&&mySide>=0&&D.turn===mySide&&D.qid===question&&voiceOn&&nearby.canListen();
+    const current=()=>D&&mySide>=0&&D.turn===mySide&&D.qid===question&&voiceOn&&nearby.canListen()&&FloorVoiceInput.pageActive();
     rec = makeRec({
       state: state=>{if(current())setVoiceMeter(state)},
       status: (m,k)=>{
@@ -229,5 +231,12 @@ const PER = { 2: 10, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 2, 9: 2, 10: 2 }, perOf = 
     });
   }
   function stopRec() { if (rec) { rec.kill(); rec = null; } }
+  FloorVoiceInput.onPageActivity(active=>{
+    if(active)return; // A fresh server tick can reopen only the current player's turn.
+    stopTest();stopRec();activeQuestion=null;nearby.close();
+    const test=$('#mt2');if(test){test.textContent='🎤 جرّب المايك (قل: فيل)';setSt('mtst','','ok');}
+    $('#mic')?.setAttribute('aria-pressed','false');
+    if(D&&$('#mic'))setVoiceMeter('off');
+  });
   return { open };
 })();

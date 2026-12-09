@@ -74,6 +74,7 @@
     function begin() {
       if (stopped || current) return;
       retry = null;
+      if (!pageActive()) return;
       onState('starting');
       if (stopped) return;
       const attempt = { signaled: false, listening: false, stable: false, timer: null, stabilityTimer: null, rec: null };
@@ -163,7 +164,30 @@
     if (!candidates.length) return null;
     return {...output,latest:strip(output.latest)||candidates[0],candidates};
   }
-  const api = { read, createSession, cleanPracticeResult };
+  // iOS standalone web apps can keep recognition alive when sent behind
+  // the Home screen. Treat both visibility and page cache navigation as exits.
+  function createPageLifecycle(doc, win) {
+    let pageHidden = false, active = doc.visibilityState !== 'hidden';
+    const subscribers = new Set();
+    const sync = () => {
+      const next = !pageHidden && doc.visibilityState !== 'hidden';
+      if (next === active) return;
+      active = next;
+      for (const notify of [...subscribers]) notify(active);
+    };
+    doc.addEventListener('visibilitychange', sync);
+    win.addEventListener('pagehide', () => { pageHidden = true; sync(); });
+    win.addEventListener('pageshow', () => { pageHidden = false; sync(); });
+    return {
+      isActive: () => active && doc.visibilityState !== 'hidden',
+      subscribe(notify) { subscribers.add(notify); return () => subscribers.delete(notify); }
+    };
+  }
+  const page = typeof document === 'undefined' ? null : createPageLifecycle(document, window);
+  const pageActive = () => page?.isActive() ?? true;
+  const api = { read, createSession, cleanPracticeResult, createPageLifecycle,
+    pageActive,
+    onPageActivity: notify => page?.subscribe(notify) ?? (() => {}) };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.FloorVoiceInput = api;
 })();
