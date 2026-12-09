@@ -26,7 +26,77 @@
     }
     return candidates.length ? { latest: latest.trim().slice(-MAX_TEXT), candidates, final: Boolean(results[results.length-1]?.isFinal) } : null;
   }
-  const api = { read };
+  // Each attempt owns its recognizer and timers. A browser can accept start()
+  // without ever emitting start, end, or error (notably on mobile).
+  function createSession({ Recognizer, lang, errors, onState, onText,
+    timeoutMs = 2000, retryMs = 120, schedule = setTimeout, cancel = clearTimeout }) {
+    let stopped = false, current = null, retry = null, failures = 0;
+    const failLabel = 'تعذّر بدء الاستماع — اضغط المايك لإعادة المحاولة';
+    function release(attempt, abort = true) {
+      current = null;
+      cancel(attempt.timer);
+      const r = attempt.rec;
+      if (!r) return;
+      r.onstart = r.onend = r.onerror = r.onresult = r.onspeechstart = r.onspeechend = null;
+      if (abort) try { r.abort(); } catch {}
+    }
+    function finish(attempt, error, ended = false) {
+      if (stopped || current !== attempt) return;
+      release(attempt, !ended);
+      if (error && Object.hasOwn(errors, error)) {
+        onState('error', errors[error]);
+        return;
+      }
+      if (!attempt.started && ++failures > 1) {
+        onState('error', failLabel);
+        return;
+      }
+      onState('starting');
+      if (!stopped) retry = schedule(begin, retryMs);
+    }
+    function begin() {
+      if (stopped || current) return;
+      retry = null;
+      onState('starting');
+      if (stopped) return;
+      const attempt = { started: false, timer: null, rec: null };
+      current = attempt;
+      const active = () => !stopped && current === attempt;
+      const started = () => {
+        if (!active() || attempt.started) return;
+        attempt.started = true;
+        failures = 0;
+        cancel(attempt.timer);
+        onState('listening');
+      };
+      try {
+        const r = attempt.rec = new Recognizer();
+        r.lang = lang; r.continuous = true; r.interimResults = true; r.maxAlternatives = 10;
+        r.onstart = started;
+        r.onspeechstart = () => { if (active()) { started(); if (active()) onState('speech'); } };
+        r.onspeechend = () => { if (active()) onState('processing'); };
+        r.onresult = event => {
+          if (!active()) return;
+          const output = read(event);
+          if (!output) return;
+          started();
+          if (!active()) return;
+          if (output.final) onState('listening');
+          if (active()) onText(output);
+        };
+        r.onerror = event => finish(attempt, event.error);
+        r.onend = () => finish(attempt, null, true);
+        attempt.timer = schedule(() => finish(attempt), timeoutMs);
+        r.start();
+      } catch { finish(attempt); }
+    }
+    return { start: begin, kill() {
+      stopped = true;
+      cancel(retry);
+      if (current) release(current);
+    } };
+  }
+  const api = { read, createSession };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.FloorVoiceInput = api;
 })();
