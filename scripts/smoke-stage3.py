@@ -1,6 +1,7 @@
 # Optional end-to-end smoke test. Start npm start first, then run with Python Playwright.
 # Set FLOOR_BASE_URL to the local test app and FLOOR_CHROMIUM for a custom Chromium.
 import os
+import re
 from playwright.sync_api import sync_playwright, expect
 BASE=os.getenv('FLOOR_BASE_URL','http://127.0.0.1:3000')
 MOCK="""
@@ -35,14 +36,22 @@ with sync_playwright() as p:
     solo,a,z=[cx.new_page() for cx in contexts]
     for page in (solo,a,z):
         page.goto(BASE)
-        expect(page.locator('#build')).to_have_text('VEG-1')
+        expect(page.locator('#build')).to_have_text('HERO-1')
         page.evaluate("""async()=>{const cats=await (await fetch('/api/solo-categories')).json();
           window.fixtureAnswers=Object.fromEntries(cats.flatMap(c=>c.i.map(i=>[i[0],i[1]])));
           window.fixtureCategories=Object.fromEntries(cats.map(c=>[c.n,c.i.length]));}""")
-    assert solo.evaluate("fixtureCategories['خضار']===40 && fixtureCategories['معالم']===30")
+    assert solo.evaluate("fixtureCategories['خضار']===40 && fixtureCategories['معالم']===30 && fixtureCategories['أبطال ومقاتلون']===16")
     solo.locator('#solo').click();solo.locator('#easy').click()
     solo.locator('#pn').fill('فردي');solo.locator('#pgo').click()
-    solo.get_by_role('button', name='خضار').click();solo.evaluate('speechStartsHang=1');solo.locator('.tile.can').first.click()
+    solo.get_by_role('button', name='أبطال ومقاتلون').click()
+    # The neighboring rival categories are randomly assigned. Pin this
+    # rival to the new deck so the test always plays a hero card.
+    solo.evaluate("""() => {
+      const target = document.querySelector('.tile.can');
+      cat[Number(target.dataset.i)] = CATS.find(c => c.n === 'أبطال ومقاتلون');
+      speechStartsHang = 1;
+    }""")
+    solo.locator('.tile.can').first.click()
     state(solo,'starting');state(solo,'listening')
     assert solo.evaluate('speechSessions.length===2 && speechSessions[0].killed')
     assert solo.locator('#mic').bounding_box()['y'] < solo.locator('#pic').bounding_box()['y']
@@ -60,6 +69,8 @@ with sync_playwright() as p:
     solo.evaluate('stale()')
     expect(solo.locator('#heardSolo')).to_be_empty()
     assert solo.evaluate('announcements.length')==0
+    expect(solo.locator('#pic img')).to_have_attribute('src', re.compile(r'^img/hero-'))
+    assert solo.locator('#pic img').evaluate('(img)=>img.complete && img.naturalWidth > 0')
     state(solo,'listening')
     speak(solo,answer(solo))
     expect(solo.locator('#fl')).to_contain_text('إجابة صحيحة')
@@ -71,7 +82,7 @@ with sync_playwright() as p:
     z.locator('#cd').fill(code);z.locator('#jn').click()
     a.locator('#go').click()
     for page in (a,z):
-        for i in range(10): page.locator('button[data-k]').filter(has_text='خضار').click()
+        for i in range(10): page.locator('button[data-k]').filter(has_text='أبطال ومقاتلون').click()
         page.locator('#ok').click()
     for _ in range(30):
         ready=next((page for page in (a,z) if page.locator('.tile.can').count()),None)
@@ -81,6 +92,7 @@ with sync_playwright() as p:
     ready.locator('.tile.can').first.click()
     for page in (a,z):
         expect(page.locator('#mic')).to_be_visible()
+        expect(page.locator('#pic img')).to_have_attribute('src', re.compile(r'^img/hero-'))
         assert page.locator('#pic').bounding_box()['y'] > page.locator('#mic').bounding_box()['y']
         assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
     current=next(page for page in (a,z) if page.locator('#mic').get_attribute('data-state')=='listening')
